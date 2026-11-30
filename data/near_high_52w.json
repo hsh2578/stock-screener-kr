@@ -1,28 +1,46 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-30T17:46:34.670044",
+    "lastUpdated": "2026-11-30T20:58:57.422165",
     "marketDate": "2026-11-30",
-    "totalCount": 1,
+    "totalCount": 2,
     "screened_from": 1259
   },
   "data": [
     {
       "ticker": "120240",
       "name": "대정화금",
-      "price": 14590,
-      "change_rate": 0.9,
+      "price": 14660,
+      "change_rate": 1.38,
       "high_52w": 15210,
-      "percent_from_high": -4.08,
+      "percent_from_high": -3.62,
       "high_52w_date": "2026-08-25",
       "entry_date": "2026-11-30",
       "status": "active",
       "days_since": 0,
       "volume_ratio": 0.5,
-      "predicted_gain": 7.2,
-      "breakout_probability": 17.5,
-      "ai_score": 18.7,
+      "predicted_gain": 7.4,
+      "breakout_probability": 19.6,
+      "ai_score": 20.3,
       "market_cap": 1054,
-      "updated_at": "2026-11-30T17:46:34.656517"
+      "updated_at": "2026-11-30T20:58:57.364470"
+    },
+    {
+      "ticker": "042510",
+      "name": "라온시큐어",
+      "price": 21350,
+      "change_rate": 13.14,
+      "high_52w": 22450,
+      "percent_from_high": -4.9,
+      "high_52w_date": "2026-10-15",
+      "entry_date": "2026-11-30",
+      "status": "active",
+      "days_since": 0,
+      "volume_ratio": 2.4,
+      "predicted_gain": 38.0,
+      "breakout_probability": 63.2,
+      "ai_score": 74.2,
+      "market_cap": 2371,
+      "updated_at": "2026-11-30T20:58:57.100388"
     }
   ]
 }

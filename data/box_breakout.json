@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-30T17:46:41.196990",
+    "lastUpdated": "2026-11-30T20:58:57.878145",
     "marketDate": "2026-11-30",
     "totalCount": 3,
     "screened_from": 1259
@@ -9,27 +9,27 @@
     {
       "ticker": "041510",
       "name": "에스엠",
-      "price": 103700,
-      "change_rate": 3.29,
+      "price": 103300,
+      "change_rate": 2.89,
       "breakout_date": "2026-11-19",
       "days_since_breakout": 7,
       "breakout_price": 88000,
-      "breakout_pct": 17.84,
-      "gain_since_breakout": 9.04,
+      "breakout_pct": 17.39,
+      "gain_since_breakout": 8.62,
       "volume_ratio": 11.4,
-      "ma150": 80260,
+      "ma150": 80257,
       "above_ma150": true,
       "market_cap": 23650,
       "success_prob": 31.4,
       "predicted_gain": 26.2,
       "ai_score": 45.5,
-      "updated_at": "2026-11-30T17:46:33.283403"
+      "updated_at": "2026-11-30T20:58:51.751689"
     },
     {
       "ticker": "122870",
       "name": "와이지엔터테인먼트",
-      "price": 51500,
-      "change_rate": 1.58,
+      "price": 51700,
+      "change_rate": 1.97,
       "breakout_date": "2026-11-18",
       "days_since_breakout": 8,
       "breakout_price": 44950,
@@ -42,27 +42,27 @@
       "success_prob": 18.3,
       "predicted_gain": 16.2,
       "ai_score": 27.4,
-      "updated_at": "2026-11-30T17:46:41.193115",
-      "vs_breakout_close": 9.81
+      "updated_at": "2026-11-30T20:58:57.870503",
+      "vs_breakout_close": 10.23
     },
     {
       "ticker": "204620",
       "name": "글로벌텍스프리",
-      "price": 6550,
-      "change_rate": -0.46,
+      "price": 6600,
+      "change_rate": 0.3,
       "breakout_date": "2026-11-20",
       "days_since_breakout": 6,
       "breakout_price": 6050,
-      "breakout_pct": 8.26,
-      "gain_since_breakout": 4.47,
+      "breakout_pct": 9.09,
+      "gain_since_breakout": 5.26,
       "volume_ratio": 7.2,
-      "ma150": 5325,
+      "ma150": 5326,
       "above_ma150": true,
       "market_cap": 4638,
       "success_prob": 11.1,
       "predicted_gain": 13.3,
       "ai_score": 19.7,
-      "updated_at": "2026-11-30T17:46:34.093081"
+      "updated_at": "2026-11-30T20:58:52.479001"
     }
   ]
 }
