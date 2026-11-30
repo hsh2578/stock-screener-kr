@@ -1,68 +1,68 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-28T03:19:45.392332",
-    "marketDate": "2026-11-27",
+    "lastUpdated": "2026-11-30T17:46:41.196990",
+    "marketDate": "2026-11-30",
     "totalCount": 3,
-    "screened_from": 1245
+    "screened_from": 1259
   },
   "data": [
     {
       "ticker": "041510",
       "name": "에스엠",
-      "price": 100400,
-      "change_rate": 0.2,
+      "price": 103700,
+      "change_rate": 3.29,
       "breakout_date": "2026-11-19",
-      "days_since_breakout": 6,
+      "days_since_breakout": 7,
       "breakout_price": 88000,
-      "breakout_pct": 14.09,
-      "gain_since_breakout": 5.57,
+      "breakout_pct": 17.84,
+      "gain_since_breakout": 9.04,
       "volume_ratio": 11.4,
-      "ma150": 80188,
+      "ma150": 80260,
       "above_ma150": true,
-      "market_cap": 22986,
+      "market_cap": 23650,
       "success_prob": 31.4,
       "predicted_gain": 26.2,
       "ai_score": 45.5,
-      "updated_at": "2026-11-28T03:19:41.106770"
+      "updated_at": "2026-11-30T17:46:33.283403"
     },
     {
       "ticker": "122870",
       "name": "와이지엔터테인먼트",
-      "price": 50700,
-      "change_rate": 4.43,
+      "price": 51500,
+      "change_rate": 1.58,
       "breakout_date": "2026-11-18",
-      "days_since_breakout": 7,
+      "days_since_breakout": 8,
       "breakout_price": 44950,
       "breakout_pct": 6.34,
       "gain_since_breakout": 1.92,
       "volume_ratio": 6.4,
       "ma150": 43715,
       "above_ma150": true,
-      "market_cap": 9476,
+      "market_cap": 9663,
       "success_prob": 18.3,
       "predicted_gain": 16.2,
       "ai_score": 27.4,
-      "updated_at": "2026-11-28T03:19:45.391779",
-      "vs_breakout_close": 8.1
+      "updated_at": "2026-11-30T17:46:41.193115",
+      "vs_breakout_close": 9.81
     },
     {
       "ticker": "204620",
       "name": "글로벌텍스프리",
-      "price": 6580,
-      "change_rate": 1.86,
+      "price": 6550,
+      "change_rate": -0.46,
       "breakout_date": "2026-11-20",
-      "days_since_breakout": 5,
+      "days_since_breakout": 6,
       "breakout_price": 6050,
-      "breakout_pct": 8.76,
-      "gain_since_breakout": 4.94,
+      "breakout_pct": 8.26,
+      "gain_since_breakout": 4.47,
       "volume_ratio": 7.2,
-      "ma150": 5316,
+      "ma150": 5325,
       "above_ma150": true,
-      "market_cap": 4624,
+      "market_cap": 4638,
       "success_prob": 11.1,
       "predicted_gain": 13.3,
       "ai_score": 19.7,
-      "updated_at": "2026-11-28T03:19:41.456468"
+      "updated_at": "2026-11-30T17:46:34.093081"
     }
   ]
 }

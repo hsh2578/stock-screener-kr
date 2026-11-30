@@ -1,38 +1,52 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-28T03:19:38.004549",
-    "marketDate": "2026-11-27",
-    "totalCount": 2,
-    "screened_from": 1245
+    "lastUpdated": "2026-11-30T17:46:32.109129",
+    "marketDate": "2026-11-30",
+    "totalCount": 3,
+    "screened_from": 1259
   },
   "data": [
     {
-      "ticker": "005800",
-      "name": "신영와코루",
-      "price": 13980,
-      "change_rate": 2.04,
-      "breakout_date": "2026-11-20",
-      "resistance": 13580,
-      "pullback_ratio": 2.95,
-      "volume_decrease": 71,
-      "ma150": 13511,
-      "above_ma150": true,
-      "market_cap": 1258,
-      "updated_at": "2026-11-28T03:19:37.745104"
-    },
-    {
       "ticker": "008700",
       "name": "아남전자",
-      "price": 1358,
-      "change_rate": 1.88,
+      "price": 1336,
+      "change_rate": -1.62,
       "breakout_date": "2026-11-16",
       "resistance": 1294,
-      "pullback_ratio": 4.95,
+      "pullback_ratio": 3.25,
       "volume_decrease": 96,
-      "ma150": 1251,
+      "ma150": 1250,
       "above_ma150": true,
-      "market_cap": 1047,
-      "updated_at": "2026-11-28T03:19:37.967392"
+      "market_cap": 1034,
+      "updated_at": "2026-11-30T17:46:32.076288"
+    },
+    {
+      "ticker": "005800",
+      "name": "신영와코루",
+      "price": 14100,
+      "change_rate": 0.86,
+      "breakout_date": "2026-11-20",
+      "resistance": 13580,
+      "pullback_ratio": 3.83,
+      "volume_decrease": 71,
+      "ma150": 13504,
+      "above_ma150": true,
+      "market_cap": 1269,
+      "updated_at": "2026-11-30T17:46:31.185317"
+    },
+    {
+      "ticker": "036460",
+      "name": "한국가스공사",
+      "price": 35900,
+      "change_rate": 0.98,
+      "breakout_date": "2026-11-12",
+      "resistance": 37700,
+      "pullback_ratio": 4.77,
+      "volume_decrease": 72,
+      "ma150": 35814,
+      "above_ma150": true,
+      "market_cap": 33140,
+      "updated_at": "2026-11-30T17:46:30.135081"
     }
   ]
 }
