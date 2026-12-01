@@ -1,46 +1,65 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01T06:33:17.984878",
-    "marketDate": "2026-11-30",
-    "totalCount": 2,
-    "screened_from": 1259
+    "lastUpdated": "2026-12-02T01:20:29.480738",
+    "marketDate": "2026-12-01",
+    "totalCount": 3,
+    "screened_from": 1266
   },
   "data": [
     {
       "ticker": "120240",
       "name": "대정화금",
-      "price": 14660,
-      "change_rate": 1.38,
+      "price": 14670,
+      "change_rate": 0.07,
       "high_52w": 15210,
-      "percent_from_high": -3.62,
+      "percent_from_high": -3.55,
       "high_52w_date": "2026-08-25",
-      "entry_date": "2026-11-30",
+      "entry_date": "2026-12-01",
       "status": "active",
       "days_since": 0,
-      "volume_ratio": 0.5,
-      "predicted_gain": 7.4,
-      "breakout_probability": 19.6,
-      "ai_score": 20.3,
+      "volume_ratio": 0.4,
+      "predicted_gain": 7.3,
+      "breakout_probability": 20.7,
+      "ai_score": 21.0,
       "market_cap": 1054,
-      "updated_at": "2026-12-01T06:33:17.973630"
+      "updated_at": "2026-12-02T01:20:29.465147"
+    },
+    {
+      "ticker": "008930",
+      "name": "한미사이언스",
+      "price": 61300,
+      "change_rate": 1.16,
+      "high_52w": 63800,
+      "percent_from_high": -3.92,
+      "high_52w_date": "2026-10-08",
+      "entry_date": "2026-12-01",
+      "status": "active",
+      "days_since": 0,
+      "volume_ratio": 0.9,
+      "predicted_gain": 20.3,
+      "breakout_probability": 48.7,
+      "ai_score": 52.4,
+      "market_cap": 41649,
+      "updated_at": "2026-12-02T01:20:29.161672"
     },
     {
       "ticker": "042510",
       "name": "라온시큐어",
-      "price": 21350,
-      "change_rate": 13.14,
+      "price": 21550,
+      "change_rate": 0.94,
       "high_52w": 22450,
-      "percent_from_high": -4.9,
+      "percent_from_high": -4.01,
       "high_52w_date": "2026-10-15",
       "entry_date": "2026-11-30",
       "status": "active",
-      "days_since": 0,
+      "days_since": 1,
       "volume_ratio": 2.4,
       "predicted_gain": 38.0,
       "breakout_probability": 63.2,
       "ai_score": 74.2,
-      "market_cap": 2371,
-      "updated_at": "2026-12-01T06:33:17.713531"
+      "market_cap": 2393,
+      "updated_at": "2026-12-02T01:20:29.479045",
+      "above_high_percent": -4.01
     }
   ]
 }

@@ -1,52 +1,52 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-01T06:33:12.422432",
-    "marketDate": "2026-11-30",
+    "lastUpdated": "2026-12-02T01:20:23.470399",
+    "marketDate": "2026-12-01",
     "totalCount": 3,
-    "screened_from": 1259
+    "screened_from": 1266
   },
   "data": [
     {
-      "ticker": "008700",
-      "name": "아남전자",
-      "price": 1341,
-      "change_rate": -1.25,
-      "breakout_date": "2026-11-16",
-      "resistance": 1294,
-      "pullback_ratio": 3.63,
-      "volume_decrease": 96,
-      "ma150": 1250,
+      "ticker": "036460",
+      "name": "한국가스공사",
+      "price": 36450,
+      "change_rate": 1.53,
+      "breakout_date": "2026-11-12",
+      "resistance": 37700,
+      "pullback_ratio": 3.32,
+      "volume_decrease": 75,
+      "ma150": 35810,
       "above_ma150": true,
-      "market_cap": 1034,
-      "updated_at": "2026-12-01T06:33:12.400113"
+      "market_cap": 33648,
+      "updated_at": "2026-12-02T01:20:22.066469"
     },
     {
       "ticker": "005800",
       "name": "신영와코루",
-      "price": 14100,
-      "change_rate": 0.86,
+      "price": 14060,
+      "change_rate": -0.28,
       "breakout_date": "2026-11-20",
       "resistance": 13580,
-      "pullback_ratio": 3.83,
-      "volume_decrease": 71,
-      "ma150": 13504,
+      "pullback_ratio": 3.53,
+      "volume_decrease": 61,
+      "ma150": 13495,
       "above_ma150": true,
-      "market_cap": 1269,
-      "updated_at": "2026-12-01T06:33:12.148875"
+      "market_cap": 1265,
+      "updated_at": "2026-12-02T01:20:23.281348"
     },
     {
-      "ticker": "036460",
-      "name": "한국가스공사",
-      "price": 35900,
-      "change_rate": 0.98,
-      "breakout_date": "2026-11-12",
-      "resistance": 37700,
-      "pullback_ratio": 4.77,
-      "volume_decrease": 72,
-      "ma150": 35814,
+      "ticker": "008700",
+      "name": "아남전자",
+      "price": 1341,
+      "change_rate": 0.0,
+      "breakout_date": "2026-11-16",
+      "resistance": 1294,
+      "pullback_ratio": 3.63,
+      "volume_decrease": 96,
+      "ma150": 1249,
       "above_ma150": true,
-      "market_cap": 33140,
-      "updated_at": "2026-12-01T06:33:10.795659"
+      "market_cap": 1034,
+      "updated_at": "2026-12-02T01:20:23.440708"
     }
   ]
 }
