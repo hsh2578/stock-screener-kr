@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-02T01:20:30.631169",
+    "lastUpdated": "2026-12-02T04:40:12.288019",
     "marketDate": "2026-12-01",
     "totalCount": 6,
     "screened_from": 1266
@@ -22,7 +22,7 @@
       "success_prob": 53.8,
       "predicted_gain": 30.6,
       "ai_score": 65.2,
-      "updated_at": "2026-12-02T01:20:23.950413"
+      "updated_at": "2026-12-02T04:40:05.274822"
     },
     {
       "ticker": "122870",
@@ -40,7 +40,7 @@
       "success_prob": 62.5,
       "predicted_gain": 21.0,
       "ai_score": 62.6,
-      "updated_at": "2026-12-02T01:20:30.630033",
+      "updated_at": "2026-12-02T04:40:12.287018",
       "vs_breakout_close": 2.77
     },
     {
@@ -59,25 +59,7 @@
       "success_prob": 62.5,
       "predicted_gain": 19.4,
       "ai_score": 61.2,
-      "updated_at": "2026-12-02T01:20:25.618611"
-    },
-    {
-      "ticker": "005710",
-      "name": "대원산업",
-      "price": 11560,
-      "change_rate": 1.58,
-      "breakout_date": "2026-11-27",
-      "resistance": 11120,
-      "days_since_breakout": 2,
-      "breakout_pct": 3.96,
-      "gain_since_breakout": 1.85,
-      "ma150": 11014,
-      "above_ma150": true,
-      "market_cap": 2316,
-      "success_prob": 10.2,
-      "predicted_gain": 13.2,
-      "ai_score": 19.0,
-      "updated_at": "2026-12-02T01:20:26.580941"
+      "updated_at": "2026-12-02T04:40:06.943198"
     },
     {
       "ticker": "068760",
@@ -95,7 +77,25 @@
       "success_prob": 8.8,
       "predicted_gain": 13.5,
       "ai_score": 18.3,
-      "updated_at": "2026-12-02T01:20:24.135341"
+      "updated_at": "2026-12-02T04:40:05.507791"
+    },
+    {
+      "ticker": "005710",
+      "name": "대원산업",
+      "price": 11560,
+      "change_rate": 1.58,
+      "breakout_date": "2026-11-27",
+      "resistance": 11120,
+      "days_since_breakout": 2,
+      "breakout_pct": 3.96,
+      "gain_since_breakout": 1.85,
+      "ma150": 11014,
+      "above_ma150": true,
+      "market_cap": 2316,
+      "success_prob": 11.7,
+      "predicted_gain": 10.0,
+      "ai_score": 17.2,
+      "updated_at": "2026-12-02T04:40:08.710861"
     },
     {
       "ticker": "005800",
@@ -113,7 +113,7 @@
       "success_prob": 0.2,
       "predicted_gain": 6.6,
       "ai_score": 6.1,
-      "updated_at": "2026-12-02T01:20:30.630745",
+      "updated_at": "2026-12-02T04:40:12.287638",
       "vs_breakout_close": 0.57
     }
   ]
