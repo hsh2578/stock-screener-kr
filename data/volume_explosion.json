@@ -1,94 +1,166 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-02T12:23:13.166215",
+    "lastUpdated": "2026-12-02T14:58:21.403581",
     "marketDate": "2026-12-02",
-    "totalCount": 8,
-    "screened_from": 1263
+    "totalCount": 14,
+    "screened_from": 1267
   },
   "data": [
     {
       "ticker": "017510",
       "name": "세명전기",
-      "price": 6780,
-      "change_rate": 19.79,
-      "volume_ratio": 41.1,
+      "price": 6610,
+      "change_rate": 16.78,
+      "volume_ratio": 50.2,
       "volume_rank": 1,
-      "ma150": 7970,
+      "ma150": 7969,
       "above_ma150": false,
-      "market_cap": 1033,
-      "updated_at": "2026-12-02T12:23:13.162598"
+      "market_cap": 1007,
+      "updated_at": "2026-12-02T14:58:21.402065"
+    },
+    {
+      "ticker": "047310",
+      "name": "파워로직스",
+      "price": 2960,
+      "change_rate": 13.85,
+      "volume_ratio": 38.2,
+      "volume_rank": 2,
+      "ma150": 3399,
+      "above_ma150": false,
+      "market_cap": 1083,
+      "updated_at": "2026-12-02T14:58:21.395172"
+    },
+    {
+      "ticker": "094820",
+      "name": "일진파워",
+      "price": 10880,
+      "change_rate": 15.13,
+      "volume_ratio": 36.0,
+      "volume_rank": 3,
+      "ma150": 12450,
+      "above_ma150": false,
+      "market_cap": 1640,
+      "updated_at": "2026-12-02T14:58:21.339452"
+    },
+    {
+      "ticker": "310200",
+      "name": "애니플러스",
+      "price": 2525,
+      "change_rate": 20.24,
+      "volume_ratio": 30.4,
+      "volume_rank": 4,
+      "ma150": 2289,
+      "above_ma150": true,
+      "market_cap": 1317,
+      "updated_at": "2026-12-02T14:58:21.367259"
+    },
+    {
+      "ticker": "002240",
+      "name": "고려제강",
+      "price": 16910,
+      "change_rate": 21.48,
+      "volume_ratio": 29.3,
+      "volume_rank": 5,
+      "ma150": 17673,
+      "above_ma150": false,
+      "market_cap": 4565,
+      "updated_at": "2026-12-02T14:58:21.112293"
+    },
+    {
+      "ticker": "095190",
+      "name": "신화프리텍",
+      "price": 1697,
+      "change_rate": 13.97,
+      "volume_ratio": 27.6,
+      "volume_rank": 6,
+      "ma150": 1927,
+      "above_ma150": false,
+      "market_cap": 1107,
+      "updated_at": "2026-12-02T14:58:21.393115"
+    },
+    {
+      "ticker": "042370",
+      "name": "비츠로테크",
+      "price": 10030,
+      "change_rate": 25.69,
+      "volume_ratio": 23.3,
+      "volume_rank": 7,
+      "ma150": 10176,
+      "above_ma150": false,
+      "market_cap": 2627,
+      "updated_at": "2026-12-02T14:58:21.244991"
     },
     {
       "ticker": "006340",
       "name": "대원전선",
-      "price": 10760,
-      "change_rate": 26.89,
-      "volume_ratio": 20.0,
-      "volume_rank": 2,
-      "ma150": 11919,
+      "price": 11020,
+      "change_rate": 29.95,
+      "volume_ratio": 22.8,
+      "volume_rank": 8,
+      "ma150": 11920,
       "above_ma150": false,
-      "market_cap": 8437,
-      "updated_at": "2026-12-02T12:23:12.831068"
+      "market_cap": 8641,
+      "updated_at": "2026-12-02T14:58:21.029343"
+    },
+    {
+      "ticker": "250060",
+      "name": "모비스",
+      "price": 3215,
+      "change_rate": 29.9,
+      "volume_ratio": 19.8,
+      "volume_rank": 9,
+      "ma150": 3079,
+      "above_ma150": true,
+      "market_cap": 1034,
+      "updated_at": "2026-12-02T14:58:21.399828"
     },
     {
       "ticker": "012200",
       "name": "계양전기",
-      "price": 3325,
-      "change_rate": 17.49,
-      "volume_ratio": 12.3,
-      "volume_rank": 3,
+      "price": 3400,
+      "change_rate": 20.14,
+      "volume_ratio": 15.9,
+      "volume_rank": 10,
       "ma150": 4411,
       "above_ma150": false,
-      "market_cap": 1177,
-      "updated_at": "2026-12-02T12:23:13.113469"
+      "market_cap": 1204,
+      "updated_at": "2026-12-02T14:58:21.382690"
+    },
+    {
+      "ticker": "488900",
+      "name": "비츠로넥스텍",
+      "price": 9690,
+      "change_rate": 16.89,
+      "volume_ratio": 12.1,
+      "volume_rank": 11,
+      "ma150": 10394,
+      "above_ma150": false,
+      "market_cap": 2807,
+      "updated_at": "2026-12-02T14:58:21.236781"
+    },
+    {
+      "ticker": "094360",
+      "name": "칩스앤미디어",
+      "price": 11700,
+      "change_rate": 14.71,
+      "volume_ratio": 5.7,
+      "volume_rank": 12,
+      "ma150": 12481,
+      "above_ma150": false,
+      "market_cap": 2499,
+      "updated_at": "2026-12-02T14:58:21.249417"
     },
     {
       "ticker": "024840",
       "name": "KBI메탈",
       "price": 5090,
       "change_rate": 29.85,
-      "volume_ratio": 5.3,
-      "volume_rank": 4,
+      "volume_ratio": 5.4,
+      "volume_rank": 13,
       "ma150": 5010,
       "above_ma150": true,
       "market_cap": 2222,
-      "updated_at": "2026-12-02T12:23:12.976508"
-    },
-    {
-      "ticker": "094360",
-      "name": "칩스앤미디어",
-      "price": 11660,
-      "change_rate": 14.31,
-      "volume_ratio": 4.9,
-      "volume_rank": 5,
-      "ma150": 12481,
-      "above_ma150": false,
-      "market_cap": 2491,
-      "updated_at": "2026-12-02T12:23:12.957174"
-    },
-    {
-      "ticker": "469610",
-      "name": "이노테크",
-      "price": 12170,
-      "change_rate": 12.17,
-      "volume_ratio": 4.3,
-      "volume_rank": 6,
-      "ma150": 15353,
-      "above_ma150": false,
-      "market_cap": 1088,
-      "updated_at": "2026-12-02T12:23:13.128781"
-    },
-    {
-      "ticker": "490470",
-      "name": "세미파이브",
-      "price": 15260,
-      "change_rate": 16.4,
-      "volume_ratio": 3.5,
-      "volume_rank": 7,
-      "ma150": 21081,
-      "above_ma150": false,
-      "market_cap": 5237,
-      "updated_at": "2026-12-02T12:23:12.862711"
+      "updated_at": "2026-12-02T14:58:21.295624"
     },
     {
       "ticker": "357550",
@@ -96,11 +168,11 @@
       "price": 38350,
       "change_rate": 30.0,
       "volume_ratio": 2.6,
-      "volume_rank": 8,
+      "volume_rank": 14,
       "ma150": 36955,
       "above_ma150": true,
       "market_cap": 2091,
-      "updated_at": "2026-12-02T12:23:12.984431"
+      "updated_at": "2026-12-02T14:58:21.300634"
     }
   ]
 }
