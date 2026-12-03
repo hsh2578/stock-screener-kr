@@ -1,46 +1,46 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T17:06:02.370014",
+    "lastUpdated": "2026-12-03T19:25:39.660729",
     "marketDate": "2026-12-03",
-    "totalCount": 4,
+    "totalCount": 3,
     "screened_from": 1284
   },
   "data": [
     {
       "ticker": "054950",
       "name": "제이브이엠",
-      "price": 27650,
-      "change_rate": 1.1,
+      "price": 27550,
+      "change_rate": 0.73,
       "high_52w": 28050,
-      "percent_from_high": -1.43,
+      "percent_from_high": -1.78,
       "high_52w_date": "2025-11-04",
       "entry_date": "2026-12-03",
       "status": "active",
       "days_since": 0,
       "volume_ratio": 2.5,
-      "predicted_gain": 12.8,
-      "breakout_probability": 58.7,
-      "ai_score": 52.6,
+      "predicted_gain": 12.6,
+      "breakout_probability": 55.9,
+      "ai_score": 50.4,
       "market_cap": 3336,
-      "updated_at": "2026-12-03T17:06:02.011760"
+      "updated_at": "2026-12-03T19:25:39.388515"
     },
     {
       "ticker": "120240",
       "name": "대정화금",
-      "price": 14770,
-      "change_rate": 1.23,
+      "price": 14790,
+      "change_rate": 1.37,
       "high_52w": 15210,
-      "percent_from_high": -2.89,
+      "percent_from_high": -2.76,
       "high_52w_date": "2026-08-25",
       "entry_date": "2026-12-03",
       "status": "active",
       "days_since": 0,
       "volume_ratio": 1.2,
       "predicted_gain": 8.7,
-      "breakout_probability": 27.6,
-      "ai_score": 27.2,
+      "breakout_probability": 28.3,
+      "ai_score": 27.6,
       "market_cap": 1069,
-      "updated_at": "2026-12-03T17:06:02.346283"
+      "updated_at": "2026-12-03T19:25:39.607861"
     },
     {
       "ticker": "041520",
@@ -54,29 +54,11 @@
       "status": "active",
       "days_since": 0,
       "volume_ratio": 2.3,
-      "predicted_gain": 23.2,
-      "breakout_probability": 55.4,
-      "ai_score": 59.7,
+      "predicted_gain": 23.1,
+      "breakout_probability": 55.2,
+      "ai_score": 59.4,
       "market_cap": 1606,
-      "updated_at": "2026-12-03T17:06:02.211379"
-    },
-    {
-      "ticker": "244920",
-      "name": "에이플러스에셋",
-      "price": 14490,
-      "change_rate": 3.28,
-      "high_52w": 14990,
-      "percent_from_high": -3.34,
-      "high_52w_date": "2026-02-26",
-      "entry_date": "2026-12-03",
-      "status": "active",
-      "days_since": 0,
-      "volume_ratio": 1.2,
-      "predicted_gain": 17.6,
-      "breakout_probability": 49.2,
-      "ai_score": 50.3,
-      "market_cap": 3275,
-      "updated_at": "2026-12-03T17:06:02.022542"
+      "updated_at": "2026-12-03T19:25:39.518355"
     }
   ]
 }
