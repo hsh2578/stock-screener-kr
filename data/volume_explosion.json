@@ -1,82 +1,142 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T09:46:53.094883",
+    "lastUpdated": "2026-12-03T13:05:48.204626",
     "marketDate": "2026-12-03",
-    "totalCount": 6,
-    "screened_from": 1274
+    "totalCount": 11,
+    "screened_from": 1279
   },
   "data": [
     {
       "ticker": "059210",
       "name": "메타바이오메드",
-      "price": 4505,
-      "change_rate": 26.72,
-      "volume_ratio": 22.6,
+      "price": 4620,
+      "change_rate": 29.96,
+      "volume_ratio": 36.1,
       "volume_rank": 1,
-      "ma150": 3798,
+      "ma150": 3799,
       "above_ma150": true,
-      "market_cap": 1224,
-      "updated_at": "2026-12-03T09:46:53.067074"
-    },
-    {
-      "ticker": "094480",
-      "name": "갤럭시아머니트리",
-      "price": 5060,
-      "change_rate": 12.82,
-      "volume_ratio": 12.0,
-      "volume_rank": 2,
-      "ma150": 5527,
-      "above_ma150": false,
-      "market_cap": 1985,
-      "updated_at": "2026-12-03T09:46:53.021248"
+      "market_cap": 1255,
+      "updated_at": "2026-12-03T13:05:48.171841"
     },
     {
       "ticker": "046120",
       "name": "오르비텍",
-      "price": 3830,
-      "change_rate": 18.21,
-      "volume_ratio": 9.2,
-      "volume_rank": 3,
-      "ma150": 5623,
+      "price": 4210,
+      "change_rate": 29.94,
+      "volume_ratio": 19.9,
+      "volume_rank": 2,
+      "ma150": 5625,
       "above_ma150": false,
-      "market_cap": 1296,
-      "updated_at": "2026-12-03T09:46:53.062162"
+      "market_cap": 1425,
+      "updated_at": "2026-12-03T13:05:48.156750"
+    },
+    {
+      "ticker": "082800",
+      "name": "비보존 제약",
+      "price": 3175,
+      "change_rate": 21.18,
+      "volume_ratio": 13.5,
+      "volume_rank": 3,
+      "ma150": 2877,
+      "above_ma150": true,
+      "market_cap": 1927,
+      "updated_at": "2026-12-03T13:05:48.129653"
     },
     {
       "ticker": "294570",
       "name": "쿠콘",
-      "price": 25050,
-      "change_rate": 20.72,
-      "volume_ratio": 5.3,
+      "price": 24950,
+      "change_rate": 20.24,
+      "volume_ratio": 9.5,
       "volume_rank": 4,
       "ma150": 23185,
       "above_ma150": true,
-      "market_cap": 2527,
-      "updated_at": "2026-12-03T09:46:53.009123"
+      "market_cap": 2517,
+      "updated_at": "2026-12-03T13:05:48.095731"
     },
     {
-      "ticker": "115500",
-      "name": "케이씨에스",
-      "price": 12030,
-      "change_rate": 12.64,
-      "volume_ratio": 3.4,
+      "ticker": "388050",
+      "name": "지투파워",
+      "price": 8750,
+      "change_rate": 20.69,
+      "volume_ratio": 8.3,
       "volume_rank": 5,
-      "ma150": 10472,
-      "above_ma150": true,
-      "market_cap": 1443,
-      "updated_at": "2026-12-03T09:46:53.055599"
+      "ma150": 9101,
+      "above_ma150": false,
+      "market_cap": 1637,
+      "updated_at": "2026-12-03T13:05:48.147241"
     },
     {
-      "ticker": "356680",
-      "name": "엑스게이트",
-      "price": 23400,
-      "change_rate": 17.59,
-      "volume_ratio": 2.2,
+      "ticker": "001440",
+      "name": "대한전선",
+      "price": 23800,
+      "change_rate": 17.53,
+      "volume_ratio": 7.0,
       "volume_rank": 6,
-      "ma150": 14990,
+      "ma150": 32034,
+      "above_ma150": false,
+      "market_cap": 46646,
+      "updated_at": "2026-12-03T13:05:48.011144"
+    },
+    {
+      "ticker": "134580",
+      "name": "엔키AX",
+      "price": 2565,
+      "change_rate": 16.86,
+      "volume_ratio": 4.1,
+      "volume_rank": 7,
+      "ma150": 1878,
       "above_ma150": true,
-      "market_cap": 6679,
-      "updated_at": "2026-12-03T09:46:52.964917"
+      "market_cap": 1264,
+      "updated_at": "2026-12-03T13:05:48.170720"
+    },
+    {
+      "ticker": "189300",
+      "name": "인텔리안테크",
+      "price": 66900,
+      "change_rate": 18.2,
+      "volume_ratio": 3.6,
+      "volume_rank": 8,
+      "ma150": 79680,
+      "above_ma150": false,
+      "market_cap": 7183,
+      "updated_at": "2026-12-03T13:05:48.042976"
+    },
+    {
+      "ticker": "217590",
+      "name": "티엠씨",
+      "price": 10220,
+      "change_rate": 12.18,
+      "volume_ratio": 3.3,
+      "volume_rank": 9,
+      "ma150": 15086,
+      "above_ma150": false,
+      "market_cap": 2462,
+      "updated_at": "2026-12-03T13:05:48.102384"
+    },
+    {
+      "ticker": "354320",
+      "name": "알멕",
+      "price": 47250,
+      "change_rate": 16.38,
+      "volume_ratio": 2.1,
+      "volume_rank": 10,
+      "ma150": 46214,
+      "above_ma150": true,
+      "market_cap": 3019,
+      "updated_at": "2026-12-03T13:05:48.081942"
+    },
+    {
+      "ticker": "129920",
+      "name": "대성하이텍",
+      "price": 11140,
+      "change_rate": 14.61,
+      "volume_ratio": 2.0,
+      "volume_rank": 11,
+      "ma150": 6318,
+      "above_ma150": true,
+      "market_cap": 1835,
+      "updated_at": "2026-12-03T13:05:48.137919"
     }
   ]
 }

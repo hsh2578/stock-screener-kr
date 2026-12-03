@@ -1,16 +1,16 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T09:47:00.543017",
+    "lastUpdated": "2026-12-03T13:05:56.392190",
     "marketDate": "2026-12-03",
     "totalCount": 2,
-    "screened_from": 1274
+    "screened_from": 1279
   },
   "data": [
     {
       "ticker": "041510",
       "name": "에스엠",
-      "price": 96000,
-      "change_rate": -2.44,
+      "price": 96500,
+      "change_rate": -1.93,
       "breakout_date": "2026-11-19",
       "days_since_breakout": 10,
       "breakout_price": 88000,
@@ -19,31 +19,31 @@
       "volume_ratio": 11.4,
       "ma150": 80320,
       "above_ma150": true,
-      "market_cap": 21978,
+      "market_cap": 22093,
       "success_prob": 31.4,
       "predicted_gain": 26.2,
       "ai_score": 45.5,
-      "updated_at": "2026-12-03T09:47:00.541130",
-      "vs_breakout_close": 0.95
+      "updated_at": "2026-12-03T13:05:56.386459",
+      "vs_breakout_close": 1.47
     },
     {
       "ticker": "204620",
       "name": "글로벌텍스프리",
-      "price": 6390,
-      "change_rate": -0.78,
+      "price": 6620,
+      "change_rate": 2.8,
       "breakout_date": "2026-11-20",
       "days_since_breakout": 9,
       "breakout_price": 6050,
-      "breakout_pct": 5.62,
-      "gain_since_breakout": 1.91,
+      "breakout_pct": 9.42,
+      "gain_since_breakout": 5.58,
       "volume_ratio": 7.2,
-      "ma150": 5349,
+      "ma150": 5351,
       "above_ma150": true,
-      "market_cap": 4491,
+      "market_cap": 4652,
       "success_prob": 11.1,
-      "predicted_gain": 13.2,
+      "predicted_gain": 13.3,
       "ai_score": 19.7,
-      "updated_at": "2026-12-03T09:46:56.504661"
+      "updated_at": "2026-12-03T13:05:51.853838"
     }
   ]
 }
