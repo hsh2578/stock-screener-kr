@@ -1,46 +1,46 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T12:24:22.312382",
+    "lastUpdated": "2026-12-04T14:26:57.347055",
     "marketDate": "2026-12-04",
     "totalCount": 5,
-    "screened_from": 1274
+    "screened_from": 1269
   },
   "data": [
     {
       "ticker": "204620",
       "name": "글로벌텍스프리",
-      "price": 6810,
-      "change_rate": 1.95,
+      "price": 6710,
+      "change_rate": 0.45,
       "breakout_date": "2026-11-20",
       "resistance": 6050,
       "days_since_breakout": 10,
-      "breakout_pct": 12.56,
-      "gain_since_breakout": 8.61,
-      "ma150": 5362,
+      "breakout_pct": 10.91,
+      "gain_since_breakout": 7.02,
+      "ma150": 5361,
       "above_ma150": true,
-      "market_cap": 4786,
+      "market_cap": 4716,
       "success_prob": 62.5,
       "predicted_gain": 19.4,
       "ai_score": 61.2,
-      "updated_at": "2026-12-04T12:24:14.945630"
+      "updated_at": "2026-12-04T14:26:51.120855"
     },
     {
       "ticker": "022100",
       "name": "포스코DX",
-      "price": 23450,
-      "change_rate": -0.42,
+      "price": 23050,
+      "change_rate": -2.12,
       "breakout_date": "2026-12-03",
       "resistance": 22450,
       "days_since_breakout": 1,
-      "breakout_pct": 4.45,
-      "gain_since_breakout": -0.42,
-      "ma150": 23335,
-      "above_ma150": true,
-      "market_cap": 35652,
+      "breakout_pct": 2.67,
+      "gain_since_breakout": -2.12,
+      "ma150": 23332,
+      "above_ma150": false,
+      "market_cap": 35044,
       "success_prob": 8.2,
       "predicted_gain": 17.8,
       "ai_score": 21.8,
-      "updated_at": "2026-12-04T12:24:11.278703"
+      "updated_at": "2026-12-04T14:26:48.506596"
     },
     {
       "ticker": "068760",
@@ -58,31 +58,31 @@
       "success_prob": 8.8,
       "predicted_gain": 13.5,
       "ai_score": 18.3,
-      "updated_at": "2026-12-04T12:24:12.242261"
+      "updated_at": "2026-12-04T14:26:49.290635"
     },
     {
       "ticker": "005710",
       "name": "대원산업",
-      "price": 11300,
-      "change_rate": -2.42,
+      "price": 11320,
+      "change_rate": -2.25,
       "breakout_date": "2026-11-27",
       "resistance": 11120,
       "days_since_breakout": 5,
-      "breakout_pct": 1.62,
-      "gain_since_breakout": -0.44,
+      "breakout_pct": 1.8,
+      "gain_since_breakout": -0.26,
       "ma150": 10971,
       "above_ma150": true,
-      "market_cap": 2264,
+      "market_cap": 2268,
       "success_prob": 11.7,
       "predicted_gain": 10.0,
       "ai_score": 17.2,
-      "updated_at": "2026-12-04T12:24:17.480913"
+      "updated_at": "2026-12-04T14:26:53.108966"
     },
     {
       "ticker": "005800",
       "name": "신영와코루",
-      "price": 14200,
-      "change_rate": 0.14,
+      "price": 14110,
+      "change_rate": -0.49,
       "breakout_date": "2026-11-27",
       "resistance": 13700,
       "days_since_breakout": 5,
@@ -90,12 +90,12 @@
       "gain_since_breakout": 0.0,
       "ma150": 13511,
       "above_ma150": true,
-      "market_cap": 1278,
+      "market_cap": 1269,
       "success_prob": 0.2,
       "predicted_gain": 6.6,
       "ai_score": 6.1,
-      "updated_at": "2026-12-04T12:24:22.309446",
-      "vs_breakout_close": 1.57
+      "updated_at": "2026-12-04T14:26:57.346419",
+      "vs_breakout_close": 0.93
     }
   ]
 }
