@@ -1,106 +1,106 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T14:26:48.859177",
+    "lastUpdated": "2026-12-05T00:15:55.320587",
     "marketDate": "2026-12-04",
     "totalCount": 8,
-    "screened_from": 1269
+    "screened_from": 1268
   },
   "data": [
+    {
+      "ticker": "053300",
+      "name": "한국정보인증",
+      "price": 8420,
+      "change_rate": 29.94,
+      "volume_ratio": 40.3,
+      "volume_rank": 1,
+      "ma150": 5116,
+      "above_ma150": true,
+      "market_cap": 3331,
+      "updated_at": "2026-12-05T00:15:55.228561"
+    },
     {
       "ticker": "047310",
       "name": "파워로직스",
       "price": 3690,
       "change_rate": 29.93,
-      "volume_ratio": 32.7,
-      "volume_rank": 1,
+      "volume_ratio": 36.6,
+      "volume_rank": 2,
       "ma150": 3369,
       "above_ma150": true,
       "market_cap": 1350,
-      "updated_at": "2026-12-04T14:26:48.835357"
-    },
-    {
-      "ticker": "402490",
-      "name": "그린리소스",
-      "price": 6460,
-      "change_rate": 24.47,
-      "volume_ratio": 22.7,
-      "volume_rank": 2,
-      "ma150": 8769,
-      "above_ma150": false,
-      "market_cap": 1094,
-      "updated_at": "2026-12-04T14:26:48.853028"
+      "updated_at": "2026-12-05T00:15:55.292688"
     },
     {
       "ticker": "054920",
       "name": "한컴위드",
-      "price": 5490,
-      "change_rate": 13.55,
-      "volume_ratio": 17.5,
+      "price": 5900,
+      "change_rate": 22.03,
+      "volume_ratio": 29.5,
       "volume_rank": 3,
-      "ma150": 4285,
+      "ma150": 4288,
       "above_ma150": true,
-      "market_cap": 1549,
-      "updated_at": "2026-12-04T14:26:48.825488"
+      "market_cap": 1664,
+      "updated_at": "2026-12-05T00:15:55.277234"
+    },
+    {
+      "ticker": "402490",
+      "name": "그린리소스",
+      "price": 6120,
+      "change_rate": 17.92,
+      "volume_ratio": 27.8,
+      "volume_rank": 4,
+      "ma150": 8767,
+      "above_ma150": false,
+      "market_cap": 1036,
+      "updated_at": "2026-12-05T00:15:55.317962"
     },
     {
       "ticker": "065350",
       "name": "신성델타테크",
       "price": 42500,
       "change_rate": 29.97,
-      "volume_ratio": 10.7,
-      "volume_rank": 4,
+      "volume_ratio": 10.9,
+      "volume_rank": 5,
       "ma150": 34525,
       "above_ma150": true,
       "market_cap": 11680,
-      "updated_at": "2026-12-04T14:26:48.726364"
+      "updated_at": "2026-12-05T00:15:55.182263"
     },
     {
-      "ticker": "416180",
-      "name": "신성에스티",
-      "price": 24700,
-      "change_rate": 17.62,
-      "volume_ratio": 8.0,
-      "volume_rank": 5,
-      "ma150": 24717,
+      "ticker": "002240",
+      "name": "고려제강",
+      "price": 17110,
+      "change_rate": 13.01,
+      "volume_ratio": 7.9,
+      "volume_rank": 6,
+      "ma150": 17560,
       "above_ma150": false,
-      "market_cap": 2232,
-      "updated_at": "2026-12-04T14:26:48.801119"
+      "market_cap": 4619,
+      "updated_at": "2026-12-05T00:15:55.214514"
     },
     {
       "ticker": "356680",
       "name": "엑스게이트",
-      "price": 32600,
-      "change_rate": 26.11,
-      "volume_ratio": 5.7,
-      "volume_rank": 6,
-      "ma150": 15138,
-      "above_ma150": true,
-      "market_cap": 9305,
-      "updated_at": "2026-12-04T14:26:48.730339"
-    },
-    {
-      "ticker": "425040",
-      "name": "티이엠씨",
-      "price": 13110,
-      "change_rate": 13.41,
-      "volume_ratio": 4.4,
+      "price": 31700,
+      "change_rate": 22.63,
+      "volume_ratio": 7.1,
       "volume_rank": 7,
-      "ma150": 13288,
-      "above_ma150": false,
-      "market_cap": 2874,
-      "updated_at": "2026-12-04T14:26:48.784587"
+      "ma150": 15132,
+      "above_ma150": true,
+      "market_cap": 9048,
+      "updated_at": "2026-12-05T00:15:55.191283"
     },
     {
       "ticker": "150900",
       "name": "파수AI",
-      "price": 9900,
-      "change_rate": 16.2,
-      "volume_ratio": 3.0,
+      "price": 10090,
+      "change_rate": 18.43,
+      "volume_ratio": 3.9,
       "volume_rank": 8,
-      "ma150": 4281,
+      "ma150": 4282,
       "above_ma150": true,
-      "market_cap": 1158,
-      "updated_at": "2026-12-04T14:26:48.848234"
+      "market_cap": 1180,
+      "updated_at": "2026-12-05T00:15:55.303040"
     }
   ]
 }
