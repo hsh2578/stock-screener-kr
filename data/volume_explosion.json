@@ -1,46 +1,46 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07T17:40:58.744567",
+    "lastUpdated": "2026-12-07T20:51:27.129924",
     "marketDate": "2026-12-07",
-    "totalCount": 30,
+    "totalCount": 25,
     "screened_from": 1273
   },
   "data": [
     {
       "ticker": "025770",
       "name": "한국정보통신",
-      "price": 9780,
-      "change_rate": 21.34,
-      "volume_ratio": 106.9,
+      "price": 9590,
+      "change_rate": 18.98,
+      "volume_ratio": 111.7,
       "volume_rank": 1,
-      "ma150": 8122,
+      "ma150": 8121,
       "above_ma150": true,
       "market_cap": 3590,
-      "updated_at": "2026-12-07T17:40:58.657051"
+      "updated_at": "2026-12-07T20:51:26.880431"
     },
     {
       "ticker": "041020",
       "name": "폴라리스오피스",
-      "price": 3235,
-      "change_rate": 18.93,
-      "volume_ratio": 63.3,
+      "price": 3245,
+      "change_rate": 19.3,
+      "volume_ratio": 77.1,
       "volume_rank": 2,
       "ma150": 3125,
       "above_ma150": true,
       "market_cap": 1612,
-      "updated_at": "2026-12-07T17:40:58.694182"
+      "updated_at": "2026-12-07T20:51:27.008715"
     },
     {
       "ticker": "013990",
       "name": "아가방컴퍼니",
-      "price": 5680,
-      "change_rate": 13.71,
-      "volume_ratio": 51.1,
+      "price": 5660,
+      "change_rate": 13.31,
+      "volume_ratio": 55.3,
       "volume_rank": 3,
       "ma150": 4552,
       "above_ma150": true,
       "market_cap": 1861,
-      "updated_at": "2026-12-07T17:40:58.685080"
+      "updated_at": "2026-12-07T20:51:26.956219"
     },
     {
       "ticker": "053300",
@@ -52,91 +52,79 @@
       "ma150": 5145,
       "above_ma150": true,
       "market_cap": 4328,
-      "updated_at": "2026-12-07T17:40:58.650745"
+      "updated_at": "2026-12-07T20:51:26.856145"
     },
     {
       "ticker": "054920",
       "name": "한컴위드",
-      "price": 7430,
-      "change_rate": 25.93,
-      "volume_ratio": 28.2,
+      "price": 7330,
+      "change_rate": 24.24,
+      "volume_ratio": 30.2,
       "volume_rank": 5,
-      "ma150": 4286,
+      "ma150": 4285,
       "above_ma150": true,
       "market_cap": 2068,
-      "updated_at": "2026-12-07T17:40:58.680879"
+      "updated_at": "2026-12-07T20:51:26.940057"
     },
     {
       "ticker": "136540",
       "name": "윈스테크넷",
-      "price": 17380,
-      "change_rate": 29.99,
-      "volume_ratio": 27.4,
+      "price": 17110,
+      "change_rate": 27.97,
+      "volume_ratio": 28.2,
       "volume_rank": 6,
-      "ma150": 11120,
+      "ma150": 11118,
       "above_ma150": true,
       "market_cap": 2101,
-      "updated_at": "2026-12-07T17:40:58.680147"
+      "updated_at": "2026-12-07T20:51:26.938204"
     },
     {
       "ticker": "170790",
       "name": "파이오링크",
       "price": 16640,
       "change_rate": 30.0,
-      "volume_ratio": 18.5,
+      "volume_ratio": 18.6,
       "volume_rank": 7,
       "ma150": 8894,
       "above_ma150": true,
       "market_cap": 1064,
-      "updated_at": "2026-12-07T17:40:58.733355"
+      "updated_at": "2026-12-07T20:51:27.118618"
     },
     {
       "ticker": "115500",
       "name": "케이씨에스",
-      "price": 16410,
-      "change_rate": 18.74,
-      "volume_ratio": 14.2,
+      "price": 16460,
+      "change_rate": 19.1,
+      "volume_ratio": 14.7,
       "volume_rank": 8,
       "ma150": 10467,
       "above_ma150": true,
       "market_cap": 1975,
-      "updated_at": "2026-12-07T17:40:58.682715"
+      "updated_at": "2026-12-07T20:51:26.944457"
+    },
+    {
+      "ticker": "052400",
+      "name": "코나아이",
+      "price": 27450,
+      "change_rate": 14.14,
+      "volume_ratio": 13.7,
+      "volume_rank": 9,
+      "ma150": 27388,
+      "above_ma150": true,
+      "market_cap": 5853,
+      "updated_at": "2026-12-07T20:51:26.834502"
     },
     {
       "ticker": "158430",
       "name": "아톤",
       "price": 9170,
       "change_rate": 29.89,
-      "volume_ratio": 12.4,
-      "volume_rank": 9,
+      "volume_ratio": 12.6,
+      "volume_rank": 10,
       "ma150": 5220,
       "above_ma150": true,
       "market_cap": 2245,
-      "updated_at": "2026-12-07T17:40:58.677694"
-    },
-    {
-      "ticker": "086890",
-      "name": "이수앱지스",
-      "price": 3735,
-      "change_rate": 12.33,
-      "volume_ratio": 11.2,
-      "volume_rank": 10,
-      "ma150": 3503,
-      "above_ma150": true,
-      "market_cap": 1386,
-      "updated_at": "2026-12-07T17:40:58.714976"
-    },
-    {
-      "ticker": "052400",
-      "name": "코나아이",
-      "price": 28850,
-      "change_rate": 19.96,
-      "volume_ratio": 11.1,
-      "volume_rank": 11,
-      "ma150": 27398,
-      "above_ma150": true,
-      "market_cap": 5853,
-      "updated_at": "2026-12-07T17:40:58.643715"
+      "updated_at": "2026-12-07T20:51:26.930923"
     },
     {
       "ticker": "067920",
@@ -144,95 +132,95 @@
       "price": 9680,
       "change_rate": 29.93,
       "volume_ratio": 10.3,
-      "volume_rank": 12,
+      "volume_rank": 11,
       "ma150": 5797,
       "above_ma150": true,
       "market_cap": 1064,
-      "updated_at": "2026-12-07T17:40:58.735197"
+      "updated_at": "2026-12-07T20:51:27.120627"
     },
     {
       "ticker": "443670",
       "name": "에스피소프트",
-      "price": 7600,
-      "change_rate": 22.38,
-      "volume_ratio": 6.7,
-      "volume_rank": 13,
+      "price": 7680,
+      "change_rate": 23.67,
+      "volume_ratio": 7.7,
+      "volume_rank": 12,
       "ma150": 4128,
       "above_ma150": true,
       "market_cap": 1844,
-      "updated_at": "2026-12-07T17:40:58.686039"
+      "updated_at": "2026-12-07T20:51:26.958543"
     },
     {
       "ticker": "003380",
       "name": "하림지주",
-      "price": 12780,
-      "change_rate": 14.31,
-      "volume_ratio": 5.0,
-      "volume_rank": 14,
+      "price": 12800,
+      "change_rate": 14.49,
+      "volume_ratio": 5.2,
+      "volume_rank": 13,
       "ma150": 10982,
       "above_ma150": true,
       "market_cap": 14336,
-      "updated_at": "2026-12-07T17:40:58.629543"
-    },
-    {
-      "ticker": "012630",
-      "name": "HDC",
-      "price": 23050,
-      "change_rate": 12.71,
-      "volume_ratio": 4.0,
-      "volume_rank": 15,
-      "ma150": 22132,
-      "above_ma150": true,
-      "market_cap": 13068,
-      "updated_at": "2026-12-07T17:40:58.630469"
+      "updated_at": "2026-12-07T20:51:26.713556"
     },
     {
       "ticker": "004990",
       "name": "롯데지주",
-      "price": 25500,
-      "change_rate": 14.35,
-      "volume_ratio": 3.8,
-      "volume_rank": 16,
-      "ma150": 24133,
+      "price": 25300,
+      "change_rate": 13.45,
+      "volume_ratio": 4.0,
+      "volume_rank": 14,
+      "ma150": 24132,
       "above_ma150": true,
       "market_cap": 25214,
-      "updated_at": "2026-12-07T17:40:58.621790"
+      "updated_at": "2026-12-07T20:51:26.667454"
+    },
+    {
+      "ticker": "012630",
+      "name": "HDC",
+      "price": 23200,
+      "change_rate": 13.45,
+      "volume_ratio": 4.0,
+      "volume_rank": 15,
+      "ma150": 22133,
+      "above_ma150": true,
+      "market_cap": 13068,
+      "updated_at": "2026-12-07T20:51:26.715603"
     },
     {
       "ticker": "030210",
       "name": "다올투자증권",
-      "price": 4365,
-      "change_rate": 15.94,
-      "volume_ratio": 3.7,
-      "volume_rank": 17,
+      "price": 4335,
+      "change_rate": 15.14,
+      "volume_ratio": 3.8,
+      "volume_rank": 16,
       "ma150": 3700,
       "above_ma150": true,
       "market_cap": 2640,
-      "updated_at": "2026-12-07T17:40:58.669351"
+      "updated_at": "2026-12-07T20:51:26.910045"
     },
     {
       "ticker": "000210",
       "name": "DL",
-      "price": 46100,
-      "change_rate": 15.83,
-      "volume_ratio": 3.6,
-      "volume_rank": 18,
-      "ma150": 49110,
+      "price": 46500,
+      "change_rate": 16.83,
+      "volume_ratio": 3.7,
+      "volume_rank": 17,
+      "ma150": 49113,
       "above_ma150": false,
       "market_cap": 9744,
-      "updated_at": "2026-12-07T17:40:58.634554"
+      "updated_at": "2026-12-07T20:51:26.759060"
     },
     {
       "ticker": "010130",
       "name": "고려아연",
-      "price": 1016000,
-      "change_rate": 13.52,
+      "price": 1004000,
+      "change_rate": 12.18,
       "volume_ratio": 3.5,
-      "volume_rank": 19,
-      "ma150": 1121446,
+      "volume_rank": 18,
+      "ma150": 1121366,
       "above_ma150": false,
       "market_cap": 209564,
-      "updated_at": "2026-12-07T17:40:58.608628"
+      "updated_at": "2026-12-07T20:51:26.615281"
     },
     {
       "ticker": "456010",
@@ -240,71 +228,47 @@
       "price": 39500,
       "change_rate": 17.21,
       "volume_ratio": 3.4,
-      "volume_rank": 20,
+      "volume_rank": 19,
       "ma150": 19742,
       "above_ma150": true,
       "market_cap": 5790,
-      "updated_at": "2026-12-07T17:40:58.644011"
-    },
-    {
-      "ticker": "003200",
-      "name": "일신방직",
-      "price": 11440,
-      "change_rate": 12.16,
-      "volume_ratio": 3.1,
-      "volume_rank": 21,
-      "ma150": 10780,
-      "above_ma150": true,
-      "market_cap": 2608,
-      "updated_at": "2026-12-07T17:40:58.669833"
+      "updated_at": "2026-12-07T20:51:26.837685"
     },
     {
       "ticker": "001230",
       "name": "동국홀딩스",
-      "price": 1891,
-      "change_rate": 13.64,
-      "volume_ratio": 2.9,
-      "volume_rank": 22,
+      "price": 1878,
+      "change_rate": 12.86,
+      "volume_ratio": 3.0,
+      "volume_rank": 20,
       "ma150": 1948,
       "above_ma150": false,
       "market_cap": 2920,
-      "updated_at": "2026-12-07T17:40:58.665664"
+      "updated_at": "2026-12-07T20:51:26.900153"
     },
     {
       "ticker": "338840",
       "name": "와이바이오로직스",
-      "price": 11090,
-      "change_rate": 14.8,
-      "volume_ratio": 2.7,
-      "volume_rank": 23,
+      "price": 11200,
+      "change_rate": 15.94,
+      "volume_ratio": 2.8,
+      "volume_rank": 21,
       "ma150": 11219,
       "above_ma150": false,
       "market_cap": 1725,
-      "updated_at": "2026-12-07T17:40:58.689909"
+      "updated_at": "2026-12-07T20:51:26.986015"
     },
     {
-      "ticker": "053350",
-      "name": "이니텍",
-      "price": 4935,
-      "change_rate": 12.16,
-      "volume_ratio": 2.5,
-      "volume_rank": 24,
-      "ma150": 3965,
+      "ticker": "411080",
+      "name": "샌즈랩",
+      "price": 8110,
+      "change_rate": 12.48,
+      "volume_ratio": 2.6,
+      "volume_rank": 22,
+      "ma150": 5609,
       "above_ma150": true,
-      "market_cap": 1057,
-      "updated_at": "2026-12-07T17:40:58.735797"
-    },
-    {
-      "ticker": "078930",
-      "name": "GS",
-      "price": 91400,
-      "change_rate": 14.25,
-      "volume_ratio": 2.4,
-      "volume_rank": 25,
-      "ma150": 89005,
-      "above_ma150": true,
-      "market_cap": 82676,
-      "updated_at": "2026-12-07T17:40:58.612767"
+      "market_cap": 1238,
+      "updated_at": "2026-12-07T20:51:27.049181"
     },
     {
       "ticker": "263860",
@@ -312,35 +276,23 @@
       "price": 70700,
       "change_rate": 29.96,
       "volume_ratio": 2.4,
-      "volume_rank": 26,
+      "volume_rank": 23,
       "ma150": 19637,
       "above_ma150": true,
       "market_cap": 6419,
-      "updated_at": "2026-12-07T17:40:58.641426"
+      "updated_at": "2026-12-07T20:51:26.804199"
     },
     {
-      "ticker": "411080",
-      "name": "샌즈랩",
-      "price": 8130,
-      "change_rate": 12.76,
-      "volume_ratio": 2.4,
-      "volume_rank": 27,
-      "ma150": 5609,
-      "above_ma150": true,
-      "market_cap": 1238,
-      "updated_at": "2026-12-07T17:40:58.721424"
-    },
-    {
-      "ticker": "267250",
-      "name": "HD현대",
-      "price": 145100,
-      "change_rate": 13.09,
+      "ticker": "089590",
+      "name": "제주항공",
+      "price": 9440,
+      "change_rate": 13.73,
       "volume_ratio": 2.3,
-      "volume_rank": 28,
-      "ma150": 205464,
-      "above_ma150": false,
-      "market_cap": 113276,
-      "updated_at": "2026-12-07T17:40:58.610929"
+      "volume_rank": 24,
+      "ma150": 5168,
+      "above_ma150": true,
+      "market_cap": 7612,
+      "updated_at": "2026-12-07T20:51:26.775800"
     },
     {
       "ticker": "053800",
@@ -348,23 +300,11 @@
       "price": 192700,
       "change_rate": 15.81,
       "volume_ratio": 2.2,
-      "volume_rank": 29,
+      "volume_rank": 25,
       "ma150": 75418,
       "above_ma150": true,
       "market_cap": 21440,
-      "updated_at": "2026-12-07T17:40:58.623656"
-    },
-    {
-      "ticker": "089590",
-      "name": "제주항공",
-      "price": 9450,
-      "change_rate": 13.86,
-      "volume_ratio": 2.2,
-      "volume_rank": 30,
-      "ma150": 5168,
-      "above_ma150": true,
-      "market_cap": 7612,
-      "updated_at": "2026-12-07T17:40:58.637944"
+      "updated_at": "2026-12-07T20:51:26.672110"
     }
   ]
 }
