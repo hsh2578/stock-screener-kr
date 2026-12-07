@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T05:06:15.638062",
+    "lastUpdated": "2026-12-08T07:00:49.988134",
     "marketDate": "2026-12-07",
     "totalCount": 4,
     "screened_from": 1273
@@ -22,7 +22,25 @@
       "success_prob": 8.2,
       "predicted_gain": 17.8,
       "ai_score": 21.8,
-      "updated_at": "2026-12-08T05:06:07.692376"
+      "updated_at": "2026-12-08T07:00:42.874795"
+    },
+    {
+      "ticker": "005710",
+      "name": "대원산업",
+      "price": 11740,
+      "change_rate": 3.89,
+      "breakout_date": "2026-11-27",
+      "resistance": 11120,
+      "days_since_breakout": 6,
+      "breakout_pct": 5.58,
+      "gain_since_breakout": 3.44,
+      "ma150": 10959,
+      "above_ma150": true,
+      "market_cap": 2352,
+      "success_prob": 10.2,
+      "predicted_gain": 13.2,
+      "ai_score": 19.0,
+      "updated_at": "2026-12-08T07:00:45.943335"
     },
     {
       "ticker": "068760",
@@ -40,25 +58,7 @@
       "success_prob": 8.8,
       "predicted_gain": 13.5,
       "ai_score": 18.3,
-      "updated_at": "2026-12-08T05:06:08.391949"
-    },
-    {
-      "ticker": "005710",
-      "name": "대원산업",
-      "price": 11740,
-      "change_rate": 3.89,
-      "breakout_date": "2026-11-27",
-      "resistance": 11120,
-      "days_since_breakout": 6,
-      "breakout_pct": 5.58,
-      "gain_since_breakout": 3.44,
-      "ma150": 10959,
-      "above_ma150": true,
-      "market_cap": 2352,
-      "success_prob": 11.7,
-      "predicted_gain": 10.0,
-      "ai_score": 17.2,
-      "updated_at": "2026-12-08T05:06:11.990143"
+      "updated_at": "2026-12-08T07:00:43.432930"
     },
     {
       "ticker": "086900",
@@ -76,7 +76,7 @@
       "success_prob": 5.4,
       "predicted_gain": 11.8,
       "ai_score": 14.4,
-      "updated_at": "2026-12-08T05:06:10.002615"
+      "updated_at": "2026-12-08T07:00:44.952131"
     }
   ]
 }
