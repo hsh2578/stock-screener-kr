@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T00:47:13.920817",
+    "lastUpdated": "2026-12-09T03:58:02.843866",
     "marketDate": "2026-12-08",
     "totalCount": 9,
     "screened_from": 1287
@@ -19,10 +19,10 @@
       "ma150": 21747,
       "above_ma150": true,
       "market_cap": 2631,
-      "success_prob": 42.9,
-      "predicted_gain": 17.7,
-      "ai_score": 46.0,
-      "updated_at": "2026-12-09T00:47:10.594390"
+      "success_prob": 24.5,
+      "predicted_gain": 23.1,
+      "ai_score": 38.0,
+      "updated_at": "2026-12-09T03:57:57.078304"
     },
     {
       "ticker": "022100",
@@ -40,7 +40,25 @@
       "success_prob": 8.2,
       "predicted_gain": 17.8,
       "ai_score": 21.8,
-      "updated_at": "2026-12-09T00:47:06.691727"
+      "updated_at": "2026-12-09T03:57:52.146931"
+    },
+    {
+      "ticker": "005710",
+      "name": "대원산업",
+      "price": 11820,
+      "change_rate": 0.68,
+      "breakout_date": "2026-11-27",
+      "resistance": 11120,
+      "days_since_breakout": 7,
+      "breakout_pct": 6.29,
+      "gain_since_breakout": 4.14,
+      "ma150": 10947,
+      "above_ma150": true,
+      "market_cap": 2368,
+      "success_prob": 10.2,
+      "predicted_gain": 13.2,
+      "ai_score": 19.0,
+      "updated_at": "2026-12-09T03:57:57.354371"
     },
     {
       "ticker": "068760",
@@ -58,25 +76,7 @@
       "success_prob": 8.8,
       "predicted_gain": 13.5,
       "ai_score": 18.3,
-      "updated_at": "2026-12-09T00:47:07.269483"
-    },
-    {
-      "ticker": "005710",
-      "name": "대원산업",
-      "price": 11820,
-      "change_rate": 0.68,
-      "breakout_date": "2026-11-27",
-      "resistance": 11120,
-      "days_since_breakout": 7,
-      "breakout_pct": 6.29,
-      "gain_since_breakout": 4.14,
-      "ma150": 10947,
-      "above_ma150": true,
-      "market_cap": 2368,
-      "success_prob": 11.7,
-      "predicted_gain": 10.0,
-      "ai_score": 17.2,
-      "updated_at": "2026-12-09T00:47:10.840628"
+      "updated_at": "2026-12-09T03:57:52.937595"
     },
     {
       "ticker": "267980",
@@ -94,7 +94,7 @@
       "success_prob": 4.9,
       "predicted_gain": 14.0,
       "ai_score": 16.0,
-      "updated_at": "2026-12-09T00:47:09.628063"
+      "updated_at": "2026-12-09T03:57:56.793870"
     },
     {
       "ticker": "086900",
@@ -112,7 +112,7 @@
       "success_prob": 5.4,
       "predicted_gain": 11.8,
       "ai_score": 14.4,
-      "updated_at": "2026-12-09T00:47:08.934012"
+      "updated_at": "2026-12-09T03:57:54.779205"
     },
     {
       "ticker": "086280",
@@ -130,7 +130,7 @@
       "success_prob": 5.4,
       "predicted_gain": 9.9,
       "ai_score": 12.7,
-      "updated_at": "2026-12-09T00:47:05.962515"
+      "updated_at": "2026-12-09T03:57:50.947687"
     },
     {
       "ticker": "078000",
@@ -148,7 +148,7 @@
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-09T00:47:12.251467"
+      "updated_at": "2026-12-09T03:58:01.557630"
     },
     {
       "ticker": "035000",
@@ -166,7 +166,7 @@
       "success_prob": 1.0,
       "predicted_gain": 8.6,
       "ai_score": 8.5,
-      "updated_at": "2026-12-09T00:47:13.644678"
+      "updated_at": "2026-12-09T03:58:02.506377"
     }
   ]
 }
