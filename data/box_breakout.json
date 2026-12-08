@@ -1,9 +1,67 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T07:00:49.973596",
-    "marketDate": "2026-12-07",
-    "totalCount": 0,
-    "screened_from": 1273
+    "lastUpdated": "2026-12-08T20:04:35.885551",
+    "marketDate": "2026-12-08",
+    "totalCount": 3,
+    "screened_from": 1287
   },
-  "data": []
+  "data": [
+    {
+      "ticker": "044820",
+      "name": "코스맥스비티아이",
+      "price": 27300,
+      "change_rate": 3.21,
+      "breakout_date": "2026-12-08",
+      "days_since_breakout": 0,
+      "breakout_price": 26150,
+      "breakout_pct": 4.4,
+      "gain_since_breakout": 0.0,
+      "volume_ratio": 2.9,
+      "ma150": 21746,
+      "above_ma150": true,
+      "market_cap": 2631,
+      "success_prob": 37.0,
+      "predicted_gain": 17.5,
+      "ai_score": 41.7,
+      "updated_at": "2026-12-08T20:04:32.392254"
+    },
+    {
+      "ticker": "267980",
+      "name": "매일유업",
+      "price": 36900,
+      "change_rate": 3.07,
+      "breakout_date": "2026-12-08",
+      "days_since_breakout": 0,
+      "breakout_price": 35550,
+      "breakout_pct": 3.8,
+      "gain_since_breakout": 0.0,
+      "volume_ratio": 5.3,
+      "ma150": 34019,
+      "above_ma150": true,
+      "market_cap": 2843,
+      "success_prob": 6.1,
+      "predicted_gain": 12.7,
+      "ai_score": 15.7,
+      "updated_at": "2026-12-08T20:04:32.340852"
+    },
+    {
+      "ticker": "078000",
+      "name": "텔코웨어",
+      "price": 14050,
+      "change_rate": 3.01,
+      "breakout_date": "2026-12-08",
+      "days_since_breakout": 0,
+      "breakout_price": 13620,
+      "breakout_pct": 3.16,
+      "gain_since_breakout": 0.0,
+      "volume_ratio": 2.7,
+      "ma150": 13553,
+      "above_ma150": true,
+      "market_cap": 1298,
+      "success_prob": 1.2,
+      "predicted_gain": 10.0,
+      "ai_score": 9.8,
+      "updated_at": "2026-12-08T20:04:34.130414"
+    }
+  ]
 }
