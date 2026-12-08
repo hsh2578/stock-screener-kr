@@ -1,22 +1,34 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T20:04:28.420139",
+    "lastUpdated": "2026-12-08T22:30:17.826971",
     "marketDate": "2026-12-08",
-    "totalCount": 16,
+    "totalCount": 15,
     "screened_from": 1287
   },
   "data": [
     {
       "ticker": "304100",
       "name": "솔트룩스",
-      "price": 16840,
-      "change_rate": 29.94,
-      "volume_ratio": 27.0,
+      "price": 16520,
+      "change_rate": 27.47,
+      "volume_ratio": 27.1,
       "volume_rank": 1,
-      "ma150": 14702,
+      "ma150": 14700,
       "above_ma150": true,
       "market_cap": 2080,
-      "updated_at": "2026-12-08T20:04:28.358416"
+      "updated_at": "2026-12-08T22:30:17.781862"
+    },
+    {
+      "ticker": "092200",
+      "name": "디아이씨",
+      "price": 5470,
+      "change_rate": 22.37,
+      "volume_ratio": 23.7,
+      "volume_rank": 2,
+      "ma150": 5728,
+      "above_ma150": false,
+      "market_cap": 2127,
+      "updated_at": "2026-12-08T22:30:17.781013"
     },
     {
       "ticker": "067920",
@@ -24,71 +36,59 @@
       "price": 12580,
       "change_rate": 29.96,
       "volume_ratio": 23.5,
-      "volume_rank": 2,
+      "volume_rank": 3,
       "ma150": 5834,
       "above_ma150": true,
       "market_cap": 1383,
-      "updated_at": "2026-12-08T20:04:28.392336"
-    },
-    {
-      "ticker": "092200",
-      "name": "디아이씨",
-      "price": 5680,
-      "change_rate": 27.07,
-      "volume_ratio": 22.9,
-      "volume_rank": 3,
-      "ma150": 5730,
-      "above_ma150": false,
-      "market_cap": 2127,
-      "updated_at": "2026-12-08T20:04:28.357266"
+      "updated_at": "2026-12-08T22:30:17.804125"
     },
     {
       "ticker": "170790",
       "name": "파이오링크",
-      "price": 19520,
-      "change_rate": 17.31,
+      "price": 19340,
+      "change_rate": 16.23,
       "volume_ratio": 21.0,
       "volume_rank": 4,
-      "ma150": 8951,
+      "ma150": 8950,
       "above_ma150": true,
       "market_cap": 1237,
-      "updated_at": "2026-12-08T20:04:28.400678"
+      "updated_at": "2026-12-08T22:30:17.810023"
     },
     {
       "ticker": "108860",
       "name": "셀바스AI",
-      "price": 9450,
-      "change_rate": 15.95,
-      "volume_ratio": 18.4,
+      "price": 9440,
+      "change_rate": 15.83,
+      "volume_ratio": 18.7,
       "volume_rank": 5,
       "ma150": 8777,
       "above_ma150": true,
       "market_cap": 2540,
-      "updated_at": "2026-12-08T20:04:28.346571"
+      "updated_at": "2026-12-08T22:30:17.773846"
     },
     {
       "ticker": "007860",
       "name": "서연",
-      "price": 7570,
-      "change_rate": 18.65,
-      "volume_ratio": 15.4,
+      "price": 7520,
+      "change_rate": 17.87,
+      "volume_ratio": 15.6,
       "volume_rank": 6,
       "ma150": 7716,
       "above_ma150": false,
       "market_cap": 1765,
-      "updated_at": "2026-12-08T20:04:28.369303"
+      "updated_at": "2026-12-08T22:30:17.791746"
     },
     {
       "ticker": "007700",
       "name": "F&F홀딩스",
-      "price": 16240,
-      "change_rate": 14.53,
-      "volume_ratio": 13.3,
+      "price": 16000,
+      "change_rate": 12.83,
+      "volume_ratio": 13.5,
       "volume_rank": 7,
-      "ma150": 14777,
+      "ma150": 14775,
       "above_ma150": true,
       "market_cap": 6258,
-      "updated_at": "2026-12-08T20:04:28.309725"
+      "updated_at": "2026-12-08T22:30:17.743735"
     },
     {
       "ticker": "042000",
@@ -100,7 +100,7 @@
       "ma150": 17773,
       "above_ma150": true,
       "market_cap": 5343,
-      "updated_at": "2026-12-08T20:04:28.314006"
+      "updated_at": "2026-12-08T22:30:17.746856"
     },
     {
       "ticker": "443670",
@@ -112,91 +112,79 @@
       "ma150": 4155,
       "above_ma150": true,
       "market_cap": 2396,
-      "updated_at": "2026-12-08T20:04:28.350281"
+      "updated_at": "2026-12-08T22:30:17.776476"
+    },
+    {
+      "ticker": "032940",
+      "name": "원익",
+      "price": 7960,
+      "change_rate": 12.59,
+      "volume_ratio": 6.6,
+      "volume_rank": 10,
+      "ma150": 7315,
+      "above_ma150": true,
+      "market_cap": 1448,
+      "updated_at": "2026-12-08T22:30:17.802060"
     },
     {
       "ticker": "004020",
       "name": "현대제철",
-      "price": 32050,
-      "change_rate": 13.85,
-      "volume_ratio": 4.6,
-      "volume_rank": 10,
-      "ma150": 31126,
+      "price": 31600,
+      "change_rate": 12.26,
+      "volume_ratio": 4.7,
+      "volume_rank": 11,
+      "ma150": 31123,
       "above_ma150": true,
       "market_cap": 42168,
-      "updated_at": "2026-12-08T20:04:28.265929"
+      "updated_at": "2026-12-08T22:30:17.719498"
     },
     {
       "ticker": "005010",
       "name": "휴스틸",
-      "price": 3235,
-      "change_rate": 16.16,
+      "price": 3165,
+      "change_rate": 13.64,
       "volume_ratio": 4.5,
-      "volume_rank": 11,
-      "ma150": 4002,
+      "volume_rank": 12,
+      "ma150": 4001,
       "above_ma150": false,
       "market_cap": 1778,
-      "updated_at": "2026-12-08T20:04:28.368914"
-    },
-    {
-      "ticker": "001720",
-      "name": "신영증권",
-      "price": 142300,
-      "change_rate": 12.05,
-      "volume_ratio": 3.5,
-      "volume_rank": 12,
-      "ma150": 150232,
-      "above_ma150": false,
-      "market_cap": 22950,
-      "updated_at": "2026-12-08T20:04:28.273049"
+      "updated_at": "2026-12-08T22:30:17.791445"
     },
     {
       "ticker": "281740",
       "name": "레이크머티리얼즈",
-      "price": 13280,
-      "change_rate": 20.73,
-      "volume_ratio": 3.3,
+      "price": 13270,
+      "change_rate": 20.64,
+      "volume_ratio": 3.4,
       "volume_rank": 13,
       "ma150": 13407,
       "above_ma150": false,
       "market_cap": 8722,
-      "updated_at": "2026-12-08T20:04:28.299383"
-    },
-    {
-      "ticker": "003030",
-      "name": "세아제강지주",
-      "price": 130900,
-      "change_rate": 12.55,
-      "volume_ratio": 3.1,
-      "volume_rank": 14,
-      "ma150": 119749,
-      "above_ma150": true,
-      "market_cap": 5309,
-      "updated_at": "2026-12-08T20:04:28.314517"
+      "updated_at": "2026-12-08T22:30:17.737612"
     },
     {
       "ticker": "457190",
       "name": "이수스페셜티케미컬",
-      "price": 87300,
-      "change_rate": 20.08,
+      "price": 87000,
+      "change_rate": 19.67,
       "volume_ratio": 2.9,
-      "volume_rank": 15,
-      "ma150": 75623,
+      "volume_rank": 14,
+      "ma150": 75621,
       "above_ma150": true,
       "market_cap": 26290,
-      "updated_at": "2026-12-08T20:04:28.270815"
+      "updated_at": "2026-12-08T22:30:17.723287"
     },
     {
-      "ticker": "230240",
-      "name": "에치에프알",
-      "price": 11880,
-      "change_rate": 14.01,
-      "volume_ratio": 2.3,
-      "volume_rank": 16,
-      "ma150": 17119,
-      "above_ma150": false,
-      "market_cap": 1417,
-      "updated_at": "2026-12-08T20:04:28.390781"
+      "ticker": "310210",
+      "name": "보로노이",
+      "price": 177100,
+      "change_rate": 12.52,
+      "volume_ratio": 2.4,
+      "volume_rank": 15,
+      "ma150": 166372,
+      "above_ma150": true,
+      "market_cap": 32969,
+      "updated_at": "2026-12-08T22:30:17.721840"
     }
   ]
 }
