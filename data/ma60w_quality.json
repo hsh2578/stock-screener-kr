@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T04:49:48.194903",
-    "total_count": 7,
+    "updated_at": "2026-12-08T09:30:55.172670",
+    "total_count": 4,
     "conditions": {
       "ma60w_gap": "0.0% ~ 10.0%",
       "min_op_margin": "10.0%",
@@ -10,88 +10,52 @@
   },
   "data": [
     {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "current_price": 1253000,
-      "ma60w": 1251602,
-      "ma60w_gap": 0.11,
-      "op_margin": 74.5,
-      "op_growth_3y": 90.7,
-      "market_cap": 8856192,
-      "sector": "기타",
-      "updated_at": "2026-12-05T04:49:38.048913"
-    },
-    {
-      "ticker": "402340",
-      "name": "SK스퀘어",
-      "current_price": 793000,
-      "ma60w": 773566,
-      "ma60w_gap": 2.51,
-      "op_margin": 96.2,
-      "op_growth_3y": 717.5,
-      "market_cap": 1046157,
-      "sector": "기타",
-      "updated_at": "2026-12-05T04:49:42.333589"
-    },
-    {
-      "ticker": "010120",
-      "name": "LS ELECTRIC",
-      "current_price": 155700,
-      "ma60w": 154123,
-      "ma60w_gap": 1.02,
-      "op_margin": 10.5,
-      "op_growth_3y": 31.5,
-      "market_cap": 233550,
-      "sector": "기타",
-      "updated_at": "2026-12-05T04:49:42.335831"
-    },
-    {
       "ticker": "278470",
       "name": "에이피알",
-      "current_price": 307500,
-      "ma60w": 301614,
-      "ma60w_gap": 1.95,
+      "current_price": 303500,
+      "ma60w": 301842,
+      "ma60w_gap": 0.55,
       "op_margin": 23.8,
       "op_growth_3y": 110.5,
-      "market_cap": 115122,
+      "market_cap": 111004,
       "sector": "기타",
-      "updated_at": "2026-12-05T04:49:42.338489"
+      "updated_at": "2026-12-08T09:30:50.695069"
     },
     {
       "ticker": "003230",
       "name": "삼양식품",
-      "current_price": 1263000,
-      "ma60w": 1225362,
-      "ma60w_gap": 3.07,
+      "current_price": 1256000,
+      "ma60w": 1225843,
+      "ma60w_gap": 2.46,
       "op_margin": 23.6,
       "op_growth_3y": 79.7,
-      "market_cap": 95141,
+      "market_cap": 93635,
       "sector": "기타",
-      "updated_at": "2026-12-05T04:49:42.339488"
+      "updated_at": "2026-12-08T09:30:50.695999"
     },
     {
       "ticker": "004800",
       "name": "효성",
-      "current_price": 139300,
-      "ma60w": 137366,
-      "ma60w_gap": 1.41,
+      "current_price": 148000,
+      "ma60w": 137479,
+      "ma60w_gap": 7.65,
       "op_margin": 22.5,
       "op_growth_3y": 82.3,
-      "market_cap": 23319,
+      "market_cap": 26416,
       "sector": "기타",
-      "updated_at": "2026-12-05T04:49:45.501009"
+      "updated_at": "2026-12-08T09:30:53.663654"
     },
     {
-      "ticker": "294870",
-      "name": "IPARK현대산업개발",
-      "current_price": 24200,
-      "ma60w": 22019,
-      "ma60w_gap": 9.9,
-      "op_margin": 11.1,
-      "op_growth_3y": 28.8,
-      "market_cap": 15949,
+      "ticker": "012630",
+      "name": "HDC",
+      "current_price": 23200,
+      "ma60w": 21564,
+      "ma60w_gap": 7.58,
+      "op_margin": 14.0,
+      "op_growth_3y": 60.0,
+      "market_cap": 13519,
       "sector": "기타",
-      "updated_at": "2026-12-05T04:49:46.294489"
+      "updated_at": "2026-12-08T09:30:54.180155"
     }
   ]
 }
