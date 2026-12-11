@@ -1,35 +1,35 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T10:44:49.465038",
+    "lastUpdated": "2026-12-12T00:29:35.702845",
     "marketDate": "2026-12-11",
     "totalCount": 4,
-    "screened_from": 1288
+    "screened_from": 1283
   },
   "data": [
     {
       "ticker": "044820",
       "name": "코스맥스비티아이",
-      "price": 28200,
-      "change_rate": 0.53,
+      "price": 28400,
+      "change_rate": 1.25,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 3,
       "breakout_price": 26150,
-      "breakout_pct": 7.84,
-      "gain_since_breakout": 2.92,
+      "breakout_pct": 8.6,
+      "gain_since_breakout": 3.65,
       "volume_ratio": 2.9,
-      "ma150": 21948,
+      "ma150": 21949,
       "above_ma150": true,
-      "market_cap": 2708,
+      "market_cap": 2727,
       "success_prob": 44.9,
       "predicted_gain": 17.7,
       "ai_score": 47.4,
-      "updated_at": "2026-12-11T10:44:46.388258"
+      "updated_at": "2026-12-12T00:29:33.474943"
     },
     {
       "ticker": "002460",
       "name": "HS화성",
-      "price": 11430,
-      "change_rate": 0.18,
+      "price": 11060,
+      "change_rate": -3.07,
       "breakout_date": "2026-12-10",
       "days_since_breakout": 1,
       "breakout_price": 11120,
@@ -38,49 +38,50 @@
       "volume_ratio": 3.6,
       "ma150": 11238,
       "above_ma150": true,
-      "market_cap": 1160,
+      "market_cap": 1122,
       "success_prob": 21.3,
       "predicted_gain": 11.8,
       "ai_score": 25.6,
-      "updated_at": "2026-12-11T10:44:48.696147"
+      "updated_at": "2026-12-12T00:29:35.701215",
+      "vs_breakout_close": -3.07
     },
     {
       "ticker": "267980",
       "name": "매일유업",
-      "price": 36350,
-      "change_rate": -1.09,
+      "price": 36000,
+      "change_rate": -2.04,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 3,
       "breakout_price": 35550,
-      "breakout_pct": 2.25,
-      "gain_since_breakout": -2.02,
+      "breakout_pct": 1.27,
+      "gain_since_breakout": -2.96,
       "volume_ratio": 5.3,
-      "ma150": 34029,
+      "ma150": 34027,
       "above_ma150": true,
-      "market_cap": 2785,
+      "market_cap": 2758,
       "success_prob": 7.8,
       "predicted_gain": 13.1,
       "ai_score": 17.3,
-      "updated_at": "2026-12-11T10:44:46.370011"
+      "updated_at": "2026-12-12T00:29:33.446210"
     },
     {
       "ticker": "078000",
       "name": "텔코웨어",
-      "price": 13920,
-      "change_rate": -1.42,
+      "price": 14200,
+      "change_rate": 0.57,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 3,
       "breakout_price": 13620,
-      "breakout_pct": 2.2,
-      "gain_since_breakout": -0.93,
+      "breakout_pct": 4.26,
+      "gain_since_breakout": 1.07,
       "volume_ratio": 2.7,
-      "ma150": 13494,
+      "ma150": 13496,
       "above_ma150": true,
-      "market_cap": 1286,
+      "market_cap": 1312,
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-11T10:44:48.104402"
+      "updated_at": "2026-12-12T00:29:34.471786"
     }
   ]
 }
