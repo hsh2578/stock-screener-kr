@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12T08:52:04.023462",
+    "lastUpdated": "2026-12-12T10:42:53.124074",
     "marketDate": "2026-12-11",
     "totalCount": 12,
     "screened_from": 1283
@@ -22,7 +22,7 @@
       "success_prob": 44.9,
       "predicted_gain": 17.7,
       "ai_score": 47.4,
-      "updated_at": "2026-12-12T08:51:57.947107"
+      "updated_at": "2026-12-12T10:42:48.496620"
     },
     {
       "ticker": "002460",
@@ -40,7 +40,7 @@
       "success_prob": 21.3,
       "predicted_gain": 11.8,
       "ai_score": 25.6,
-      "updated_at": "2026-12-12T08:52:03.201389"
+      "updated_at": "2026-12-12T10:42:52.598430"
     },
     {
       "ticker": "022100",
@@ -58,25 +58,7 @@
       "success_prob": 8.2,
       "predicted_gain": 17.8,
       "ai_score": 21.8,
-      "updated_at": "2026-12-12T08:51:53.610766"
-    },
-    {
-      "ticker": "267980",
-      "name": "매일유업",
-      "price": 36000,
-      "change_rate": -2.04,
-      "breakout_date": "2026-12-08",
-      "resistance": 35550,
-      "days_since_breakout": 3,
-      "breakout_pct": 1.27,
-      "gain_since_breakout": -2.96,
-      "ma150": 34027,
-      "above_ma150": true,
-      "market_cap": 2758,
-      "success_prob": 7.8,
-      "predicted_gain": 13.1,
-      "ai_score": 17.3,
-      "updated_at": "2026-12-12T08:51:57.696476"
+      "updated_at": "2026-12-12T10:42:45.168777"
     },
     {
       "ticker": "005710",
@@ -94,7 +76,7 @@
       "success_prob": 11.7,
       "predicted_gain": 10.1,
       "ai_score": 17.2,
-      "updated_at": "2026-12-12T08:51:58.670119"
+      "updated_at": "2026-12-12T10:42:49.194880"
     },
     {
       "ticker": "005800",
@@ -112,7 +94,25 @@
       "success_prob": 11.4,
       "predicted_gain": 9.8,
       "ai_score": 16.8,
-      "updated_at": "2026-12-12T08:52:02.087800"
+      "updated_at": "2026-12-12T10:42:51.938418"
+    },
+    {
+      "ticker": "267980",
+      "name": "매일유업",
+      "price": 36000,
+      "change_rate": -2.04,
+      "breakout_date": "2026-12-08",
+      "resistance": 35550,
+      "days_since_breakout": 3,
+      "breakout_pct": 1.27,
+      "gain_since_breakout": -2.96,
+      "ma150": 34027,
+      "above_ma150": true,
+      "market_cap": 2758,
+      "success_prob": 4.9,
+      "predicted_gain": 14.0,
+      "ai_score": 16.0,
+      "updated_at": "2026-12-12T10:42:48.456229"
     },
     {
       "ticker": "086900",
@@ -130,7 +130,7 @@
       "success_prob": 5.4,
       "predicted_gain": 11.8,
       "ai_score": 14.4,
-      "updated_at": "2026-12-12T08:51:56.299983"
+      "updated_at": "2026-12-12T10:42:47.265803"
     },
     {
       "ticker": "086280",
@@ -148,7 +148,7 @@
       "success_prob": 5.4,
       "predicted_gain": 9.9,
       "ai_score": 12.7,
-      "updated_at": "2026-12-12T08:51:52.765772"
+      "updated_at": "2026-12-12T10:42:44.594218"
     },
     {
       "ticker": "352090",
@@ -166,7 +166,7 @@
       "success_prob": 8.2,
       "predicted_gain": 7.7,
       "ai_score": 12.6,
-      "updated_at": "2026-12-12T08:52:03.921984"
+      "updated_at": "2026-12-12T10:42:53.052489"
     },
     {
       "ticker": "003920",
@@ -184,7 +184,7 @@
       "success_prob": 4.0,
       "predicted_gain": 10.1,
       "ai_score": 11.9,
-      "updated_at": "2026-12-12T08:51:58.518104"
+      "updated_at": "2026-12-12T10:42:49.043394"
     },
     {
       "ticker": "078000",
@@ -202,7 +202,7 @@
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-12T08:52:01.939764"
+      "updated_at": "2026-12-12T10:42:51.850516"
     },
     {
       "ticker": "035000",
@@ -220,7 +220,7 @@
       "success_prob": 0.3,
       "predicted_gain": 8.5,
       "ai_score": 7.9,
-      "updated_at": "2026-12-12T08:52:03.661646"
+      "updated_at": "2026-12-12T10:42:52.862404"
     }
   ]
 }
