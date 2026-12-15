@@ -1,46 +1,94 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T11:30:27.870941",
+    "lastUpdated": "2026-12-15T14:24:36.491607",
     "marketDate": "2026-12-15",
-    "totalCount": 3,
+    "totalCount": 7,
     "screened_from": 1289
   },
   "data": [
     {
       "ticker": "053580",
       "name": "웹케시",
-      "price": 8010,
-      "change_rate": 23.04,
-      "volume_ratio": 63.1,
+      "price": 8460,
+      "change_rate": 29.95,
+      "volume_ratio": 84.6,
       "volume_rank": 1,
-      "ma150": 6746,
+      "ma150": 6749,
       "above_ma150": true,
-      "market_cap": 1037,
-      "updated_at": "2026-12-15T11:30:27.867911"
+      "market_cap": 1095,
+      "updated_at": "2026-12-15T14:24:36.484418"
+    },
+    {
+      "ticker": "094480",
+      "name": "갤럭시아머니트리",
+      "price": 5950,
+      "change_rate": 18.06,
+      "volume_ratio": 36.6,
+      "volume_rank": 2,
+      "ma150": 5328,
+      "above_ma150": true,
+      "market_cap": 2334,
+      "updated_at": "2026-12-15T14:24:36.415451"
+    },
+    {
+      "ticker": "462860",
+      "name": "더즌",
+      "price": 2910,
+      "change_rate": 29.91,
+      "volume_ratio": 32.4,
+      "volume_rank": 3,
+      "ma150": 2406,
+      "above_ma150": true,
+      "market_cap": 2064,
+      "updated_at": "2026-12-15T14:24:36.422707"
     },
     {
       "ticker": "294570",
       "name": "쿠콘",
-      "price": 32350,
-      "change_rate": 18.93,
-      "volume_ratio": 16.6,
-      "volume_rank": 2,
-      "ma150": 22870,
+      "price": 33850,
+      "change_rate": 24.45,
+      "volume_ratio": 24.9,
+      "volume_rank": 4,
+      "ma150": 22880,
       "above_ma150": true,
-      "market_cap": 3264,
-      "updated_at": "2026-12-15T11:30:27.781414"
+      "market_cap": 3416,
+      "updated_at": "2026-12-15T14:24:36.396840"
+    },
+    {
+      "ticker": "101730",
+      "name": "위메이드맥스",
+      "price": 4290,
+      "change_rate": 13.19,
+      "volume_ratio": 13.4,
+      "volume_rank": 5,
+      "ma150": 4057,
+      "above_ma150": true,
+      "market_cap": 3575,
+      "updated_at": "2026-12-15T14:24:36.394208"
     },
     {
       "ticker": "0039P0",
       "name": "매드업",
-      "price": 15550,
-      "change_rate": 24.1,
-      "volume_ratio": 4.2,
-      "volume_rank": 3,
+      "price": 15120,
+      "change_rate": 20.67,
+      "volume_ratio": 5.2,
+      "volume_rank": 6,
       "ma150": null,
       "above_ma150": false,
-      "market_cap": 2931,
-      "updated_at": "2026-12-15T11:30:27.785668"
+      "market_cap": 2850,
+      "updated_at": "2026-12-15T14:24:36.403783"
+    },
+    {
+      "ticker": "065660",
+      "name": "안트로젠",
+      "price": 16370,
+      "change_rate": 14.08,
+      "volume_ratio": 3.2,
+      "volume_rank": 7,
+      "ma150": 18111,
+      "above_ma150": false,
+      "market_cap": 1637,
+      "updated_at": "2026-12-15T14:24:36.440424"
     }
   ]
 }
