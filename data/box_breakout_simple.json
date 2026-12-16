@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T02:30:27.547970",
+    "lastUpdated": "2026-12-17T04:02:02.119990",
     "marketDate": "2026-12-16",
     "totalCount": 9,
     "screened_from": 1290
@@ -19,10 +19,10 @@
       "ma150": 22127,
       "above_ma150": true,
       "market_cap": 2708,
-      "success_prob": 42.9,
-      "predicted_gain": 17.7,
-      "ai_score": 46.0,
-      "updated_at": "2026-12-17T02:30:23.408828"
+      "success_prob": 24.5,
+      "predicted_gain": 23.1,
+      "ai_score": 38.0,
+      "updated_at": "2026-12-17T04:01:57.858103"
     },
     {
       "ticker": "086280",
@@ -40,7 +40,7 @@
       "success_prob": 23.3,
       "predicted_gain": 14.3,
       "ai_score": 29.2,
-      "updated_at": "2026-12-17T02:30:18.444857"
+      "updated_at": "2026-12-17T04:01:54.247444"
     },
     {
       "ticker": "002460",
@@ -58,7 +58,7 @@
       "success_prob": 21.3,
       "predicted_gain": 11.8,
       "ai_score": 25.6,
-      "updated_at": "2026-12-17T02:30:26.899700"
+      "updated_at": "2026-12-17T04:02:01.636837"
     },
     {
       "ticker": "022100",
@@ -76,25 +76,7 @@
       "success_prob": 8.2,
       "predicted_gain": 17.8,
       "ai_score": 21.8,
-      "updated_at": "2026-12-17T02:30:19.341780"
-    },
-    {
-      "ticker": "267980",
-      "name": "매일유업",
-      "price": 34650,
-      "change_rate": -2.26,
-      "breakout_date": "2026-12-08",
-      "resistance": 35550,
-      "days_since_breakout": 6,
-      "breakout_pct": -2.53,
-      "gain_since_breakout": -6.6,
-      "ma150": 34022,
-      "above_ma150": true,
-      "market_cap": 2655,
-      "success_prob": 7.8,
-      "predicted_gain": 13.1,
-      "ai_score": 17.3,
-      "updated_at": "2026-12-17T02:30:23.469250"
+      "updated_at": "2026-12-17T04:01:55.028290"
     },
     {
       "ticker": "005800",
@@ -112,7 +94,25 @@
       "success_prob": 11.4,
       "predicted_gain": 9.8,
       "ai_score": 16.8,
-      "updated_at": "2026-12-17T02:30:26.253214"
+      "updated_at": "2026-12-17T04:02:00.511073"
+    },
+    {
+      "ticker": "267980",
+      "name": "매일유업",
+      "price": 34650,
+      "change_rate": -2.26,
+      "breakout_date": "2026-12-08",
+      "resistance": 35550,
+      "days_since_breakout": 6,
+      "breakout_pct": -2.53,
+      "gain_since_breakout": -6.6,
+      "ma150": 34022,
+      "above_ma150": true,
+      "market_cap": 2655,
+      "success_prob": 4.9,
+      "predicted_gain": 14.0,
+      "ai_score": 16.0,
+      "updated_at": "2026-12-17T04:01:57.902209"
     },
     {
       "ticker": "086900",
@@ -130,7 +130,7 @@
       "success_prob": 5.4,
       "predicted_gain": 11.8,
       "ai_score": 14.4,
-      "updated_at": "2026-12-17T02:30:27.500110",
+      "updated_at": "2026-12-17T04:02:02.113350",
       "vs_breakout_close": 1.74
     },
     {
@@ -149,7 +149,7 @@
       "success_prob": 8.2,
       "predicted_gain": 7.6,
       "ai_score": 12.6,
-      "updated_at": "2026-12-17T02:30:27.427155"
+      "updated_at": "2026-12-17T04:02:01.928613"
     },
     {
       "ticker": "078000",
@@ -167,7 +167,7 @@
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-17T02:30:27.500742",
+      "updated_at": "2026-12-17T04:02:02.113894",
       "vs_breakout_close": -1.85
     }
   ]
