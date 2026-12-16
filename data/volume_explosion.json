@@ -1,70 +1,94 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T11:34:37.028586",
+    "lastUpdated": "2026-12-16T12:50:15.705744",
     "marketDate": "2026-12-16",
-    "totalCount": 5,
-    "screened_from": 1290
+    "totalCount": 7,
+    "screened_from": 1292
   },
   "data": [
     {
       "ticker": "000700",
       "name": "유수홀딩스",
-      "price": 12830,
-      "change_rate": 20.58,
-      "volume_ratio": 97.4,
+      "price": 12835,
+      "change_rate": 20.63,
+      "volume_ratio": 101.3,
       "volume_rank": 1,
       "ma150": 6214,
       "above_ma150": true,
-      "market_cap": 3341,
-      "updated_at": "2026-12-16T11:34:36.943073"
+      "market_cap": 3342,
+      "updated_at": "2026-12-16T12:50:15.510279"
+    },
+    {
+      "ticker": "053580",
+      "name": "웹케시",
+      "price": 10300,
+      "change_rate": 21.75,
+      "volume_ratio": 91.2,
+      "volume_rank": 2,
+      "ma150": 6760,
+      "above_ma150": true,
+      "market_cap": 1334,
+      "updated_at": "2026-12-16T12:50:15.648983"
     },
     {
       "ticker": "032620",
       "name": "GC메디아이",
-      "price": 3670,
-      "change_rate": 16.88,
-      "volume_ratio": 46.2,
-      "volume_rank": 2,
-      "ma150": 3063,
+      "price": 3690,
+      "change_rate": 17.52,
+      "volume_ratio": 55.0,
+      "volume_rank": 3,
+      "ma150": 3064,
       "above_ma150": true,
-      "market_cap": 1915,
-      "updated_at": "2026-12-16T11:34:36.986421"
+      "market_cap": 1926,
+      "updated_at": "2026-12-16T12:50:15.579863"
     },
     {
       "ticker": "054450",
       "name": "텔레칩스",
-      "price": 9010,
-      "change_rate": 14.49,
-      "volume_ratio": 39.0,
-      "volume_rank": 3,
-      "ma150": 10099,
+      "price": 8970,
+      "change_rate": 13.98,
+      "volume_ratio": 43.1,
+      "volume_rank": 4,
+      "ma150": 10098,
       "above_ma150": false,
-      "market_cap": 1364,
-      "updated_at": "2026-12-16T11:34:37.005397"
+      "market_cap": 1358,
+      "updated_at": "2026-12-16T12:50:15.646693"
     },
     {
       "ticker": "475040",
       "name": "스트라드비젼",
-      "price": 3040,
-      "change_rate": 14.72,
-      "volume_ratio": 19.7,
-      "volume_rank": 4,
+      "price": 3015,
+      "change_rate": 13.77,
+      "volume_ratio": 21.1,
+      "volume_rank": 5,
       "ma150": null,
       "above_ma150": false,
-      "market_cap": 1638,
-      "updated_at": "2026-12-16T11:34:36.995015"
+      "market_cap": 1625,
+      "updated_at": "2026-12-16T12:50:15.609487"
     },
     {
       "ticker": "008970",
       "name": "KBI동양철관",
-      "price": 1337,
-      "change_rate": 18.95,
-      "volume_ratio": 9.9,
-      "volume_rank": 5,
-      "ma150": 1215,
+      "price": 1275,
+      "change_rate": 13.43,
+      "volume_ratio": 11.8,
+      "volume_rank": 6,
+      "ma150": 1214,
       "above_ma150": true,
-      "market_cap": 1387,
-      "updated_at": "2026-12-16T11:34:37.004470"
+      "market_cap": 1322,
+      "updated_at": "2026-12-16T12:50:15.657509"
+    },
+    {
+      "ticker": "101730",
+      "name": "위메이드맥스",
+      "price": 4860,
+      "change_rate": 13.55,
+      "volume_ratio": 5.2,
+      "volume_rank": 7,
+      "ma150": 4055,
+      "above_ma150": true,
+      "market_cap": 4050,
+      "updated_at": "2026-12-16T12:50:15.491957"
     }
   ]
 }
