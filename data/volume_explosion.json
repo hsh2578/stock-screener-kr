@@ -1,9 +1,9 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T09:37:31.657392",
+    "lastUpdated": "2026-12-16T11:34:37.028586",
     "marketDate": "2026-12-16",
     "totalCount": 5,
-    "screened_from": 1289
+    "screened_from": 1290
   },
   "data": [
     {
@@ -11,60 +11,60 @@
       "name": "유수홀딩스",
       "price": 12830,
       "change_rate": 20.58,
-      "volume_ratio": 68.1,
+      "volume_ratio": 97.4,
       "volume_rank": 1,
       "ma150": 6214,
       "above_ma150": true,
       "market_cap": 3341,
-      "updated_at": "2026-12-16T09:37:31.446333"
+      "updated_at": "2026-12-16T11:34:36.943073"
     },
     {
-      "ticker": "053580",
-      "name": "웹케시",
-      "price": 9670,
-      "change_rate": 14.3,
-      "volume_ratio": 35.3,
+      "ticker": "032620",
+      "name": "GC메디아이",
+      "price": 3670,
+      "change_rate": 16.88,
+      "volume_ratio": 46.2,
       "volume_rank": 2,
-      "ma150": 6756,
+      "ma150": 3063,
       "above_ma150": true,
-      "market_cap": 1252,
-      "updated_at": "2026-12-16T09:37:31.619971"
-    },
-    {
-      "ticker": "118990",
-      "name": "모트렉스",
-      "price": 6680,
-      "change_rate": 15.37,
-      "volume_ratio": 24.5,
-      "volume_rank": 3,
-      "ma150": 6041,
-      "above_ma150": true,
-      "market_cap": 1639,
-      "updated_at": "2026-12-16T09:37:31.553774"
-    },
-    {
-      "ticker": "475040",
-      "name": "스트라드비젼",
-      "price": 3145,
-      "change_rate": 18.68,
-      "volume_ratio": 11.2,
-      "volume_rank": 4,
-      "ma150": null,
-      "above_ma150": false,
-      "market_cap": 1695,
-      "updated_at": "2026-12-16T09:37:31.541603"
+      "market_cap": 1915,
+      "updated_at": "2026-12-16T11:34:36.986421"
     },
     {
       "ticker": "054450",
       "name": "텔레칩스",
-      "price": 9400,
-      "change_rate": 19.44,
-      "volume_ratio": 7.4,
-      "volume_rank": 5,
-      "ma150": 10101,
+      "price": 9010,
+      "change_rate": 14.49,
+      "volume_ratio": 39.0,
+      "volume_rank": 3,
+      "ma150": 10099,
       "above_ma150": false,
-      "market_cap": 1423,
-      "updated_at": "2026-12-16T09:37:31.594644"
+      "market_cap": 1364,
+      "updated_at": "2026-12-16T11:34:37.005397"
+    },
+    {
+      "ticker": "475040",
+      "name": "스트라드비젼",
+      "price": 3040,
+      "change_rate": 14.72,
+      "volume_ratio": 19.7,
+      "volume_rank": 4,
+      "ma150": null,
+      "above_ma150": false,
+      "market_cap": 1638,
+      "updated_at": "2026-12-16T11:34:36.995015"
+    },
+    {
+      "ticker": "008970",
+      "name": "KBI동양철관",
+      "price": 1337,
+      "change_rate": 18.95,
+      "volume_ratio": 9.9,
+      "volume_rank": 5,
+      "ma150": 1215,
+      "above_ma150": true,
+      "market_cap": 1387,
+      "updated_at": "2026-12-16T11:34:37.004470"
     }
   ]
 }
