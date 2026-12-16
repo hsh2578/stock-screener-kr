@@ -1,94 +1,118 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T12:50:15.705744",
+    "lastUpdated": "2026-12-16T20:50:21.158437",
     "marketDate": "2026-12-16",
-    "totalCount": 7,
-    "screened_from": 1292
+    "totalCount": 9,
+    "screened_from": 1290
   },
   "data": [
     {
-      "ticker": "000700",
-      "name": "유수홀딩스",
-      "price": 12835,
-      "change_rate": 20.63,
-      "volume_ratio": 101.3,
-      "volume_rank": 1,
-      "ma150": 6214,
-      "above_ma150": true,
-      "market_cap": 3342,
-      "updated_at": "2026-12-16T12:50:15.510279"
-    },
-    {
       "ticker": "053580",
       "name": "웹케시",
-      "price": 10300,
-      "change_rate": 21.75,
-      "volume_ratio": 91.2,
-      "volume_rank": 2,
-      "ma150": 6760,
+      "price": 9720,
+      "change_rate": 14.89,
+      "volume_ratio": 124.3,
+      "volume_rank": 1,
+      "ma150": 6756,
       "above_ma150": true,
-      "market_cap": 1334,
-      "updated_at": "2026-12-16T12:50:15.648983"
+      "market_cap": 1259,
+      "updated_at": "2026-12-16T20:50:21.137624"
+    },
+    {
+      "ticker": "000700",
+      "name": "유수홀딩스",
+      "price": 12840,
+      "change_rate": 20.68,
+      "volume_ratio": 117.0,
+      "volume_rank": 2,
+      "ma150": 6214,
+      "above_ma150": true,
+      "market_cap": 3343,
+      "updated_at": "2026-12-16T20:50:21.058910"
     },
     {
       "ticker": "032620",
       "name": "GC메디아이",
-      "price": 3690,
-      "change_rate": 17.52,
-      "volume_ratio": 55.0,
+      "price": 3570,
+      "change_rate": 13.69,
+      "volume_ratio": 77.9,
       "volume_rank": 3,
-      "ma150": 3064,
+      "ma150": 3063,
       "above_ma150": true,
-      "market_cap": 1926,
-      "updated_at": "2026-12-16T12:50:15.579863"
+      "market_cap": 1863,
+      "updated_at": "2026-12-16T20:50:21.089565"
     },
     {
       "ticker": "054450",
       "name": "텔레칩스",
-      "price": 8970,
-      "change_rate": 13.98,
-      "volume_ratio": 43.1,
+      "price": 9030,
+      "change_rate": 14.74,
+      "volume_ratio": 52.5,
       "volume_rank": 4,
-      "ma150": 10098,
+      "ma150": 10099,
       "above_ma150": false,
-      "market_cap": 1358,
-      "updated_at": "2026-12-16T12:50:15.646693"
-    },
-    {
-      "ticker": "475040",
-      "name": "스트라드비젼",
-      "price": 3015,
-      "change_rate": 13.77,
-      "volume_ratio": 21.1,
-      "volume_rank": 5,
-      "ma150": null,
-      "above_ma150": false,
-      "market_cap": 1625,
-      "updated_at": "2026-12-16T12:50:15.609487"
+      "market_cap": 1367,
+      "updated_at": "2026-12-16T20:50:21.131705"
     },
     {
       "ticker": "008970",
       "name": "KBI동양철관",
-      "price": 1275,
-      "change_rate": 13.43,
-      "volume_ratio": 11.8,
-      "volume_rank": 6,
-      "ma150": 1214,
+      "price": 1430,
+      "change_rate": 27.22,
+      "volume_ratio": 26.5,
+      "volume_rank": 5,
+      "ma150": 1215,
       "above_ma150": true,
-      "market_cap": 1322,
-      "updated_at": "2026-12-16T12:50:15.657509"
+      "market_cap": 1483,
+      "updated_at": "2026-12-16T20:50:21.107124"
     },
     {
       "ticker": "101730",
       "name": "위메이드맥스",
-      "price": 4860,
-      "change_rate": 13.55,
-      "volume_ratio": 5.2,
-      "volume_rank": 7,
+      "price": 4850,
+      "change_rate": 13.32,
+      "volume_ratio": 9.9,
+      "volume_rank": 6,
       "ma150": 4055,
       "above_ma150": true,
-      "market_cap": 4050,
-      "updated_at": "2026-12-16T12:50:15.491957"
+      "market_cap": 4041,
+      "updated_at": "2026-12-16T20:50:21.050467"
+    },
+    {
+      "ticker": "448900",
+      "name": "한국피아이엠",
+      "price": 102800,
+      "change_rate": 20.23,
+      "volume_ratio": 7.6,
+      "volume_rank": 7,
+      "ma150": 60243,
+      "above_ma150": true,
+      "market_cap": 6244,
+      "updated_at": "2026-12-16T20:50:21.030120"
+    },
+    {
+      "ticker": "036540",
+      "name": "SFA반도체",
+      "price": 9650,
+      "change_rate": 15.57,
+      "volume_ratio": 3.9,
+      "volume_rank": 8,
+      "ma150": 7496,
+      "above_ma150": true,
+      "market_cap": 15870,
+      "updated_at": "2026-12-16T20:50:21.009506"
+    },
+    {
+      "ticker": "025560",
+      "name": "미래산업",
+      "price": 6170,
+      "change_rate": 16.86,
+      "volume_ratio": 2.8,
+      "volume_rank": 9,
+      "ma150": 7002,
+      "above_ma150": false,
+      "market_cap": 1713,
+      "updated_at": "2026-12-16T20:50:21.096147"
     }
   ]
 }
