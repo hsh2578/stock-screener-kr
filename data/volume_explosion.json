@@ -1,130 +1,70 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T06:55:54.662551",
-    "marketDate": "2026-12-15",
-    "totalCount": 10,
-    "screened_from": 1296
+    "lastUpdated": "2026-12-16T09:37:31.657392",
+    "marketDate": "2026-12-16",
+    "totalCount": 5,
+    "screened_from": 1289
   },
   "data": [
     {
+      "ticker": "000700",
+      "name": "유수홀딩스",
+      "price": 12830,
+      "change_rate": 20.58,
+      "volume_ratio": 68.1,
+      "volume_rank": 1,
+      "ma150": 6214,
+      "above_ma150": true,
+      "market_cap": 3341,
+      "updated_at": "2026-12-16T09:37:31.446333"
+    },
+    {
       "ticker": "053580",
       "name": "웹케시",
-      "price": 8460,
-      "change_rate": 29.95,
-      "volume_ratio": 89.9,
-      "volume_rank": 1,
-      "ma150": 6749,
-      "above_ma150": true,
-      "market_cap": 1095,
-      "updated_at": "2026-12-16T06:55:54.655058"
-    },
-    {
-      "ticker": "094480",
-      "name": "갤럭시아머니트리",
-      "price": 5920,
-      "change_rate": 17.46,
-      "volume_ratio": 52.5,
+      "price": 9670,
+      "change_rate": 14.3,
+      "volume_ratio": 35.3,
       "volume_rank": 2,
-      "ma150": 5328,
+      "ma150": 6756,
       "above_ma150": true,
-      "market_cap": 2322,
-      "updated_at": "2026-12-16T06:55:54.585621"
+      "market_cap": 1252,
+      "updated_at": "2026-12-16T09:37:31.619971"
     },
     {
-      "ticker": "294570",
-      "name": "쿠콘",
-      "price": 35350,
-      "change_rate": 29.96,
-      "volume_ratio": 38.8,
+      "ticker": "118990",
+      "name": "모트렉스",
+      "price": 6680,
+      "change_rate": 15.37,
+      "volume_ratio": 24.5,
       "volume_rank": 3,
-      "ma150": 22890,
+      "ma150": 6041,
       "above_ma150": true,
-      "market_cap": 3567,
-      "updated_at": "2026-12-16T06:55:54.564246"
+      "market_cap": 1639,
+      "updated_at": "2026-12-16T09:37:31.553774"
     },
     {
-      "ticker": "462860",
-      "name": "더즌",
-      "price": 2910,
-      "change_rate": 29.91,
-      "volume_ratio": 36.6,
+      "ticker": "475040",
+      "name": "스트라드비젼",
+      "price": 3145,
+      "change_rate": 18.68,
+      "volume_ratio": 11.2,
       "volume_rank": 4,
-      "ma150": 2406,
-      "above_ma150": true,
-      "market_cap": 2064,
-      "updated_at": "2026-12-16T06:55:54.595247"
-    },
-    {
-      "ticker": "101730",
-      "name": "위메이드맥스",
-      "price": 4280,
-      "change_rate": 12.93,
-      "volume_ratio": 20.9,
-      "volume_rank": 5,
-      "ma150": 4057,
-      "above_ma150": true,
-      "market_cap": 3566,
-      "updated_at": "2026-12-16T06:55:54.564510"
-    },
-    {
-      "ticker": "052400",
-      "name": "코나아이",
-      "price": 34700,
-      "change_rate": 21.75,
-      "volume_ratio": 19.7,
-      "volume_rank": 6,
-      "ma150": 27027,
-      "above_ma150": true,
-      "market_cap": 7398,
-      "updated_at": "2026-12-16T06:55:54.536661"
-    },
-    {
-      "ticker": "234340",
-      "name": "헥토파이낸셜",
-      "price": 25350,
-      "change_rate": 12.42,
-      "volume_ratio": 12.7,
-      "volume_rank": 7,
-      "ma150": 21245,
-      "above_ma150": true,
-      "market_cap": 3541,
-      "updated_at": "2026-12-16T06:55:54.565066"
-    },
-    {
-      "ticker": "0039P0",
-      "name": "매드업",
-      "price": 15060,
-      "change_rate": 20.19,
-      "volume_ratio": 5.7,
-      "volume_rank": 8,
       "ma150": null,
       "above_ma150": false,
-      "market_cap": 2838,
-      "updated_at": "2026-12-16T06:55:54.574006"
+      "market_cap": 1695,
+      "updated_at": "2026-12-16T09:37:31.541603"
     },
     {
-      "ticker": "065660",
-      "name": "안트로젠",
-      "price": 16440,
-      "change_rate": 14.56,
-      "volume_ratio": 4.0,
-      "volume_rank": 9,
-      "ma150": 18112,
+      "ticker": "054450",
+      "name": "텔레칩스",
+      "price": 9400,
+      "change_rate": 19.44,
+      "volume_ratio": 7.4,
+      "volume_rank": 5,
+      "ma150": 10101,
       "above_ma150": false,
-      "market_cap": 1645,
-      "updated_at": "2026-12-16T06:55:54.612738"
-    },
-    {
-      "ticker": "476830",
-      "name": "알지노믹스",
-      "price": 34000,
-      "change_rate": 16.84,
-      "volume_ratio": 2.6,
-      "volume_rank": 10,
-      "ma150": 34690,
-      "above_ma150": false,
-      "market_cap": 9582,
-      "updated_at": "2026-12-16T06:55:54.531460"
+      "market_cap": 1423,
+      "updated_at": "2026-12-16T09:37:31.594644"
     }
   ]
 }
