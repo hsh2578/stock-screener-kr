@@ -1,24 +1,38 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T15:15:35.748716",
+    "lastUpdated": "2026-12-17T17:40:56.406124",
     "marketDate": "2026-12-17",
-    "totalCount": 1,
-    "screened_from": 1294
+    "totalCount": 2,
+    "screened_from": 1297
   },
   "data": [
     {
+      "ticker": "002460",
+      "name": "002460",
+      "price": 11180,
+      "change_rate": 2.47,
+      "breakout_date": "2026-12-10",
+      "resistance": 11110,
+      "pullback_ratio": 0.63,
+      "volume_decrease": 71,
+      "ma150": 11160,
+      "above_ma150": true,
+      "market_cap": 1172,
+      "updated_at": "2026-12-17T17:40:56.260834"
+    },
+    {
       "ticker": "204620",
       "name": "204620",
-      "price": 6160,
-      "change_rate": -0.32,
+      "price": 6240,
+      "change_rate": 0.97,
       "breakout_date": "2026-11-20",
       "resistance": 6050,
-      "pullback_ratio": 1.82,
+      "pullback_ratio": 3.14,
       "volume_decrease": 92,
-      "ma150": 5395,
+      "ma150": 5396,
       "above_ma150": true,
-      "market_cap": 4329,
-      "updated_at": "2026-12-17T15:15:34.279598"
+      "market_cap": 4385,
+      "updated_at": "2026-12-17T17:40:55.395076"
     }
   ]
 }
