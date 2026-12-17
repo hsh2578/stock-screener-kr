@@ -1,9 +1,24 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T04:01:55.129145",
-    "marketDate": "2026-12-16",
-    "totalCount": 0,
-    "screened_from": 1290
+    "lastUpdated": "2026-12-17T15:15:35.748716",
+    "marketDate": "2026-12-17",
+    "totalCount": 1,
+    "screened_from": 1294
   },
-  "data": []
+  "data": [
+    {
+      "ticker": "204620",
+      "name": "204620",
+      "price": 6160,
+      "change_rate": -0.32,
+      "breakout_date": "2026-11-20",
+      "resistance": 6050,
+      "pullback_ratio": 1.82,
+      "volume_decrease": 92,
+      "ma150": 5395,
+      "above_ma150": true,
+      "market_cap": 4329,
+      "updated_at": "2026-12-17T15:15:34.279598"
+    }
+  ]
 }
