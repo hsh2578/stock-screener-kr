@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T20:10:10.930377",
+    "lastUpdated": "2026-12-17T22:40:55.756026",
     "marketDate": "2026-12-17",
     "totalCount": 7,
     "screened_from": 1297
@@ -9,8 +9,8 @@
     {
       "ticker": "047920",
       "name": "047920",
-      "price": 7080,
-      "change_rate": -0.84,
+      "price": 7040,
+      "change_rate": -1.4,
       "explosion_date": "2026-12-14",
       "explosion_change_rate": 10.3,
       "explosion_volume_ratio": 3.1,
@@ -22,13 +22,13 @@
       "ma150": 9078,
       "above_ma150": false,
       "market_cap": 3066,
-      "updated_at": "2026-12-17T20:10:10.112244"
+      "updated_at": "2026-12-17T22:40:54.646851"
     },
     {
       "ticker": "289080",
       "name": "289080",
-      "price": 2960,
-      "change_rate": 0.0,
+      "price": 2965,
+      "change_rate": 0.17,
       "explosion_date": "2026-12-14",
       "explosion_change_rate": 21.4,
       "explosion_volume_ratio": 19.8,
@@ -40,13 +40,13 @@
       "ma150": 2350,
       "above_ma150": true,
       "market_cap": 1783,
-      "updated_at": "2026-12-17T20:10:10.437370"
+      "updated_at": "2026-12-17T22:40:55.141026"
     },
     {
       "ticker": "176750",
       "name": "176750",
-      "price": 6820,
-      "change_rate": 0.15,
+      "price": 6890,
+      "change_rate": 1.17,
       "explosion_date": "2026-12-10",
       "explosion_change_rate": 14.9,
       "explosion_volume_ratio": 7.2,
@@ -55,16 +55,16 @@
       "pattern_type": "candle_range",
       "ma20_distance": null,
       "volume_rank": 3,
-      "ma150": 6511,
+      "ma150": 6512,
       "above_ma150": true,
       "market_cap": 1962,
-      "updated_at": "2026-12-17T20:10:10.375975"
+      "updated_at": "2026-12-17T22:40:55.057925"
     },
     {
       "ticker": "039560",
       "name": "039560",
-      "price": 2780,
-      "change_rate": 0.36,
+      "price": 2775,
+      "change_rate": 0.18,
       "explosion_date": "2026-12-08",
       "explosion_change_rate": 11.2,
       "explosion_volume_ratio": 10.9,
@@ -76,13 +76,13 @@
       "ma150": 2688,
       "above_ma150": true,
       "market_cap": 1167,
-      "updated_at": "2026-12-17T20:10:10.734441"
+      "updated_at": "2026-12-17T22:40:55.612359"
     },
     {
       "ticker": "082800",
       "name": "082800",
-      "price": 2865,
-      "change_rate": 1.06,
+      "price": 2870,
+      "change_rate": 1.23,
       "explosion_date": "2026-12-03",
       "explosion_change_rate": 16.4,
       "explosion_volume_ratio": 20.2,
@@ -94,7 +94,7 @@
       "ma150": 2863,
       "above_ma150": false,
       "market_cap": 1742,
-      "updated_at": "2026-12-17T20:10:10.928507"
+      "updated_at": "2026-12-17T22:40:55.755403"
     },
     {
       "ticker": "059210",
@@ -112,25 +112,25 @@
       "ma150": 3809,
       "above_ma150": true,
       "market_cap": 1226,
-      "updated_at": "2026-12-17T20:10:10.704177"
+      "updated_at": "2026-12-17T22:40:55.534138"
     },
     {
-      "ticker": "319400",
-      "name": "319400",
-      "price": 18430,
-      "change_rate": -0.11,
-      "explosion_date": "2026-11-27",
-      "explosion_change_rate": 17.3,
-      "explosion_volume_ratio": 3.7,
-      "days_since_detected": 14,
-      "volume_decrease_rate": 85,
+      "ticker": "417010",
+      "name": "417010",
+      "price": 6270,
+      "change_rate": -0.63,
+      "explosion_date": "2026-11-26",
+      "explosion_change_rate": 29.9,
+      "explosion_volume_ratio": 15.4,
+      "days_since_detected": 15,
+      "volume_decrease_rate": 96,
       "pattern_type": "ma20_approach",
-      "ma20_distance": 0.14,
+      "ma20_distance": 1.32,
       "volume_rank": 7,
-      "ma150": 23586,
+      "ma150": 6310,
       "above_ma150": false,
-      "market_cap": 20415,
-      "updated_at": "2026-12-17T20:10:09.046225"
+      "market_cap": 1264,
+      "updated_at": "2026-12-17T22:40:55.485744"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T20:10:17.150167",
+    "lastUpdated": "2026-12-17T22:41:00.831805",
     "marketDate": "2026-12-17",
     "totalCount": 4,
     "screened_from": 1297
@@ -9,21 +9,21 @@
     {
       "ticker": "044820",
       "name": "044820",
-      "price": 28200,
-      "change_rate": 0.0,
+      "price": 28800,
+      "change_rate": 2.13,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 7,
       "breakout_price": 26150,
-      "breakout_pct": 7.84,
-      "gain_since_breakout": 2.92,
+      "breakout_pct": 10.13,
+      "gain_since_breakout": 5.11,
       "volume_ratio": 2.9,
-      "ma150": 22172,
+      "ma150": 22176,
       "above_ma150": true,
       "market_cap": 2765,
       "success_prob": 42.9,
       "predicted_gain": 17.7,
       "ai_score": 46.0,
-      "updated_at": "2026-12-17T20:10:12.485898"
+      "updated_at": "2026-12-17T22:40:57.500863"
     },
     {
       "ticker": "086280",
@@ -42,32 +42,32 @@
       "success_prob": 29.3,
       "predicted_gain": 12.5,
       "ai_score": 31.7,
-      "updated_at": "2026-12-17T20:10:11.239927"
+      "updated_at": "2026-12-17T22:40:56.653467"
     },
     {
       "ticker": "002460",
       "name": "002460",
-      "price": 11210,
-      "change_rate": 2.75,
+      "price": 11550,
+      "change_rate": 5.87,
       "breakout_date": "2026-12-10",
       "days_since_breakout": 5,
       "breakout_price": 11120,
-      "breakout_pct": 0.81,
-      "gain_since_breakout": -1.75,
+      "breakout_pct": 3.87,
+      "gain_since_breakout": 1.23,
       "volume_ratio": 3.6,
-      "ma150": 11160,
+      "ma150": 11162,
       "above_ma150": true,
       "market_cap": 1172,
       "success_prob": 21.3,
       "predicted_gain": 11.8,
       "ai_score": 25.6,
-      "updated_at": "2026-12-17T20:10:16.400735"
+      "updated_at": "2026-12-17T22:41:00.129137"
     },
     {
       "ticker": "078000",
       "name": "텔코웨어",
-      "price": 13950,
-      "change_rate": 1.16,
+      "price": 13920,
+      "change_rate": 0.94,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 7,
       "breakout_price": 13620,
@@ -80,8 +80,8 @@
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-17T20:10:17.145525",
-      "vs_breakout_close": -0.71
+      "updated_at": "2026-12-17T22:41:00.828478",
+      "vs_breakout_close": -0.93
     }
   ]
 }
