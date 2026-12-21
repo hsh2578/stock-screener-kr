@@ -1,29 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T14:58:14.570790",
+    "lastUpdated": "2026-12-21T18:18:59.368008",
     "marketDate": "2026-12-21",
     "totalCount": 4,
-    "screened_from": 1309
+    "screened_from": 1310
   },
   "data": [
     {
       "ticker": "044820",
       "name": "044820",
-      "price": 27600,
-      "change_rate": -3.16,
+      "price": 28000,
+      "change_rate": -1.75,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 9,
       "breakout_price": 26150,
-      "breakout_pct": 5.54,
-      "gain_since_breakout": 0.73,
+      "breakout_pct": 7.07,
+      "gain_since_breakout": 2.19,
       "volume_ratio": 2.9,
-      "ma150": 22285,
+      "ma150": 22288,
       "above_ma150": true,
       "market_cap": 2650,
-      "success_prob": 24.5,
-      "predicted_gain": 23.1,
-      "ai_score": 38.0,
-      "updated_at": "2026-12-21T14:58:10.573465"
+      "success_prob": 44.9,
+      "predicted_gain": 17.8,
+      "ai_score": 47.4,
+      "updated_at": "2026-12-21T18:18:54.713896"
     },
     {
       "ticker": "086280",
@@ -38,37 +38,37 @@
       "volume_ratio": 2.3,
       "ma150": 203382,
       "above_ma150": true,
-      "market_cap": 169500,
+      "market_cap": 168750,
       "success_prob": 29.3,
       "predicted_gain": 12.5,
       "ai_score": 31.7,
-      "updated_at": "2026-12-21T14:58:14.565536",
+      "updated_at": "2026-12-21T18:18:59.307764",
       "vs_breakout_close": 1.8
     },
     {
       "ticker": "002460",
       "name": "002460",
-      "price": 11250,
-      "change_rate": -0.18,
+      "price": 11270,
+      "change_rate": 0.0,
       "breakout_date": "2026-12-10",
       "days_since_breakout": 7,
       "breakout_price": 11120,
-      "breakout_pct": 1.17,
-      "gain_since_breakout": -1.4,
+      "breakout_pct": 1.35,
+      "gain_since_breakout": -1.23,
       "volume_ratio": 3.6,
-      "ma150": 11132,
+      "ma150": 11133,
       "above_ma150": true,
-      "market_cap": 1141,
-      "success_prob": 23.4,
-      "predicted_gain": 11.9,
-      "ai_score": 27.1,
-      "updated_at": "2026-12-21T14:58:14.025044"
+      "market_cap": 1139,
+      "success_prob": 21.3,
+      "predicted_gain": 11.8,
+      "ai_score": 25.6,
+      "updated_at": "2026-12-21T18:18:58.806723"
     },
     {
       "ticker": "078000",
       "name": "텔코웨어",
-      "price": 13990,
-      "change_rate": 0.5,
+      "price": 14020,
+      "change_rate": 0.72,
       "breakout_date": "2026-12-08",
       "days_since_breakout": 9,
       "breakout_price": 13620,
@@ -77,12 +77,12 @@
       "volume_ratio": 2.7,
       "ma150": 13496,
       "above_ma150": true,
-      "market_cap": 1292,
+      "market_cap": 1293,
       "success_prob": 1.2,
       "predicted_gain": 10.0,
       "ai_score": 9.8,
-      "updated_at": "2026-12-21T14:58:14.566190",
-      "vs_breakout_close": -0.43
+      "updated_at": "2026-12-21T18:18:59.308255",
+      "vs_breakout_close": -0.21
     }
   ]
 }
