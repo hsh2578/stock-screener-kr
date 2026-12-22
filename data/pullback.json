@@ -1,9 +1,24 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T03:00:39.906662",
-    "marketDate": "2026-12-21",
-    "totalCount": 0,
-    "screened_from": 1310
+    "lastUpdated": "2026-12-22T15:53:27.079178",
+    "marketDate": "2026-12-22",
+    "totalCount": 1,
+    "screened_from": 1305
   },
-  "data": []
+  "data": [
+    {
+      "ticker": "078000",
+      "name": "078000",
+      "price": 14090,
+      "change_rate": 0.64,
+      "breakout_date": "2026-12-08",
+      "resistance": 13620,
+      "pullback_ratio": 3.45,
+      "volume_decrease": 75,
+      "ma150": 13395,
+      "above_ma150": true,
+      "market_cap": 1301,
+      "updated_at": "2026-12-22T15:53:26.946272"
+    }
+  ]
 }
