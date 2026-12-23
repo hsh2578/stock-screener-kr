@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T17:57:21.848454",
+    "lastUpdated": "2026-12-23T20:44:03.227301",
     "marketDate": "2026-12-23",
-    "totalCount": 105,
+    "totalCount": 107,
     "screened_from": 1307
   },
   "data": [
@@ -13,10 +13,10 @@
       "score": 10,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 409500,
+      "current_price": 412000,
       "change_since_signal": 0.0,
-      "drop_from_high": -47.02,
-      "ma150": 379900,
+      "drop_from_high": -46.7,
+      "ma150": 379916,
       "above_ma150": true,
       "market_cap": 102518,
       "score_near_ma150": 2,
@@ -25,8 +25,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 1,
-      "ma150_gap": 7.8,
-      "updated_at": "2026-12-23T17:57:14.712979"
+      "ma150_gap": 8.4,
+      "updated_at": "2026-12-23T20:43:53.583696"
     },
     {
       "ticker": "223250",
@@ -48,7 +48,7 @@
       "score_volume": 2,
       "score_macd": 1,
       "ma150_gap": 13.6,
-      "updated_at": "2026-12-23T17:57:21.785696"
+      "updated_at": "2026-12-23T20:44:03.165170"
     },
     {
       "ticker": "115310",
@@ -57,9 +57,9 @@
       "score": 10,
       "signal_date": "2026-12-15",
       "days_since_signal": 6,
-      "current_price": 10530,
-      "change_since_signal": 13.71,
-      "drop_from_high": -47.77,
+      "current_price": 10500,
+      "change_since_signal": 13.39,
+      "drop_from_high": -47.92,
       "ma150": 8608,
       "above_ma150": true,
       "market_cap": 1319,
@@ -70,7 +70,7 @@
       "score_volume": 2,
       "score_macd": 1,
       "ma150_gap": 6.5,
-      "updated_at": "2026-12-23T17:57:21.034983"
+      "updated_at": "2026-12-23T20:44:02.422994"
     },
     {
       "ticker": "047050",
@@ -79,10 +79,10 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 54200,
+      "current_price": 54700,
       "change_since_signal": 0.0,
-      "drop_from_high": -40.57,
-      "ma150": 53915,
+      "drop_from_high": -40.02,
+      "ma150": 53918,
       "above_ma150": true,
       "market_cap": 96229,
       "score_near_ma150": 2,
@@ -91,8 +91,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 0.5,
-      "updated_at": "2026-12-23T17:57:14.729556"
+      "ma150_gap": 1.4,
+      "updated_at": "2026-12-23T20:43:53.678878"
     },
     {
       "ticker": "229640",
@@ -114,7 +114,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.5,
-      "updated_at": "2026-12-23T17:57:16.071531"
+      "updated_at": "2026-12-23T20:43:55.736154"
     },
     {
       "ticker": "025540",
@@ -123,10 +123,10 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 61200,
+      "current_price": 61800,
       "change_since_signal": 0.0,
-      "drop_from_high": -34.89,
-      "ma150": 59639,
+      "drop_from_high": -34.26,
+      "ma150": 59643,
       "above_ma150": true,
       "market_cap": 6251,
       "score_near_ma150": 2,
@@ -135,8 +135,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 2.6,
-      "updated_at": "2026-12-23T17:57:17.378541"
+      "ma150_gap": 3.6,
+      "updated_at": "2026-12-23T20:43:57.113473"
     },
     {
       "ticker": "170900",
@@ -145,9 +145,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 36400,
+      "current_price": 36500,
       "change_since_signal": 0.0,
-      "drop_from_high": -35.53,
+      "drop_from_high": -35.35,
       "ma150": 35824,
       "above_ma150": true,
       "market_cap": 3550,
@@ -157,8 +157,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 1.6,
-      "updated_at": "2026-12-23T17:57:18.633295"
+      "ma150_gap": 1.9,
+      "updated_at": "2026-12-23T20:43:58.694510"
     },
     {
       "ticker": "058970",
@@ -167,9 +167,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 16680,
+      "current_price": 16710,
       "change_since_signal": 0.0,
-      "drop_from_high": -61.52,
+      "drop_from_high": -61.45,
       "ma150": 16130,
       "above_ma150": true,
       "market_cap": 2065,
@@ -179,8 +179,30 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 3.4,
-      "updated_at": "2026-12-23T17:57:19.729691"
+      "ma150_gap": 3.6,
+      "updated_at": "2026-12-23T20:44:00.567304"
+    },
+    {
+      "ticker": "005960",
+      "name": "005960",
+      "grade": "A",
+      "score": 9,
+      "signal_date": "2026-12-23",
+      "days_since_signal": 0,
+      "current_price": 7130,
+      "change_since_signal": 0.0,
+      "drop_from_high": -32.8,
+      "ma150": 7124,
+      "above_ma150": true,
+      "market_cap": 1636,
+      "score_near_ma150": 2,
+      "score_ma_breakout": 3,
+      "score_higher_low": 2,
+      "score_slope": 0,
+      "score_volume": 2,
+      "score_macd": 0,
+      "ma150_gap": 0.1,
+      "updated_at": "2026-12-23T20:44:01.726317"
     },
     {
       "ticker": "388050",
@@ -189,9 +211,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8770,
+      "current_price": 8730,
       "change_since_signal": 0.0,
-      "drop_from_high": -52.49,
+      "drop_from_high": -52.71,
       "ma150": 8477,
       "above_ma150": true,
       "market_cap": 1633,
@@ -201,8 +223,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 3.5,
-      "updated_at": "2026-12-23T17:57:20.541880"
+      "ma150_gap": 3.0,
+      "updated_at": "2026-12-23T20:44:01.751824"
     },
     {
       "ticker": "101970",
@@ -211,9 +233,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 10030,
+      "current_price": 10040,
       "change_since_signal": 0.0,
-      "drop_from_high": -39.47,
+      "drop_from_high": -39.41,
       "ma150": 9502,
       "above_ma150": true,
       "market_cap": 1484,
@@ -223,8 +245,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 5.6,
-      "updated_at": "2026-12-23T17:57:20.786507"
+      "ma150_gap": 5.7,
+      "updated_at": "2026-12-23T20:44:02.167135"
     },
     {
       "ticker": "297890",
@@ -233,9 +255,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 1714,
+      "current_price": 1719,
       "change_since_signal": 0.0,
-      "drop_from_high": -42.58,
+      "drop_from_high": -42.41,
       "ma150": 1646,
       "above_ma150": true,
       "market_cap": 1257,
@@ -245,8 +267,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 4.1,
-      "updated_at": "2026-12-23T17:57:21.152200"
+      "ma150_gap": 4.4,
+      "updated_at": "2026-12-23T20:44:02.533539"
     },
     {
       "ticker": "338220",
@@ -255,9 +277,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 7640,
+      "current_price": 7590,
       "change_since_signal": 0.0,
-      "drop_from_high": -69.8,
+      "drop_from_high": -70.0,
       "ma150": 7165,
       "above_ma150": true,
       "market_cap": 1062,
@@ -267,8 +289,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 6.6,
-      "updated_at": "2026-12-23T17:57:21.643266"
+      "ma150_gap": 5.9,
+      "updated_at": "2026-12-23T20:44:03.026469"
     },
     {
       "ticker": "419050",
@@ -277,9 +299,9 @@
       "score": 9,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 1643,
+      "current_price": 1645,
       "change_since_signal": 0.0,
-      "drop_from_high": -44.59,
+      "drop_from_high": -44.52,
       "ma150": 1639,
       "above_ma150": true,
       "market_cap": 1042,
@@ -289,8 +311,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 0.2,
-      "updated_at": "2026-12-23T17:57:21.739539"
+      "ma150_gap": 0.3,
+      "updated_at": "2026-12-23T20:44:03.113852"
     },
     {
       "ticker": "332570",
@@ -299,9 +321,9 @@
       "score": 9,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 8010,
-      "change_since_signal": -1.35,
-      "drop_from_high": -46.56,
+      "current_price": 8000,
+      "change_since_signal": -1.48,
+      "drop_from_high": -46.63,
       "ma150": 7703,
       "above_ma150": true,
       "market_cap": 3675,
@@ -312,7 +334,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 5.0,
-      "updated_at": "2026-12-23T17:57:18.571064"
+      "updated_at": "2026-12-23T20:43:58.574863"
     },
     {
       "ticker": "285490",
@@ -321,9 +343,9 @@
       "score": 9,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 14020,
-      "change_since_signal": 8.6,
-      "drop_from_high": -56.05,
+      "current_price": 14120,
+      "change_since_signal": 9.37,
+      "drop_from_high": -55.74,
       "ma150": 12161,
       "above_ma150": true,
       "market_cap": 1493,
@@ -334,7 +356,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 5.8,
-      "updated_at": "2026-12-23T17:57:20.774755"
+      "updated_at": "2026-12-23T20:44:02.155200"
     },
     {
       "ticker": "118990",
@@ -356,7 +378,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 3.3,
-      "updated_at": "2026-12-23T17:57:20.784879"
+      "updated_at": "2026-12-23T20:44:02.165476"
     },
     {
       "ticker": "125210",
@@ -365,9 +387,9 @@
       "score": 9,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 6960,
-      "change_since_signal": 4.82,
-      "drop_from_high": -58.45,
+      "current_price": 6940,
+      "change_since_signal": 4.52,
+      "drop_from_high": -58.57,
       "ma150": 6478,
       "above_ma150": true,
       "market_cap": 1144,
@@ -378,7 +400,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 1.9,
-      "updated_at": "2026-12-23T17:57:21.470479"
+      "updated_at": "2026-12-23T20:44:02.854318"
     },
     {
       "ticker": "094480",
@@ -387,9 +409,9 @@
       "score": 9,
       "signal_date": "2026-12-21",
       "days_since_signal": 2,
-      "current_price": 5300,
-      "change_since_signal": -2.03,
-      "drop_from_high": -56.73,
+      "current_price": 5330,
+      "change_since_signal": -1.48,
+      "drop_from_high": -56.49,
       "ma150": 5244,
       "above_ma150": true,
       "market_cap": 2090,
@@ -400,7 +422,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 2.7,
-      "updated_at": "2026-12-23T17:57:19.703051"
+      "updated_at": "2026-12-23T20:44:00.519873"
     },
     {
       "ticker": "091810",
@@ -422,7 +444,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -2.7,
-      "updated_at": "2026-12-23T17:57:18.992736"
+      "updated_at": "2026-12-23T20:43:59.331894"
     },
     {
       "ticker": "126640",
@@ -431,9 +453,9 @@
       "score": 9,
       "signal_date": "2026-12-17",
       "days_since_signal": 4,
-      "current_price": 3885,
-      "change_since_signal": 0.65,
-      "drop_from_high": -50.7,
+      "current_price": 3865,
+      "change_since_signal": 0.13,
+      "drop_from_high": -50.95,
       "ma150": 3600,
       "above_ma150": true,
       "market_cap": 1354,
@@ -444,7 +466,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 8.9,
-      "updated_at": "2026-12-23T17:57:20.996085"
+      "updated_at": "2026-12-23T20:44:02.379606"
     },
     {
       "ticker": "083450",
@@ -466,7 +488,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -4.2,
-      "updated_at": "2026-12-23T17:57:16.807467"
+      "updated_at": "2026-12-23T20:43:56.654364"
     },
     {
       "ticker": "123410",
@@ -475,9 +497,9 @@
       "score": 9,
       "signal_date": "2026-12-16",
       "days_since_signal": 5,
-      "current_price": 5950,
-      "change_since_signal": 6.06,
-      "drop_from_high": -37.7,
+      "current_price": 5970,
+      "change_since_signal": 6.42,
+      "drop_from_high": -37.49,
       "ma150": 5533,
       "above_ma150": true,
       "market_cap": 1662,
@@ -488,7 +510,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.7,
-      "updated_at": "2026-12-23T17:57:20.443036"
+      "updated_at": "2026-12-23T20:44:01.627150"
     },
     {
       "ticker": "004020",
@@ -497,9 +519,9 @@
       "score": 9,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 31700,
-      "change_since_signal": 4.79,
-      "drop_from_high": -37.1,
+      "current_price": 31750,
+      "change_since_signal": 4.96,
+      "drop_from_high": -37.0,
       "ma150": 30146,
       "above_ma150": true,
       "market_cap": 42369,
@@ -510,7 +532,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -1.7,
-      "updated_at": "2026-12-23T17:57:15.017149"
+      "updated_at": "2026-12-23T20:43:54.324428"
     },
     {
       "ticker": "005440",
@@ -519,10 +541,10 @@
       "score": 9,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 12680,
-      "change_since_signal": 3.93,
-      "drop_from_high": -35.93,
-      "ma150": 12456,
+      "current_price": 12800,
+      "change_since_signal": 4.92,
+      "drop_from_high": -35.32,
+      "ma150": 12457,
       "above_ma150": true,
       "market_cap": 22526,
       "score_near_ma150": 2,
@@ -532,7 +554,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -3.1,
-      "updated_at": "2026-12-23T17:57:15.633733"
+      "updated_at": "2026-12-23T20:43:55.235057"
     },
     {
       "ticker": "003030",
@@ -541,10 +563,10 @@
       "score": 9,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 125200,
-      "change_since_signal": 6.55,
-      "drop_from_high": -51.85,
-      "ma150": 113261,
+      "current_price": 125500,
+      "change_since_signal": 6.81,
+      "drop_from_high": -51.73,
+      "ma150": 113263,
       "above_ma150": true,
       "market_cap": 5197,
       "score_near_ma150": 2,
@@ -554,7 +576,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.6,
-      "updated_at": "2026-12-23T17:57:17.731179"
+      "updated_at": "2026-12-23T20:43:57.494491"
     },
     {
       "ticker": "003100",
@@ -576,7 +598,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 2.5,
-      "updated_at": "2026-12-23T17:57:20.966336"
+      "updated_at": "2026-12-23T20:44:02.349191"
     },
     {
       "ticker": "032940",
@@ -585,10 +607,10 @@
       "score": 9,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 7070,
-      "change_since_signal": -4.46,
-      "drop_from_high": -60.28,
-      "ma150": 7103,
+      "current_price": 7100,
+      "change_since_signal": -4.05,
+      "drop_from_high": -60.11,
+      "ma150": 7104,
       "above_ma150": false,
       "market_cap": 1291,
       "score_near_ma150": 2,
@@ -598,7 +620,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 2.3,
-      "updated_at": "2026-12-23T17:57:21.097076"
+      "updated_at": "2026-12-23T20:44:02.478253"
     },
     {
       "ticker": "022100",
@@ -620,7 +642,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 9.0,
-      "updated_at": "2026-12-23T17:57:15.192407"
+      "updated_at": "2026-12-23T20:43:54.798195"
     },
     {
       "ticker": "004990",
@@ -629,10 +651,10 @@
       "score": 9,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 27350,
-      "change_since_signal": 1.11,
-      "drop_from_high": -30.93,
-      "ma150": 23899,
+      "current_price": 27400,
+      "change_since_signal": 1.29,
+      "drop_from_high": -30.81,
+      "ma150": 23900,
       "above_ma150": true,
       "market_cap": 27307,
       "score_near_ma150": 2,
@@ -642,7 +664,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 12.4,
-      "updated_at": "2026-12-23T17:57:15.350765"
+      "updated_at": "2026-12-23T20:43:54.967185"
     },
     {
       "ticker": "003240",
@@ -651,10 +673,10 @@
       "score": 9,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 1006000,
-      "change_since_signal": -2.8,
-      "drop_from_high": -38.43,
-      "ma150": 897500,
+      "current_price": 1012000,
+      "change_since_signal": -2.22,
+      "drop_from_high": -38.07,
+      "ma150": 897540,
       "above_ma150": true,
       "market_cap": 11267,
       "score_near_ma150": 2,
@@ -664,7 +686,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 14.5,
-      "updated_at": "2026-12-23T17:57:16.393453"
+      "updated_at": "2026-12-23T20:43:56.135650"
     },
     {
       "ticker": "101170",
@@ -673,9 +695,9 @@
       "score": 9,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 9630,
-      "change_since_signal": -2.73,
-      "drop_from_high": -59.88,
+      "current_price": 9670,
+      "change_since_signal": -2.32,
+      "drop_from_high": -59.71,
       "ma150": 8485,
       "above_ma150": true,
       "market_cap": 1305,
@@ -686,7 +708,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 12.3,
-      "updated_at": "2026-12-23T17:57:21.054615"
+      "updated_at": "2026-12-23T20:44:02.439246"
     },
     {
       "ticker": "389500",
@@ -695,10 +717,10 @@
       "score": 9,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 48500,
-      "change_since_signal": -2.02,
-      "drop_from_high": -57.83,
-      "ma150": 42356,
+      "current_price": 48350,
+      "change_since_signal": -2.32,
+      "drop_from_high": -57.96,
+      "ma150": 42355,
       "above_ma150": true,
       "market_cap": 3221,
       "score_near_ma150": 2,
@@ -708,7 +730,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 11.6,
-      "updated_at": "2026-12-23T17:57:18.762763"
+      "updated_at": "2026-12-23T20:43:58.921158"
     },
     {
       "ticker": "304100",
@@ -717,9 +739,9 @@
       "score": 9,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 15950,
-      "change_since_signal": -1.6,
-      "drop_from_high": -51.07,
+      "current_price": 15960,
+      "change_since_signal": -1.54,
+      "drop_from_high": -51.04,
       "ma150": 14359,
       "above_ma150": true,
       "market_cap": 2009,
@@ -730,7 +752,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 11.0,
-      "updated_at": "2026-12-23T17:57:19.846025"
+      "updated_at": "2026-12-23T20:44:00.772555"
     },
     {
       "ticker": "452430",
@@ -739,10 +761,10 @@
       "score": 8,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 33650,
+      "current_price": 33750,
       "change_since_signal": 0.0,
-      "drop_from_high": -39.91,
-      "ma150": 30880,
+      "drop_from_high": -39.73,
+      "ma150": 30881,
       "above_ma150": true,
       "market_cap": 2791,
       "score_near_ma150": 2,
@@ -751,8 +773,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": 9.0,
-      "updated_at": "2026-12-23T17:57:19.028021"
+      "ma150_gap": 9.3,
+      "updated_at": "2026-12-23T20:43:59.401901"
     },
     {
       "ticker": "308430",
@@ -761,10 +783,10 @@
       "score": 8,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 15170,
+      "current_price": 15200,
       "change_since_signal": 0.0,
-      "drop_from_high": -64.05,
-      "ma150": 14458,
+      "drop_from_high": -63.98,
+      "ma150": 14459,
       "above_ma150": true,
       "market_cap": 1969,
       "score_near_ma150": 2,
@@ -773,8 +795,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": 4.9,
-      "updated_at": "2026-12-23T17:57:19.908231"
+      "ma150_gap": 5.1,
+      "updated_at": "2026-12-23T20:44:00.865005"
     },
     {
       "ticker": "064550",
@@ -783,9 +805,9 @@
       "score": 8,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 7590,
+      "current_price": 7620,
       "change_since_signal": 0.0,
-      "drop_from_high": -51.03,
+      "drop_from_high": -50.84,
       "ma150": 7667,
       "above_ma150": false,
       "market_cap": 1966,
@@ -795,8 +817,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": -1.0,
-      "updated_at": "2026-12-23T17:57:19.910061"
+      "ma150_gap": -0.6,
+      "updated_at": "2026-12-23T20:44:00.872562"
     },
     {
       "ticker": "234690",
@@ -805,9 +827,9 @@
       "score": 8,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 9100,
+      "current_price": 9090,
       "change_since_signal": 0.0,
-      "drop_from_high": -42.73,
+      "drop_from_high": -42.79,
       "ma150": 9175,
       "above_ma150": false,
       "market_cap": 1632,
@@ -817,8 +839,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": -0.8,
-      "updated_at": "2026-12-23T17:57:20.543671"
+      "ma150_gap": -0.9,
+      "updated_at": "2026-12-23T20:44:01.756634"
     },
     {
       "ticker": "140410",
@@ -840,29 +862,7 @@
       "score_volume": 0,
       "score_macd": 1,
       "ma150_gap": 5.1,
-      "updated_at": "2026-12-23T17:57:15.584851"
-    },
-    {
-      "ticker": "005610",
-      "name": "005610",
-      "grade": "B",
-      "score": 8,
-      "signal_date": "2026-12-18",
-      "days_since_signal": 3,
-      "current_price": 39200,
-      "change_since_signal": -1.01,
-      "drop_from_high": -30.37,
-      "ma150": 39922,
-      "above_ma150": false,
-      "market_cap": 3412,
-      "score_near_ma150": 2,
-      "score_ma_breakout": 3,
-      "score_higher_low": 2,
-      "score_slope": 0,
-      "score_volume": 0,
-      "score_macd": 1,
-      "ma150_gap": -1.2,
-      "updated_at": "2026-12-23T17:57:18.688020"
+      "updated_at": "2026-12-23T20:43:55.195664"
     },
     {
       "ticker": "101730",
@@ -871,10 +871,10 @@
       "score": 8,
       "signal_date": "2026-12-15",
       "days_since_signal": 6,
-      "current_price": 4950,
-      "change_since_signal": 15.65,
-      "drop_from_high": -39.34,
-      "ma150": 4054,
+      "current_price": 4850,
+      "change_since_signal": 13.32,
+      "drop_from_high": -40.56,
+      "ma150": 4053,
       "above_ma150": true,
       "market_cap": 4041,
       "score_near_ma150": 2,
@@ -884,7 +884,7 @@
       "score_volume": 2,
       "score_macd": 1,
       "ma150_gap": 5.5,
-      "updated_at": "2026-12-23T17:57:18.343596"
+      "updated_at": "2026-12-23T20:43:58.191753"
     },
     {
       "ticker": "023410",
@@ -893,9 +893,9 @@
       "score": 8,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 3415,
-      "change_since_signal": -0.44,
-      "drop_from_high": -34.33,
+      "current_price": 3430,
+      "change_since_signal": 0.0,
+      "drop_from_high": -34.04,
       "ma150": 3356,
       "above_ma150": true,
       "market_cap": 2651,
@@ -906,7 +906,7 @@
       "score_volume": 0,
       "score_macd": 1,
       "ma150_gap": 1.6,
-      "updated_at": "2026-12-23T17:57:19.130263"
+      "updated_at": "2026-12-23T20:43:59.605942"
     },
     {
       "ticker": "457190",
@@ -928,7 +928,7 @@
       "score_volume": 0,
       "score_macd": 1,
       "ma150_gap": 13.6,
-      "updated_at": "2026-12-23T17:57:15.386954"
+      "updated_at": "2026-12-23T20:43:54.996424"
     },
     {
       "ticker": "032580",
@@ -937,9 +937,9 @@
       "score": 8,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 3810,
-      "change_since_signal": -25.73,
-      "drop_from_high": -56.63,
+      "current_price": 3865,
+      "change_since_signal": -24.66,
+      "drop_from_high": -56.0,
       "ma150": 5050,
       "above_ma150": false,
       "market_cap": 1280,
@@ -950,7 +950,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 4.1,
-      "updated_at": "2026-12-23T17:57:21.113791"
+      "updated_at": "2026-12-23T20:44:02.495092"
     },
     {
       "ticker": "307950",
@@ -959,10 +959,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 458500,
+      "current_price": 458000,
       "change_since_signal": 0.0,
-      "drop_from_high": -56.99,
-      "ma150": 441753,
+      "drop_from_high": -57.04,
+      "ma150": 441750,
       "above_ma150": true,
       "market_cap": 125601,
       "score_near_ma150": 2,
@@ -971,8 +971,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 3.8,
-      "updated_at": "2026-12-23T17:57:14.607336"
+      "ma150_gap": 3.7,
+      "updated_at": "2026-12-23T20:43:53.411236"
     },
     {
       "ticker": "018880",
@@ -981,9 +981,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 3930,
+      "current_price": 3925,
       "change_since_signal": 0.0,
-      "drop_from_high": -33.84,
+      "drop_from_high": -33.92,
       "ma150": 3728,
       "above_ma150": true,
       "market_cap": 40280,
@@ -993,8 +993,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 5.4,
-      "updated_at": "2026-12-23T17:57:15.048796"
+      "ma150_gap": 5.3,
+      "updated_at": "2026-12-23T20:43:54.382038"
     },
     {
       "ticker": "085620",
@@ -1003,10 +1003,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 21100,
+      "current_price": 21350,
       "change_since_signal": 0.0,
-      "drop_from_high": -43.43,
-      "ma150": 19674,
+      "drop_from_high": -42.76,
+      "ma150": 19676,
       "above_ma150": true,
       "market_cap": 28860,
       "score_near_ma150": 2,
@@ -1015,8 +1015,8 @@
       "score_slope": 2,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": 7.2,
-      "updated_at": "2026-12-23T17:57:15.314025"
+      "ma150_gap": 8.5,
+      "updated_at": "2026-12-23T20:43:54.921944"
     },
     {
       "ticker": "356860",
@@ -1025,10 +1025,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 44300,
+      "current_price": 44000,
       "change_since_signal": 0.0,
-      "drop_from_high": -34.48,
-      "ma150": 40256,
+      "drop_from_high": -34.92,
+      "ma150": 40254,
       "above_ma150": true,
       "market_cap": 10428,
       "score_near_ma150": 2,
@@ -1037,8 +1037,8 @@
       "score_slope": 2,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": 10.0,
-      "updated_at": "2026-12-23T17:57:16.497007"
+      "ma150_gap": 9.3,
+      "updated_at": "2026-12-23T20:43:56.233001"
     },
     {
       "ticker": "445680",
@@ -1060,7 +1060,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 9.4,
-      "updated_at": "2026-12-23T17:57:16.538068"
+      "updated_at": "2026-12-23T20:43:56.304215"
     },
     {
       "ticker": "036830",
@@ -1082,7 +1082,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 0.5,
-      "updated_at": "2026-12-23T17:57:16.801806"
+      "updated_at": "2026-12-23T20:43:56.648465"
     },
     {
       "ticker": "189300",
@@ -1104,7 +1104,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -1.7,
-      "updated_at": "2026-12-23T17:57:16.922505"
+      "updated_at": "2026-12-23T20:43:56.796893"
     },
     {
       "ticker": "122640",
@@ -1113,10 +1113,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 30050,
+      "current_price": 29950,
       "change_since_signal": 0.0,
-      "drop_from_high": -31.7,
-      "ma150": 27616,
+      "drop_from_high": -31.93,
+      "ma150": 27615,
       "above_ma150": true,
       "market_cap": 6484,
       "score_near_ma150": 2,
@@ -1125,8 +1125,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 8.8,
-      "updated_at": "2026-12-23T17:57:17.233905"
+      "ma150_gap": 8.5,
+      "updated_at": "2026-12-23T20:43:56.973848"
     },
     {
       "ticker": "036810",
@@ -1135,9 +1135,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 29450,
+      "current_price": 29400,
       "change_since_signal": 0.0,
-      "drop_from_high": -42.25,
+      "drop_from_high": -42.35,
       "ma150": 26258,
       "above_ma150": true,
       "market_cap": 6365,
@@ -1147,8 +1147,30 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 12.2,
-      "updated_at": "2026-12-23T17:57:17.272881"
+      "ma150_gap": 12.0,
+      "updated_at": "2026-12-23T20:43:57.022048"
+    },
+    {
+      "ticker": "317450",
+      "name": "317450",
+      "grade": "B",
+      "score": 7,
+      "signal_date": "2026-12-23",
+      "days_since_signal": 0,
+      "current_price": 43300,
+      "change_since_signal": 0.0,
+      "drop_from_high": -47.64,
+      "ma150": 43245,
+      "above_ma150": true,
+      "market_cap": 6321,
+      "score_near_ma150": 2,
+      "score_ma_breakout": 3,
+      "score_higher_low": 2,
+      "score_slope": 0,
+      "score_volume": 0,
+      "score_macd": 0,
+      "ma150_gap": 0.1,
+      "updated_at": "2026-12-23T20:43:57.036575"
     },
     {
       "ticker": "001270",
@@ -1157,10 +1179,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 52200,
+      "current_price": 52400,
       "change_since_signal": 0.0,
-      "drop_from_high": -50.1,
-      "ma150": 51275,
+      "drop_from_high": -49.9,
+      "ma150": 51276,
       "above_ma150": true,
       "market_cap": 5433,
       "score_near_ma150": 2,
@@ -1169,8 +1191,30 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 1.8,
-      "updated_at": "2026-12-23T17:57:17.694173"
+      "ma150_gap": 2.2,
+      "updated_at": "2026-12-23T20:43:57.433914"
+    },
+    {
+      "ticker": "001500",
+      "name": "001500",
+      "grade": "B",
+      "score": 7,
+      "signal_date": "2026-12-23",
+      "days_since_signal": 0,
+      "current_price": 7620,
+      "change_since_signal": 0.0,
+      "drop_from_high": -48.79,
+      "ma150": 7923,
+      "above_ma150": false,
+      "market_cap": 4711,
+      "score_near_ma150": 2,
+      "score_ma_breakout": 0,
+      "score_higher_low": 2,
+      "score_slope": 0,
+      "score_volume": 2,
+      "score_macd": 1,
+      "ma150_gap": -3.8,
+      "updated_at": "2026-12-23T20:43:57.761839"
     },
     {
       "ticker": "001750",
@@ -1179,9 +1223,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 19750,
+      "current_price": 19740,
       "change_since_signal": 0.0,
-      "drop_from_high": -37.3,
+      "drop_from_high": -37.33,
       "ma150": 19725,
       "above_ma150": true,
       "market_cap": 2982,
@@ -1192,7 +1236,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 0.1,
-      "updated_at": "2026-12-23T17:57:18.919484"
+      "updated_at": "2026-12-23T20:43:59.201204"
     },
     {
       "ticker": "317400",
@@ -1201,10 +1245,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 7210,
+      "current_price": 7260,
       "change_since_signal": 0.0,
-      "drop_from_high": -39.51,
-      "ma150": 7103,
+      "drop_from_high": -39.09,
+      "ma150": 7104,
       "above_ma150": true,
       "market_cap": 2815,
       "score_near_ma150": 2,
@@ -1213,8 +1257,8 @@
       "score_slope": 2,
       "score_volume": 0,
       "score_macd": 1,
-      "ma150_gap": 1.5,
-      "updated_at": "2026-12-23T17:57:19.018212"
+      "ma150_gap": 2.2,
+      "updated_at": "2026-12-23T20:43:59.381653"
     },
     {
       "ticker": "099430",
@@ -1236,7 +1280,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 2.1,
-      "updated_at": "2026-12-23T17:57:19.375094"
+      "updated_at": "2026-12-23T20:43:59.967070"
     },
     {
       "ticker": "000050",
@@ -1245,9 +1289,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8490,
+      "current_price": 8470,
       "change_since_signal": 0.0,
-      "drop_from_high": -44.18,
+      "drop_from_high": -44.31,
       "ma150": 8144,
       "above_ma150": true,
       "market_cap": 2322,
@@ -1257,8 +1301,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 4.2,
-      "updated_at": "2026-12-23T17:57:19.426714"
+      "ma150_gap": 4.0,
+      "updated_at": "2026-12-23T20:44:00.046256"
     },
     {
       "ticker": "108860",
@@ -1267,9 +1311,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8640,
+      "current_price": 8620,
       "change_since_signal": 0.0,
-      "drop_from_high": -50.85,
+      "drop_from_high": -50.97,
       "ma150": 8498,
       "above_ma150": true,
       "market_cap": 2320,
@@ -1279,8 +1323,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 1.7,
-      "updated_at": "2026-12-23T17:57:19.436481"
+      "ma150_gap": 1.4,
+      "updated_at": "2026-12-23T20:44:00.065425"
     },
     {
       "ticker": "004560",
@@ -1289,9 +1333,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 13250,
+      "current_price": 13390,
       "change_since_signal": 0.0,
-      "drop_from_high": -48.04,
+      "drop_from_high": -47.49,
       "ma150": 11684,
       "above_ma150": true,
       "market_cap": 2019,
@@ -1301,8 +1345,8 @@
       "score_slope": 0,
       "score_volume": 2,
       "score_macd": 0,
-      "ma150_gap": 13.4,
-      "updated_at": "2026-12-23T17:57:19.785210"
+      "ma150_gap": 14.6,
+      "updated_at": "2026-12-23T20:44:00.661965"
     },
     {
       "ticker": "013120",
@@ -1311,9 +1355,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 2175,
+      "current_price": 2185,
       "change_since_signal": 0.0,
-      "drop_from_high": -40.08,
+      "drop_from_high": -39.81,
       "ma150": 2158,
       "above_ma150": true,
       "market_cap": 1984,
@@ -1323,8 +1367,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 0.8,
-      "updated_at": "2026-12-23T17:57:19.887959"
+      "ma150_gap": 1.2,
+      "updated_at": "2026-12-23T20:44:00.836577"
     },
     {
       "ticker": "003220",
@@ -1333,9 +1377,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8180,
+      "current_price": 8140,
       "change_since_signal": 0.0,
-      "drop_from_high": -40.16,
+      "drop_from_high": -40.45,
       "ma150": 8079,
       "above_ma150": true,
       "market_cap": 1825,
@@ -1345,8 +1389,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 1.2,
-      "updated_at": "2026-12-23T17:57:20.114717"
+      "ma150_gap": 0.7,
+      "updated_at": "2026-12-23T20:44:01.189453"
     },
     {
       "ticker": "088800",
@@ -1355,11 +1399,11 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 2120,
+      "current_price": 2090,
       "change_since_signal": 0.0,
-      "drop_from_high": -73.13,
+      "drop_from_high": -73.51,
       "ma150": 2094,
-      "above_ma150": true,
+      "above_ma150": false,
       "market_cap": 1578,
       "score_near_ma150": 2,
       "score_ma_breakout": 3,
@@ -1367,8 +1411,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 1.2,
-      "updated_at": "2026-12-23T17:57:20.651654"
+      "ma150_gap": -0.2,
+      "updated_at": "2026-12-23T20:44:01.955686"
     },
     {
       "ticker": "282880",
@@ -1377,9 +1421,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 10990,
+      "current_price": 11040,
       "change_since_signal": 0.0,
-      "drop_from_high": -48.04,
+      "drop_from_high": -47.8,
       "ma150": 10385,
       "above_ma150": true,
       "market_cap": 1291,
@@ -1389,8 +1433,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 5.8,
-      "updated_at": "2026-12-23T17:57:21.098784"
+      "ma150_gap": 6.3,
+      "updated_at": "2026-12-23T20:44:02.479942"
     },
     {
       "ticker": "474610",
@@ -1399,9 +1443,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8490,
+      "current_price": 8500,
       "change_since_signal": 0.0,
-      "drop_from_high": -52.17,
+      "drop_from_high": -52.11,
       "ma150": 7572,
       "above_ma150": true,
       "market_cap": 1225,
@@ -1411,8 +1455,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 12.1,
-      "updated_at": "2026-12-23T17:57:21.277747"
+      "ma150_gap": 12.2,
+      "updated_at": "2026-12-23T20:44:02.659808"
     },
     {
       "ticker": "255440",
@@ -1421,10 +1465,10 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 8010,
+      "current_price": 8150,
       "change_since_signal": 0.0,
-      "drop_from_high": -40.45,
-      "ma150": 7794,
+      "drop_from_high": -39.41,
+      "ma150": 7795,
       "above_ma150": true,
       "market_cap": 1064,
       "score_near_ma150": 2,
@@ -1433,8 +1477,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 2.8,
-      "updated_at": "2026-12-23T17:57:21.641586"
+      "ma150_gap": 4.5,
+      "updated_at": "2026-12-23T20:44:03.024690"
     },
     {
       "ticker": "182360",
@@ -1443,9 +1487,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 6570,
+      "current_price": 6580,
       "change_since_signal": 0.0,
-      "drop_from_high": -54.91,
+      "drop_from_high": -54.84,
       "ma150": 6316,
       "above_ma150": true,
       "market_cap": 1022,
@@ -1455,8 +1499,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": 4.0,
-      "updated_at": "2026-12-23T17:57:21.787337"
+      "ma150_gap": 4.2,
+      "updated_at": "2026-12-23T20:44:03.166929"
     },
     {
       "ticker": "453450",
@@ -1465,9 +1509,9 @@
       "score": 7,
       "signal_date": "2026-12-23",
       "days_since_signal": 0,
-      "current_price": 12810,
+      "current_price": 12790,
       "change_since_signal": 0.0,
-      "drop_from_high": -57.01,
+      "drop_from_high": -57.08,
       "ma150": 13151,
       "above_ma150": false,
       "market_cap": 1015,
@@ -1477,8 +1521,8 @@
       "score_slope": 0,
       "score_volume": 0,
       "score_macd": 0,
-      "ma150_gap": -2.6,
-      "updated_at": "2026-12-23T17:57:21.797662"
+      "ma150_gap": -2.7,
+      "updated_at": "2026-12-23T20:44:03.177963"
     },
     {
       "ticker": "100790",
@@ -1487,10 +1531,10 @@
       "score": 7,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 21300,
-      "change_since_signal": -2.96,
-      "drop_from_high": -69.87,
-      "ma150": 20371,
+      "current_price": 21250,
+      "change_since_signal": -3.19,
+      "drop_from_high": -69.94,
+      "ma150": 20370,
       "above_ma150": true,
       "market_cap": 11288,
       "score_near_ma150": 2,
@@ -1500,7 +1544,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 6.6,
-      "updated_at": "2026-12-23T17:57:16.383332"
+      "updated_at": "2026-12-23T20:43:56.127009"
     },
     {
       "ticker": "281740",
@@ -1509,9 +1553,9 @@
       "score": 7,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 13240,
-      "change_since_signal": 1.38,
-      "drop_from_high": -53.87,
+      "current_price": 13230,
+      "change_since_signal": 1.3,
+      "drop_from_high": -53.9,
       "ma150": 12774,
       "above_ma150": true,
       "market_cap": 8696,
@@ -1522,7 +1566,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 1.9,
-      "updated_at": "2026-12-23T17:57:16.708711"
+      "updated_at": "2026-12-23T20:43:56.527197"
     },
     {
       "ticker": "090710",
@@ -1531,9 +1575,9 @@
       "score": 7,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 6730,
-      "change_since_signal": -3.17,
-      "drop_from_high": -74.7,
+      "current_price": 6700,
+      "change_since_signal": -3.6,
+      "drop_from_high": -74.81,
       "ma150": 7130,
       "above_ma150": false,
       "market_cap": 8036,
@@ -1544,7 +1588,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -3.1,
-      "updated_at": "2026-12-23T17:57:16.811235"
+      "updated_at": "2026-12-23T20:43:56.661246"
     },
     {
       "ticker": "008970",
@@ -1553,9 +1597,9 @@
       "score": 7,
       "signal_date": "2026-12-22",
       "days_since_signal": 1,
-      "current_price": 1272,
-      "change_since_signal": -2.23,
-      "drop_from_high": -45.64,
+      "current_price": 1274,
+      "change_since_signal": -2.08,
+      "drop_from_high": -45.56,
       "ma150": 1206,
       "above_ma150": true,
       "market_cap": 1321,
@@ -1566,7 +1610,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 7.7,
-      "updated_at": "2026-12-23T17:57:21.029435"
+      "updated_at": "2026-12-23T20:44:02.413700"
     },
     {
       "ticker": "007570",
@@ -1575,9 +1619,9 @@
       "score": 7,
       "signal_date": "2026-12-21",
       "days_since_signal": 2,
-      "current_price": 6980,
-      "change_since_signal": -10.63,
-      "drop_from_high": -57.02,
+      "current_price": 6960,
+      "change_since_signal": -10.88,
+      "drop_from_high": -57.14,
       "ma150": 7768,
       "above_ma150": false,
       "market_cap": 1328,
@@ -1588,7 +1632,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.0,
-      "updated_at": "2026-12-23T17:57:21.018242"
+      "updated_at": "2026-12-23T20:44:02.402131"
     },
     {
       "ticker": "099320",
@@ -1597,10 +1641,10 @@
       "score": 7,
       "signal_date": "2026-12-18",
       "days_since_signal": 3,
-      "current_price": 93400,
-      "change_since_signal": -1.27,
-      "drop_from_high": -58.3,
-      "ma150": 82252,
+      "current_price": 93300,
+      "change_since_signal": -1.37,
+      "drop_from_high": -58.35,
+      "ma150": 82251,
       "above_ma150": true,
       "market_cap": 10217,
       "score_near_ma150": 2,
@@ -1610,7 +1654,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 13.2,
-      "updated_at": "2026-12-23T17:57:16.515869"
+      "updated_at": "2026-12-23T20:43:56.267938"
     },
     {
       "ticker": "0120G0",
@@ -1619,10 +1663,10 @@
       "score": 7,
       "signal_date": "2026-12-18",
       "days_since_signal": 3,
-      "current_price": 61200,
-      "change_since_signal": 26.71,
-      "drop_from_high": -59.44,
-      "ma150": 47250,
+      "current_price": 61100,
+      "change_since_signal": 26.5,
+      "drop_from_high": -59.51,
+      "ma150": 47249,
       "above_ma150": true,
       "market_cap": 4543,
       "score_near_ma150": 2,
@@ -1632,7 +1676,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 1.8,
-      "updated_at": "2026-12-23T17:57:18.071413"
+      "updated_at": "2026-12-23T20:43:57.812698"
     },
     {
       "ticker": "206650",
@@ -1641,9 +1685,9 @@
       "score": 7,
       "signal_date": "2026-12-18",
       "days_since_signal": 3,
-      "current_price": 8740,
-      "change_since_signal": 3.68,
-      "drop_from_high": -50.62,
+      "current_price": 8720,
+      "change_since_signal": 3.44,
+      "drop_from_high": -50.73,
       "ma150": 8684,
       "above_ma150": true,
       "market_cap": 3170,
@@ -1654,7 +1698,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -3.6,
-      "updated_at": "2026-12-23T17:57:18.806796"
+      "updated_at": "2026-12-23T20:43:59.008349"
     },
     {
       "ticker": "017800",
@@ -1676,7 +1720,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -5.0,
-      "updated_at": "2026-12-23T17:57:15.437727"
+      "updated_at": "2026-12-23T20:43:55.038685"
     },
     {
       "ticker": "050890",
@@ -1685,9 +1729,9 @@
       "score": 7,
       "signal_date": "2026-12-17",
       "days_since_signal": 4,
-      "current_price": 11110,
-      "change_since_signal": 10.33,
-      "drop_from_high": -46.84,
+      "current_price": 11080,
+      "change_since_signal": 10.03,
+      "drop_from_high": -46.99,
       "ma150": 10058,
       "above_ma150": true,
       "market_cap": 6731,
@@ -1698,7 +1742,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -1.3,
-      "updated_at": "2026-12-23T17:57:17.172655"
+      "updated_at": "2026-12-23T20:43:56.918228"
     },
     {
       "ticker": "060250",
@@ -1720,7 +1764,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 7.2,
-      "updated_at": "2026-12-23T17:57:17.498544"
+      "updated_at": "2026-12-23T20:43:57.257810"
     },
     {
       "ticker": "192650",
@@ -1729,9 +1773,9 @@
       "score": 7,
       "signal_date": "2026-12-16",
       "days_since_signal": 5,
-      "current_price": 6250,
-      "change_since_signal": 0.81,
-      "drop_from_high": -36.61,
+      "current_price": 6290,
+      "change_since_signal": 1.45,
+      "drop_from_high": -36.21,
       "ma150": 5748,
       "above_ma150": true,
       "market_cap": 4144,
@@ -1742,7 +1786,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 7.8,
-      "updated_at": "2026-12-23T17:57:18.284297"
+      "updated_at": "2026-12-23T20:43:58.106441"
     },
     {
       "ticker": "176750",
@@ -1751,9 +1795,9 @@
       "score": 7,
       "signal_date": "2026-12-16",
       "days_since_signal": 5,
-      "current_price": 7230,
-      "change_since_signal": 6.17,
-      "drop_from_high": -43.38,
+      "current_price": 7220,
+      "change_since_signal": 6.02,
+      "drop_from_high": -43.46,
       "ma150": 6468,
       "above_ma150": true,
       "market_cap": 2056,
@@ -1764,7 +1808,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 4.4,
-      "updated_at": "2026-12-23T17:57:19.735879"
+      "updated_at": "2026-12-23T20:44:00.577235"
     },
     {
       "ticker": "015860",
@@ -1773,10 +1817,10 @@
       "score": 7,
       "signal_date": "2026-12-15",
       "days_since_signal": 6,
-      "current_price": 7370,
-      "change_since_signal": 2.5,
-      "drop_from_high": -52.24,
-      "ma150": 6815,
+      "current_price": 7390,
+      "change_since_signal": 2.78,
+      "drop_from_high": -52.11,
+      "ma150": 6816,
       "above_ma150": true,
       "market_cap": 3646,
       "score_near_ma150": 2,
@@ -1786,7 +1830,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 1.7,
-      "updated_at": "2026-12-23T17:57:18.598730"
+      "updated_at": "2026-12-23T20:43:58.626989"
     },
     {
       "ticker": "092200",
@@ -1795,9 +1839,9 @@
       "score": 7,
       "signal_date": "2026-12-15",
       "days_since_signal": 6,
-      "current_price": 6720,
-      "change_since_signal": 8.04,
-      "drop_from_high": -55.64,
+      "current_price": 6740,
+      "change_since_signal": 8.36,
+      "drop_from_high": -55.51,
       "ma150": 5603,
       "above_ma150": true,
       "market_cap": 2621,
@@ -1808,7 +1852,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 9.6,
-      "updated_at": "2026-12-23T17:57:19.167632"
+      "updated_at": "2026-12-23T20:43:59.654532"
     },
     {
       "ticker": "300080",
@@ -1817,9 +1861,9 @@
       "score": 7,
       "signal_date": "2026-12-15",
       "days_since_signal": 6,
-      "current_price": 9860,
-      "change_since_signal": 18.23,
-      "drop_from_high": -48.3,
+      "current_price": 9930,
+      "change_since_signal": 19.06,
+      "drop_from_high": -47.93,
       "ma150": 8232,
       "above_ma150": true,
       "market_cap": 1641,
@@ -1830,7 +1874,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.5,
-      "updated_at": "2026-12-23T17:57:20.494267"
+      "updated_at": "2026-12-23T20:44:01.700230"
     },
     {
       "ticker": "003550",
@@ -1839,10 +1883,10 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 106400,
-      "change_since_signal": 2.11,
-      "drop_from_high": -42.76,
-      "ma150": 105790,
+      "current_price": 106600,
+      "change_since_signal": 2.3,
+      "drop_from_high": -42.66,
+      "ma150": 105792,
       "above_ma150": true,
       "market_cap": 161170,
       "score_near_ma150": 2,
@@ -1852,7 +1896,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": -1.9,
-      "updated_at": "2026-12-23T17:57:14.511102"
+      "updated_at": "2026-12-23T20:43:53.259240"
     },
     {
       "ticker": "052400",
@@ -1861,9 +1905,9 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 31250,
-      "change_since_signal": 9.65,
-      "drop_from_high": -35.53,
+      "current_price": 31300,
+      "change_since_signal": 9.82,
+      "drop_from_high": -35.43,
       "ma150": 26702,
       "above_ma150": true,
       "market_cap": 6673,
@@ -1874,7 +1918,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 5.3,
-      "updated_at": "2026-12-23T17:57:17.210342"
+      "updated_at": "2026-12-23T20:43:56.943152"
     },
     {
       "ticker": "005810",
@@ -1896,7 +1940,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 0.5,
-      "updated_at": "2026-12-23T17:57:17.783988"
+      "updated_at": "2026-12-23T20:43:57.561382"
     },
     {
       "ticker": "234340",
@@ -1905,10 +1949,10 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 21650,
-      "change_since_signal": -3.99,
-      "drop_from_high": -51.89,
-      "ma150": 20683,
+      "current_price": 21500,
+      "change_since_signal": -4.66,
+      "drop_from_high": -52.22,
+      "ma150": 20682,
       "above_ma150": true,
       "market_cap": 3003,
       "score_near_ma150": 2,
@@ -1918,7 +1962,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 5.9,
-      "updated_at": "2026-12-23T17:57:18.916348"
+      "updated_at": "2026-12-23T20:43:59.197151"
     },
     {
       "ticker": "023760",
@@ -1927,9 +1971,9 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 1491,
-      "change_since_signal": 1.84,
-      "drop_from_high": -40.36,
+      "current_price": 1490,
+      "change_since_signal": 1.78,
+      "drop_from_high": -40.4,
       "ma150": 1415,
       "above_ma150": true,
       "market_cap": 2351,
@@ -1940,7 +1984,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 2.2,
-      "updated_at": "2026-12-23T17:57:19.390596"
+      "updated_at": "2026-12-23T20:43:59.986731"
     },
     {
       "ticker": "403850",
@@ -1949,9 +1993,9 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 12320,
-      "change_since_signal": -2.69,
-      "drop_from_high": -59.27,
+      "current_price": 12350,
+      "change_since_signal": -2.45,
+      "drop_from_high": -59.17,
       "ma150": 11678,
       "above_ma150": true,
       "market_cap": 1718,
@@ -1962,7 +2006,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 7.4,
-      "updated_at": "2026-12-23T17:57:20.323818"
+      "updated_at": "2026-12-23T20:44:01.455277"
     },
     {
       "ticker": "039560",
@@ -1971,9 +2015,9 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 2930,
-      "change_since_signal": 2.27,
-      "drop_from_high": -51.57,
+      "current_price": 2920,
+      "change_since_signal": 1.92,
+      "drop_from_high": -51.74,
       "ma150": 2639,
       "above_ma150": true,
       "market_cap": 1228,
@@ -1984,7 +2028,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 4.7,
-      "updated_at": "2026-12-23T17:57:21.276090"
+      "updated_at": "2026-12-23T20:44:02.658037"
     },
     {
       "ticker": "067990",
@@ -1993,11 +2037,11 @@
       "score": 7,
       "signal_date": "2026-12-14",
       "days_since_signal": 7,
-      "current_price": 3950,
-      "change_since_signal": -2.71,
-      "drop_from_high": -32.13,
+      "current_price": 3955,
+      "change_since_signal": -2.59,
+      "drop_from_high": -32.04,
       "ma150": 3952,
-      "above_ma150": false,
+      "above_ma150": true,
       "market_cap": 1113,
       "score_near_ma150": 2,
       "score_ma_breakout": 3,
@@ -2006,7 +2050,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 1.2,
-      "updated_at": "2026-12-23T17:57:21.542023"
+      "updated_at": "2026-12-23T20:44:02.925753"
     },
     {
       "ticker": "310210",
@@ -2028,7 +2072,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 7.8,
-      "updated_at": "2026-12-23T17:57:15.098454"
+      "updated_at": "2026-12-23T20:43:54.540572"
     },
     {
       "ticker": "000210",
@@ -2050,7 +2094,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -2.6,
-      "updated_at": "2026-12-23T17:57:16.536072"
+      "updated_at": "2026-12-23T20:43:56.298863"
     },
     {
       "ticker": "298050",
@@ -2059,10 +2103,10 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 190000,
-      "change_since_signal": 6.44,
-      "drop_from_high": -32.62,
-      "ma150": 169885,
+      "current_price": 191200,
+      "change_since_signal": 7.11,
+      "drop_from_high": -32.2,
+      "ma150": 169893,
       "above_ma150": true,
       "market_cap": 8565,
       "score_near_ma150": 2,
@@ -2072,7 +2116,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 3.2,
-      "updated_at": "2026-12-23T17:57:16.742795"
+      "updated_at": "2026-12-23T20:43:56.575676"
     },
     {
       "ticker": "005250",
@@ -2081,10 +2125,10 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 10310,
-      "change_since_signal": 3.0,
-      "drop_from_high": -42.75,
-      "ma150": 10131,
+      "current_price": 10360,
+      "change_since_signal": 3.5,
+      "drop_from_high": -42.48,
+      "ma150": 10132,
       "above_ma150": true,
       "market_cap": 4872,
       "score_near_ma150": 2,
@@ -2094,7 +2138,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -3.6,
-      "updated_at": "2026-12-23T17:57:17.931829"
+      "updated_at": "2026-12-23T20:43:57.716238"
     },
     {
       "ticker": "003200",
@@ -2103,9 +2147,9 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 12050,
-      "change_since_signal": 7.49,
-      "drop_from_high": -32.3,
+      "current_price": 12070,
+      "change_since_signal": 7.67,
+      "drop_from_high": -32.19,
       "ma150": 10684,
       "above_ma150": true,
       "market_cap": 2771,
@@ -2116,7 +2160,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 4.4,
-      "updated_at": "2026-12-23T17:57:19.057793"
+      "updated_at": "2026-12-23T20:43:59.469473"
     },
     {
       "ticker": "298830",
@@ -2125,10 +2169,10 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 5090,
-      "change_since_signal": 13.11,
-      "drop_from_high": -53.22,
-      "ma150": 4294,
+      "current_price": 5030,
+      "change_since_signal": 11.78,
+      "drop_from_high": -53.77,
+      "ma150": 4293,
       "above_ma150": true,
       "market_cap": 2688,
       "score_near_ma150": 2,
@@ -2138,7 +2182,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 1.1,
-      "updated_at": "2026-12-23T17:57:19.120571"
+      "updated_at": "2026-12-23T20:43:59.588487"
     },
     {
       "ticker": "289080",
@@ -2147,9 +2191,9 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 2715,
-      "change_since_signal": 9.48,
-      "drop_from_high": -46.02,
+      "current_price": 2720,
+      "change_since_signal": 9.68,
+      "drop_from_high": -45.92,
       "ma150": 2325,
       "above_ma150": true,
       "market_cap": 1635,
@@ -2160,7 +2204,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 4.2,
-      "updated_at": "2026-12-23T17:57:20.528565"
+      "updated_at": "2026-12-23T20:44:01.737856"
     },
     {
       "ticker": "041020",
@@ -2169,9 +2213,9 @@
       "score": 7,
       "signal_date": "2026-12-11",
       "days_since_signal": 8,
-      "current_price": 3090,
-      "change_since_signal": 2.49,
-      "drop_from_high": -48.07,
+      "current_price": 3070,
+      "change_since_signal": 1.82,
+      "drop_from_high": -48.4,
       "ma150": 3007,
       "above_ma150": true,
       "market_cap": 1525,
@@ -2182,7 +2226,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -2.0,
-      "updated_at": "2026-12-23T17:57:20.738765"
+      "updated_at": "2026-12-23T20:44:02.118918"
     },
     {
       "ticker": "078930",
@@ -2191,10 +2235,10 @@
       "score": 7,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 73200,
-      "change_since_signal": -18.58,
-      "drop_from_high": -45.05,
-      "ma150": 89064,
+      "current_price": 73500,
+      "change_since_signal": -18.24,
+      "drop_from_high": -44.82,
+      "ma150": 89066,
       "above_ma150": false,
       "market_cap": 68278,
       "score_near_ma150": 2,
@@ -2204,7 +2248,7 @@
       "score_volume": 0,
       "score_macd": 0,
       "ma150_gap": 0.8,
-      "updated_at": "2026-12-23T17:57:14.889163"
+      "updated_at": "2026-12-23T20:43:54.060716"
     },
     {
       "ticker": "115180",
@@ -2213,10 +2257,10 @@
       "score": 7,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 18640,
-      "change_since_signal": -16.79,
-      "drop_from_high": -68.92,
-      "ma150": 20295,
+      "current_price": 18560,
+      "change_since_signal": -17.14,
+      "drop_from_high": -69.05,
+      "ma150": 20294,
       "above_ma150": false,
       "market_cap": 8284,
       "score_near_ma150": 2,
@@ -2226,7 +2270,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 7.1,
-      "updated_at": "2026-12-23T17:57:16.771900"
+      "updated_at": "2026-12-23T20:43:56.610986"
     },
     {
       "ticker": "078160",
@@ -2235,10 +2279,10 @@
       "score": 7,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 10170,
-      "change_since_signal": -3.24,
-      "drop_from_high": -65.05,
-      "ma150": 9436,
+      "current_price": 10130,
+      "change_since_signal": -3.62,
+      "drop_from_high": -65.19,
+      "ma150": 9435,
       "above_ma150": true,
       "market_cap": 3971,
       "score_near_ma150": 2,
@@ -2248,7 +2292,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 2.7,
-      "updated_at": "2026-12-23T17:57:18.399487"
+      "updated_at": "2026-12-23T20:43:58.301053"
     },
     {
       "ticker": "264450",
@@ -2270,7 +2314,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": 3.2,
-      "updated_at": "2026-12-23T17:57:20.560760"
+      "updated_at": "2026-12-23T20:44:01.774189"
     },
     {
       "ticker": "086890",
@@ -2279,9 +2323,9 @@
       "score": 7,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 3120,
-      "change_since_signal": -7.28,
-      "drop_from_high": -50.32,
+      "current_price": 3130,
+      "change_since_signal": -6.98,
+      "drop_from_high": -50.16,
       "ma150": 3406,
       "above_ma150": false,
       "market_cap": 1276,
@@ -2292,7 +2336,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -3.1,
-      "updated_at": "2026-12-23T17:57:21.128391"
+      "updated_at": "2026-12-23T20:44:02.509980"
     },
     {
       "ticker": "047310",
@@ -2301,9 +2345,9 @@
       "score": 7,
       "signal_date": "2026-12-10",
       "days_since_signal": 9,
-      "current_price": 3170,
-      "change_since_signal": -0.94,
-      "drop_from_high": -53.72,
+      "current_price": 3175,
+      "change_since_signal": -0.78,
+      "drop_from_high": -53.65,
       "ma150": 3193,
       "above_ma150": false,
       "market_cap": 1162,
@@ -2314,7 +2358,7 @@
       "score_volume": 2,
       "score_macd": 0,
       "ma150_gap": -3.5,
-      "updated_at": "2026-12-23T17:57:21.419372"
+      "updated_at": "2026-12-23T20:44:02.793095"
     }
   ]
 }
