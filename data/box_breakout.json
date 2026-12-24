@@ -1,29 +1,29 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T15:29:38.820020",
+    "lastUpdated": "2026-12-24T18:04:12.553269",
     "marketDate": "2026-12-24",
     "totalCount": 3,
-    "screened_from": 1305
+    "screened_from": 1306
   },
   "data": [
     {
       "ticker": "000050",
       "name": "000050",
-      "price": 8440,
-      "change_rate": -0.35,
+      "price": 8450,
+      "change_rate": -0.24,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 1,
       "breakout_price": 8220,
-      "breakout_pct": 2.68,
-      "gain_since_breakout": -0.35,
+      "breakout_pct": 2.8,
+      "gain_since_breakout": -0.24,
       "volume_ratio": 3.0,
       "ma150": 8129,
       "above_ma150": true,
-      "market_cap": 2313,
+      "market_cap": 2330,
       "success_prob": 34.2,
       "predicted_gain": 11.2,
       "ai_score": 34.0,
-      "updated_at": "2026-12-24T15:29:35.668431"
+      "updated_at": "2026-12-24T18:04:07.463838"
     },
     {
       "ticker": "002460",
@@ -38,31 +38,31 @@
       "volume_ratio": 3.6,
       "ma150": 11101,
       "above_ma150": true,
-      "market_cap": 1154,
+      "market_cap": 1155,
       "success_prob": 18.5,
       "predicted_gain": 11.7,
       "ai_score": 23.5,
-      "updated_at": "2026-12-24T15:29:38.816758",
+      "updated_at": "2026-12-24T18:04:12.549239",
       "vs_breakout_close": -0.35
     },
     {
       "ticker": "268280",
       "name": "268280",
-      "price": 140900,
-      "change_rate": 1.73,
+      "price": 138000,
+      "change_rate": -0.36,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 1,
       "breakout_price": 134600,
-      "breakout_pct": 4.68,
-      "gain_since_breakout": 1.73,
+      "breakout_pct": 2.53,
+      "gain_since_breakout": -0.36,
       "volume_ratio": 3.2,
-      "ma150": 121916,
+      "ma150": 121897,
       "above_ma150": true,
-      "market_cap": 7045,
+      "market_cap": 7005,
       "success_prob": 10.0,
       "predicted_gain": 12.3,
       "ai_score": 18.1,
-      "updated_at": "2026-12-24T15:29:34.997337"
+      "updated_at": "2026-12-24T18:04:06.327518"
     }
   ]
 }
