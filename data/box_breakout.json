@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T18:04:12.553269",
+    "lastUpdated": "2026-12-24T23:16:15.060011",
     "marketDate": "2026-12-24",
     "totalCount": 3,
     "screened_from": 1306
@@ -9,27 +9,27 @@
     {
       "ticker": "000050",
       "name": "000050",
-      "price": 8450,
-      "change_rate": -0.24,
+      "price": 8500,
+      "change_rate": 0.35,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 1,
       "breakout_price": 8220,
-      "breakout_pct": 2.8,
-      "gain_since_breakout": -0.24,
+      "breakout_pct": 3.41,
+      "gain_since_breakout": 0.35,
       "volume_ratio": 3.0,
-      "ma150": 8129,
+      "ma150": 8130,
       "above_ma150": true,
       "market_cap": 2330,
       "success_prob": 34.2,
       "predicted_gain": 11.2,
       "ai_score": 34.0,
-      "updated_at": "2026-12-24T18:04:07.463838"
+      "updated_at": "2026-12-24T23:16:12.388813"
     },
     {
       "ticker": "002460",
       "name": "002460",
-      "price": 11370,
-      "change_rate": 2.62,
+      "price": 11380,
+      "change_rate": 2.71,
       "breakout_date": "2026-12-10",
       "days_since_breakout": 10,
       "breakout_price": 11140,
@@ -42,27 +42,27 @@
       "success_prob": 18.5,
       "predicted_gain": 11.7,
       "ai_score": 23.5,
-      "updated_at": "2026-12-24T18:04:12.549239",
-      "vs_breakout_close": -0.35
+      "updated_at": "2026-12-24T23:16:15.055331",
+      "vs_breakout_close": -0.26
     },
     {
       "ticker": "268280",
       "name": "268280",
-      "price": 138000,
-      "change_rate": -0.36,
+      "price": 140100,
+      "change_rate": 1.16,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 1,
       "breakout_price": 134600,
-      "breakout_pct": 2.53,
-      "gain_since_breakout": -0.36,
+      "breakout_pct": 4.09,
+      "gain_since_breakout": 1.16,
       "volume_ratio": 3.2,
-      "ma150": 121897,
+      "ma150": 121911,
       "above_ma150": true,
       "market_cap": 7005,
       "success_prob": 10.0,
       "predicted_gain": 12.3,
       "ai_score": 18.1,
-      "updated_at": "2026-12-24T18:04:06.327518"
+      "updated_at": "2026-12-24T23:16:11.687709"
     }
   ]
 }
