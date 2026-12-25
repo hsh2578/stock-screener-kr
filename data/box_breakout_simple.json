@@ -1,29 +1,11 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T15:36:41.201292",
+    "lastUpdated": "2026-12-25T18:16:56.809682",
     "marketDate": "2026-12-24",
     "totalCount": 8,
     "screened_from": 1306
   },
   "data": [
-    {
-      "ticker": "000050",
-      "name": "000050",
-      "price": 8500,
-      "change_rate": 0.35,
-      "breakout_date": "2026-12-23",
-      "resistance": 8220,
-      "days_since_breakout": 1,
-      "breakout_pct": 3.41,
-      "gain_since_breakout": 0.35,
-      "ma150": 8130,
-      "above_ma150": true,
-      "market_cap": 2330,
-      "success_prob": 34.2,
-      "predicted_gain": 11.2,
-      "ai_score": 34.0,
-      "updated_at": "2026-12-25T15:36:37.256549"
-    },
     {
       "ticker": "035080",
       "name": "035080",
@@ -40,7 +22,7 @@
       "success_prob": 18.5,
       "predicted_gain": 13.2,
       "ai_score": 24.8,
-      "updated_at": "2026-12-25T15:36:41.192849",
+      "updated_at": "2026-12-25T18:16:56.806945",
       "vs_breakout_close": 1.08
     },
     {
@@ -59,7 +41,7 @@
       "success_prob": 18.5,
       "predicted_gain": 11.7,
       "ai_score": 23.5,
-      "updated_at": "2026-12-25T15:36:41.193521",
+      "updated_at": "2026-12-25T18:16:56.807527",
       "vs_breakout_close": -0.26
     },
     {
@@ -78,7 +60,25 @@
       "success_prob": 11.5,
       "predicted_gain": 14.6,
       "ai_score": 21.2,
-      "updated_at": "2026-12-25T15:36:36.210221"
+      "updated_at": "2026-12-25T18:16:52.187859"
+    },
+    {
+      "ticker": "000050",
+      "name": "000050",
+      "price": 8500,
+      "change_rate": 0.35,
+      "breakout_date": "2026-12-23",
+      "resistance": 8220,
+      "days_since_breakout": 1,
+      "breakout_pct": 3.41,
+      "gain_since_breakout": 0.35,
+      "ma150": 8130,
+      "above_ma150": true,
+      "market_cap": 2330,
+      "success_prob": 11.1,
+      "predicted_gain": 11.9,
+      "ai_score": 18.5,
+      "updated_at": "2026-12-25T18:16:52.687476"
     },
     {
       "ticker": "005800",
@@ -96,7 +96,7 @@
       "success_prob": 11.4,
       "predicted_gain": 9.8,
       "ai_score": 16.8,
-      "updated_at": "2026-12-25T15:36:41.195805",
+      "updated_at": "2026-12-25T18:16:56.808490",
       "vs_breakout_close": 3.76
     },
     {
@@ -115,7 +115,7 @@
       "success_prob": 6.8,
       "predicted_gain": 10.7,
       "ai_score": 14.4,
-      "updated_at": "2026-12-25T15:36:34.791111"
+      "updated_at": "2026-12-25T18:16:50.823746"
     },
     {
       "ticker": "415640",
@@ -133,7 +133,7 @@
       "success_prob": 9.8,
       "predicted_gain": 7.7,
       "ai_score": 13.7,
-      "updated_at": "2026-12-25T15:36:34.270303"
+      "updated_at": "2026-12-25T18:16:50.304081"
     },
     {
       "ticker": "003920",
@@ -151,7 +151,7 @@
       "success_prob": 2.7,
       "predicted_gain": 10.8,
       "ai_score": 11.7,
-      "updated_at": "2026-12-25T15:36:41.197436",
+      "updated_at": "2026-12-25T18:16:56.809188",
       "vs_breakout_close": -3.0
     }
   ]
