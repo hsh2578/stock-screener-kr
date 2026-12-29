@@ -1,48 +1,67 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29T04:17:28.558616",
-    "marketDate": "2026-12-28",
-    "totalCount": 2,
-    "screened_from": 1298
+    "lastUpdated": "2026-12-29T16:29:31.630343",
+    "marketDate": "2026-12-29",
+    "totalCount": 3,
+    "screened_from": 1312
   },
   "data": [
     {
       "ticker": "000050",
       "name": "000050",
-      "price": 8260,
-      "change_rate": -2.82,
+      "price": 8290,
+      "change_rate": 0.36,
       "breakout_date": "2026-12-23",
-      "days_since_breakout": 2,
+      "days_since_breakout": 3,
       "breakout_price": 8220,
-      "breakout_pct": 0.49,
-      "gain_since_breakout": -2.48,
+      "breakout_pct": 0.85,
+      "gain_since_breakout": -2.13,
       "volume_ratio": 3.0,
-      "ma150": 8117,
+      "ma150": 8107,
       "above_ma150": true,
-      "market_cap": 2264,
+      "market_cap": 2272,
       "success_prob": 34.2,
       "predicted_gain": 11.2,
       "ai_score": 34.0,
-      "updated_at": "2026-12-29T04:17:23.500528"
+      "updated_at": "2026-12-29T16:29:29.039661"
     },
     {
       "ticker": "268280",
       "name": "268280",
-      "price": 134600,
-      "change_rate": -3.93,
+      "price": 135000,
+      "change_rate": 0.3,
       "breakout_date": "2026-12-23",
-      "days_since_breakout": 2,
+      "days_since_breakout": 3,
       "breakout_price": 134600,
-      "breakout_pct": 0.0,
-      "gain_since_breakout": -2.82,
+      "breakout_pct": 0.3,
+      "gain_since_breakout": -2.53,
       "volume_ratio": 3.2,
-      "ma150": 122067,
+      "ma150": 122236,
       "above_ma150": true,
-      "market_cap": 6662,
+      "market_cap": 6682,
       "success_prob": 10.0,
       "predicted_gain": 12.4,
       "ai_score": 18.1,
-      "updated_at": "2026-12-29T04:17:22.040340"
+      "updated_at": "2026-12-29T16:29:27.898316"
+    },
+    {
+      "ticker": "060150",
+      "name": "060150",
+      "price": 3045,
+      "change_rate": 7.6,
+      "breakout_date": "2026-12-29",
+      "days_since_breakout": 0,
+      "breakout_price": 3000,
+      "breakout_pct": 1.5,
+      "gain_since_breakout": 0.0,
+      "volume_ratio": 7.3,
+      "ma150": 3035,
+      "above_ma150": true,
+      "market_cap": 1387,
+      "success_prob": 7.7,
+      "predicted_gain": 10.1,
+      "ai_score": 14.5,
+      "updated_at": "2026-12-29T16:29:30.219852"
     }
   ]
 }
