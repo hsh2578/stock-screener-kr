@@ -1,9 +1,24 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T01:40:21.793189",
-    "marketDate": "2026-12-29",
-    "totalCount": 0,
-    "screened_from": 1312
+    "lastUpdated": "2026-12-30T15:55:55.683787",
+    "marketDate": "2026-12-30",
+    "totalCount": 1,
+    "screened_from": 1320
   },
-  "data": []
+  "data": [
+    {
+      "ticker": "005800",
+      "name": "005800",
+      "price": 14700,
+      "change_rate": -1.14,
+      "breakout_date": "2026-12-17",
+      "resistance": 14100,
+      "pullback_ratio": 4.26,
+      "volume_decrease": 66,
+      "ma150": 13461,
+      "above_ma150": true,
+      "market_cap": 1323,
+      "updated_at": "2026-12-30T15:55:55.386932"
+    }
+  ]
 }
