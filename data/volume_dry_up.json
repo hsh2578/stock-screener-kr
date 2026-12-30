@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T18:39:41.923938",
+    "lastUpdated": "2026-12-30T21:06:35.605438",
     "marketDate": "2026-12-30",
     "totalCount": 3,
     "screened_from": 1320
@@ -9,8 +9,8 @@
     {
       "ticker": "086960",
       "name": "086960",
-      "price": 2465,
-      "change_rate": 1.23,
+      "price": 2455,
+      "change_rate": 0.82,
       "explosion_date": "2026-12-21",
       "explosion_change_rate": 11.0,
       "explosion_volume_ratio": 13.8,
@@ -22,43 +22,43 @@
       "ma150": 2162,
       "above_ma150": true,
       "market_cap": 1044,
-      "updated_at": "2026-12-30T18:39:41.898995"
+      "updated_at": "2026-12-30T21:06:35.579588"
     },
     {
       "ticker": "403850",
       "name": "403850",
-      "price": 12260,
-      "change_rate": 1.24,
+      "price": 12230,
+      "change_rate": 0.99,
       "explosion_date": "2026-12-15",
       "explosion_change_rate": 10.7,
       "explosion_volume_ratio": 3.8,
       "days_since_detected": 10,
-      "volume_decrease_rate": 89,
+      "volume_decrease_rate": 88,
       "pattern_type": "ma20_approach",
-      "ma20_distance": 0.99,
+      "ma20_distance": 0.76,
       "volume_rank": 2,
-      "ma150": 11657,
+      "ma150": 11656,
       "above_ma150": true,
       "market_cap": 1702,
-      "updated_at": "2026-12-30T18:39:41.773674"
+      "updated_at": "2026-12-30T21:06:35.176422"
     },
     {
       "ticker": "002240",
       "name": "002240",
-      "price": 14790,
-      "change_rate": 0.82,
+      "price": 14770,
+      "change_rate": 0.68,
       "explosion_date": "2026-12-02",
       "explosion_change_rate": 16.1,
       "explosion_volume_ratio": 67.9,
       "days_since_detected": 19,
       "volume_decrease_rate": 97,
       "pattern_type": "ma20_approach",
-      "ma20_distance": 1.16,
+      "ma20_distance": 1.03,
       "volume_rank": 3,
       "ma150": 15052,
       "above_ma150": false,
       "market_cap": 3987,
-      "updated_at": "2026-12-30T18:39:41.603910"
+      "updated_at": "2026-12-30T21:06:34.719863"
     }
   ]
 }

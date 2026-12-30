@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T18:39:50.371876",
+    "lastUpdated": "2026-12-30T21:06:46.772018",
     "marketDate": "2026-12-30",
     "totalCount": 3,
     "screened_from": 1320
@@ -9,13 +9,13 @@
     {
       "ticker": "000050",
       "name": "000050",
-      "price": 8260,
-      "change_rate": -0.36,
+      "price": 8280,
+      "change_rate": -0.12,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 4,
       "breakout_price": 8220,
-      "breakout_pct": 0.49,
-      "gain_since_breakout": -2.48,
+      "breakout_pct": 0.73,
+      "gain_since_breakout": -2.24,
       "volume_ratio": 3.0,
       "ma150": 8096,
       "above_ma150": true,
@@ -23,37 +23,37 @@
       "success_prob": 34.2,
       "predicted_gain": 11.2,
       "ai_score": 34.0,
-      "updated_at": "2026-12-30T18:39:45.350460"
+      "updated_at": "2026-12-30T21:06:39.181620"
     },
     {
       "ticker": "268280",
       "name": "268280",
-      "price": 132900,
-      "change_rate": -1.56,
+      "price": 134400,
+      "change_rate": -0.44,
       "breakout_date": "2026-12-23",
       "days_since_breakout": 4,
       "breakout_price": 134600,
-      "breakout_pct": -1.26,
-      "gain_since_breakout": -4.04,
+      "breakout_pct": -0.15,
+      "gain_since_breakout": -2.96,
       "volume_ratio": 3.2,
-      "ma150": 122414,
+      "ma150": 122424,
       "above_ma150": true,
       "market_cap": 6652,
       "success_prob": 10.0,
       "predicted_gain": 12.4,
       "ai_score": 18.1,
-      "updated_at": "2026-12-30T18:39:43.219181"
+      "updated_at": "2026-12-30T21:06:37.696300"
     },
     {
       "ticker": "060150",
       "name": "060150",
-      "price": 3080,
-      "change_rate": 1.15,
+      "price": 3070,
+      "change_rate": 0.82,
       "breakout_date": "2026-12-29",
       "days_since_breakout": 1,
       "breakout_price": 3000,
-      "breakout_pct": 2.67,
-      "gain_since_breakout": 1.15,
+      "breakout_pct": 2.33,
+      "gain_since_breakout": 0.82,
       "volume_ratio": 7.7,
       "ma150": 3029,
       "above_ma150": true,
@@ -61,7 +61,7 @@
       "success_prob": 7.6,
       "predicted_gain": 10.1,
       "ai_score": 14.3,
-      "updated_at": "2026-12-30T18:39:48.103963"
+      "updated_at": "2026-12-30T21:06:43.320561"
     }
   ]
 }
