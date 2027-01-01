@@ -1,11 +1,47 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T22:02:39.958735",
+    "lastUpdated": "2027-01-02T00:17:04.856578",
     "marketDate": "2026-12-30",
     "totalCount": 9,
     "screened_from": 1320
   },
   "data": [
+    {
+      "ticker": "000050",
+      "name": "000050",
+      "price": 8280,
+      "change_rate": -0.12,
+      "breakout_date": "2026-12-23",
+      "resistance": 8220,
+      "days_since_breakout": 4,
+      "breakout_pct": 0.73,
+      "gain_since_breakout": -2.24,
+      "ma150": 8096,
+      "above_ma150": true,
+      "market_cap": 2269,
+      "success_prob": 34.2,
+      "predicted_gain": 11.2,
+      "ai_score": 34.0,
+      "updated_at": "2027-01-02T00:17:00.940459"
+    },
+    {
+      "ticker": "003200",
+      "name": "003200",
+      "price": 13260,
+      "change_rate": -2.5,
+      "breakout_date": "2026-12-23",
+      "resistance": 11760,
+      "days_since_breakout": 4,
+      "breakout_pct": 12.76,
+      "gain_since_breakout": 9.86,
+      "ma150": 10745,
+      "above_ma150": true,
+      "market_cap": 3044,
+      "success_prob": 21.1,
+      "predicted_gain": 13.3,
+      "ai_score": 26.8,
+      "updated_at": "2027-01-02T00:16:59.958499"
+    },
     {
       "ticker": "035080",
       "name": "035080",
@@ -22,44 +58,8 @@
       "success_prob": 18.5,
       "predicted_gain": 13.2,
       "ai_score": 24.8,
-      "updated_at": "2027-01-01T22:02:39.956513",
+      "updated_at": "2027-01-02T00:17:04.855611",
       "vs_breakout_close": -6.0
-    },
-    {
-      "ticker": "003200",
-      "name": "003200",
-      "price": 13260,
-      "change_rate": -2.5,
-      "breakout_date": "2026-12-23",
-      "resistance": 11760,
-      "days_since_breakout": 4,
-      "breakout_pct": 12.76,
-      "gain_since_breakout": 9.86,
-      "ma150": 10745,
-      "above_ma150": true,
-      "market_cap": 3044,
-      "success_prob": 11.5,
-      "predicted_gain": 14.6,
-      "ai_score": 21.2,
-      "updated_at": "2027-01-01T22:02:35.203496"
-    },
-    {
-      "ticker": "000050",
-      "name": "000050",
-      "price": 8280,
-      "change_rate": -0.12,
-      "breakout_date": "2026-12-23",
-      "resistance": 8220,
-      "days_since_breakout": 4,
-      "breakout_pct": 0.73,
-      "gain_since_breakout": -2.24,
-      "ma150": 8096,
-      "above_ma150": true,
-      "market_cap": 2269,
-      "success_prob": 11.1,
-      "predicted_gain": 11.9,
-      "ai_score": 18.5,
-      "updated_at": "2027-01-01T22:02:35.806950"
     },
     {
       "ticker": "138040",
@@ -77,7 +77,7 @@
       "success_prob": 9.5,
       "predicted_gain": 11.1,
       "ai_score": 16.6,
-      "updated_at": "2027-01-01T22:02:31.450360"
+      "updated_at": "2027-01-02T00:16:55.621461"
     },
     {
       "ticker": "268280",
@@ -95,7 +95,7 @@
       "success_prob": 6.8,
       "predicted_gain": 10.7,
       "ai_score": 14.4,
-      "updated_at": "2027-01-01T22:02:34.140180"
+      "updated_at": "2027-01-02T00:16:58.239697"
     },
     {
       "ticker": "060150",
@@ -113,7 +113,7 @@
       "success_prob": 7.6,
       "predicted_gain": 10.1,
       "ai_score": 14.3,
-      "updated_at": "2027-01-01T22:02:38.037273"
+      "updated_at": "2027-01-02T00:17:03.047909"
     },
     {
       "ticker": "415640",
@@ -131,7 +131,7 @@
       "success_prob": 9.8,
       "predicted_gain": 7.7,
       "ai_score": 13.7,
-      "updated_at": "2027-01-01T22:02:33.399992"
+      "updated_at": "2027-01-02T00:16:57.785772"
     },
     {
       "ticker": "170900",
@@ -146,10 +146,10 @@
       "ma150": 35717,
       "above_ma150": true,
       "market_cap": 3565,
-      "success_prob": 1.3,
-      "predicted_gain": 9.8,
-      "ai_score": 9.7,
-      "updated_at": "2027-01-01T22:02:34.991391"
+      "success_prob": 1.5,
+      "predicted_gain": 9.5,
+      "ai_score": 9.6,
+      "updated_at": "2027-01-02T00:16:59.724979"
     },
     {
       "ticker": "003480",
@@ -167,7 +167,7 @@
       "success_prob": 1.8,
       "predicted_gain": 9.2,
       "ai_score": 9.5,
-      "updated_at": "2027-01-01T22:02:38.028631"
+      "updated_at": "2027-01-02T00:17:03.041838"
     }
   ]
 }
